@@ -30,7 +30,7 @@ A summary of the HemeLB software and dependencies is [[wiki:Summary | here]].
 * [[wiki:ARCHEReCSE[[DeformableParticles]] | Deformable particles eCSE project (HemeRBC)]]
 * [[GridsInGrids]]
 
-== Help with HemeLB
+## Help with HemeLB
 * [[[[SetupTasks]] | Setup tasks]]
 * [[wiki:CMake | Using CMake to build and install HemeLB]]
 * [[wiki:Fabric | Using Fabric to build and run HemeLB on remote systems]]
