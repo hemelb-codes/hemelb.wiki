@@ -2,7 +2,7 @@ This is the Trac for HemeLB. Trac is a *minimalistic_' approach to '_web-based* 
 *software projects*. Its goal is to simplify effective tracking and handling of software issues, enhancements and overall progress.
 
 A summary of the HemeLB software and dependencies is [[wiki:Summary | here]].
-h2. Quick links 
+## Quick links 
 
 
 * [[report:9 | Current Milestone Tickets], [report:10 Previous Milestone Tickets]]
@@ -43,11 +43,11 @@ h2. Quick links
 * [[wiki:[[JenkinsTroubleshooting]] | Jenkins troubleshooting]]
 * [[wiki:RSDTJenkins | working with RSDT's Jenkins]]
 
-h2. Help with Wikis 
+## Help with Wikis 
 
 * [[[[WikiFormatting]] | How to edit Wiki pages]]
 
-h2. Help with Trac 
+## Help with Trac 
 
 
 * [[TracGuide]] --  Built-in Documentation
