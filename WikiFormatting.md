@@ -149,8 +149,8 @@ Second paragraph.
 {{{#!th rowspan=5
 [#TracLinks TracLinks]
 }}}
-|| `wiki:WikiFormatting`, `wiki:"WikiFormatting"` ||\
-|| wiki:WikiFormatting, wiki:"WikiFormatting" ||
+|| `wiki/WikiFormatting`, `wiki/"WikiFormatting"` ||\
+|| wiki/WikiFormatting, wiki/"WikiFormatting" ||
 || `#1 (ticket)`, `[1] (changeset)`, `{1} (report)` ||\
 || #1 (ticket), [1] (changeset), {1} (report) ||
 || `ticket:1, ticket:1#comment:1` ||\
@@ -173,8 +173,8 @@ Second paragraph.
 }}}
 || `!'' doubled quotes` ||\
 || !'' doubled quotes ||
-|| `!wiki:WikiFormatting`, `WikiFormatting` ||\
-|| !wiki:WikiFormatting, WikiFormatting ||
+|| `!wiki/WikiFormatting`, `WikiFormatting` ||\
+|| !wiki/WikiFormatting, WikiFormatting ||
 || ``-` curly brackets` ||\
 || `-` curly brackets ||
 |-----------------------------------------------------------
@@ -581,15 +581,15 @@ If the descriptive title is omitted, then the explicit prefix is discarded, unle
 {{{#!td
   
        * [http://www.edgewall.com Edgewall Software]
-       * [wiki:TitleIndex Title Index] 
-       * [wiki:TitleIndex] 
-       * [wiki:ISO9000]
+       * [wiki/TitleIndex Title Index] 
+       * [wiki/TitleIndex] 
+       * [wiki/ISO9000]
       }}}
 {{{#!td
    * [Edgewall Software](http://www.edgewall.com)
-   * [Title Index](/wiki:TitleIndex/) 
-   * [wiki:TitleIndex] 
-   * [wiki:ISO9000]
+   * [Title Index](/wiki/TitleIndex/) 
+   * [wiki/TitleIndex] 
+   * [wiki/ISO9000]
 }}}
 
 Following the [trac:WikiCreole] trend, the descriptive title can also be specified by writing the link followed by a pipe ('|') and a title and all this inside //double// square brackets. 
@@ -597,17 +597,17 @@ Following the [trac:WikiCreole] trend, the descriptive title can also be specifi
 {{{#!td
   
        * [[http://www.edgewall.com|Edgewall Software]]
-       * [[wiki:TitleIndex|Title Index]]
+       * [[wiki/TitleIndex|Title Index]]
          or even [[TitleIndex|Title Index]]
-       * [[wiki:TitleIndex]]
+       * [[wiki/TitleIndex]]
          ''' but not ![[TitleIndex]]! '''
        * [[ISO9000]]
       }}}
 {{{#!td
    * [[Software](http://www.edgewall.com|Edgewall)]
-   * [[Index](/wiki:TitleIndex|Title/)]
+   * [[Index](/wiki/TitleIndex|Title/)]
      or even [[TitleIndex|Title Index]]
-   * [[wiki:TitleIndex]]
+   * [[wiki/TitleIndex]]
      ''' but not ![[TitleIndex]]! '''
    * [[ISO9000]]
 }}}
@@ -723,7 +723,7 @@ Urls ending with `.png`, `.gif` or `.jpg` are no longer automatically interprete
 You now have to use the ![[Image]] macro. The simplest way to include an image is to upload it as attachment to the current page, and put the filename in a macro call like `[[Image(picture.gif)]]`.
 
 In addition to the current page, it is possible to refer to other resources:
- * `[[Image(wiki:WikiFormatting:picture.gif)]]` (referring to attachment on another page)
+ * `[[Image(wiki/WikiFormatting:picture.gif)]]` (referring to attachment on another page)
  * `[[Image(ticket:1:picture.gif)]]` (file attached to a ticket)
  * `[[Image(htdocs:picture.gif)]]` (referring to a file inside the [TracEnvironment environment] `htdocs` directory)
  * `[[Image(source:/trunk/trac/htdocs/trac_logo_mini.png)]]` (a file in repository)
@@ -770,7 +770,7 @@ The detailed help for a specific macro can also be obtained more directly by app
 ## Processors
 
 Trac supports alternative markup formats using WikiProcessors. For example, processors are used to write pages in 
-[reStructuredText](/wiki:WikiRestructuredText/) or [HTML](/wiki:WikiHtml/). 
+[reStructuredText](/wiki/WikiRestructuredText/) or [HTML](/wiki/WikiHtml/). 
 
 ||= Wiki Markup =||= Display =||
 |--------------------------------------------------------

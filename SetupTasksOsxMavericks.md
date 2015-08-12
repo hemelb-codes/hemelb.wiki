@@ -37,7 +37,7 @@ Install via homebrew
     brew install cgal
 
 ### Install VMTK
-You may be able to build it yourself as in the [generic notes](/wiki:SetupTasks#VMTK/) and [the Mountain Lion notes](/wiki:SetupTasksOsxMountainLion#InstallVMTK/).
+You may be able to build it yourself as in the [generic notes](/wiki/SetupTasks#VMTK/) and [the Mountain Lion notes](/wiki/SetupTasksOsxMountainLion#InstallVMTK/).
 
 For VMTK 1.2, you can use the binary egg as follows:
 1. Set up a new virtual environment and activate it
@@ -94,7 +94,7 @@ For VMTK 1.2, you can use the binary egg as follows:
  This should open a window with a cylinder in it. Exit with 'q'.
 
 ### Setuptool
-See the [generic instructions](/wiki:SetupTasks#SetupTool/)
+See the [generic instructions](/wiki/SetupTasks#SetupTool/)
 
 ## HemeLB
 

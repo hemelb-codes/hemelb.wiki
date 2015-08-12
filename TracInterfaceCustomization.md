@@ -8,13 +8,13 @@
 This page is meant to give users suggestions on how they can customize the look of Trac.  Topics on this page cover editing the HTML templates and CSS files, but not the program code itself.  The topics are intended to show users how they can modify the look of Trac to meet their specific needs.  Suggestions for changes to Trac's interface applicable to all users should be filed as tickets, not listed on this page.
 
 ## Project Logo and Icon
-The easiest parts of the Trac interface to customize are the logo and the site icon.  Both of these can be configured with settings in [trac.ini](/wiki:TracIni/).
+The easiest parts of the Trac interface to customize are the logo and the site icon.  Both of these can be configured with settings in [trac.ini](/wiki/TracIni/).
 
 The logo or icon image should be put in a folder named "htdocs" in your project's environment folder.  (_Note: in projects created with a Trac version prior to 0.9 you will need to create this folder_)
 
  _Note: you can actually put the logo and icon anywhere on your server (as long as it's accessible through the web server), and use their absolute or server-relative URLs in the configuration._
 
-Now configure the appropriate section of your [trac.ini](/wiki:TracIni/):
+Now configure the appropriate section of your [trac.ini](/wiki/TracIni/):
 
 ### Logo
 Change the `src` setting to `site/` followed by the name of your image file.  The `width` and `height` settings should be modified to match your image's dimensions (the Trac chrome handler uses "`site/`" for files within the project directory `htdocs` and "`common/`" for the common ones). Note that 'site/' is not a placeholder for your project name, it is the actual prefix that should be used (literally). For example, if your project is named 'sandbox', and the image file is 'red_logo.gif' then the 'src' setting would be 'site/red_logo.gif', not 'sandbox/red_logo.gif'.
@@ -115,9 +115,9 @@ Example snippet of adding introduction text to the new ticket form (hide when pr
 
 This example illustrates a technique of using *`req.environ['PATH_INFO']`* to limit scope of changes to one view only. For instance, to make changes in site.html only for timeline and avoid modifying other sections - use  _`req.environ['PATH_INFO'] == '/timeline'`_ condition in <py:if> test.
 
-More examples snippets for `site.html` can be found at [trac:wiki:CookBook/SiteHtml CookBook/SiteHtml].
+More examples snippets for `site.html` can be found at [trac:wiki/CookBook/SiteHtml CookBook/SiteHtml].
 
-Example snippets for `style.css` can be found at [trac:wiki:CookBook/SiteStyleCss CookBook/SiteStyleCss].
+Example snippets for `style.css` can be found at [trac:wiki/CookBook/SiteStyleCss CookBook/SiteStyleCss].
 
 If the environment is upgraded from 0.10 and a `site_newticket.cs` file already exists, it can actually be loaded by using a workaround - providing it contains no ClearSilver processing. In addition, as only one element can be imported, the content needs some sort of wrapper such as a `<div>` block or other similar parent container. The XInclude namespace must be specified to allow includes, but that can be moved to document root along with the others:
 
@@ -165,25 +165,25 @@ The following is the basic template used by Trac to display a list of links to t
 
 Once you've created your custom template you will need to configure the webserver to tell Trac where the template is located (pls verify ... not yet changed to 0.11):
 
-For [mod_wsgi](/wiki:TracModWSGI/):
+For [mod_wsgi](/wiki/TracModWSGI/):
 
     os.environ['TRAC_ENV_INDEX_TEMPLATE'] = '/path/to/template'
 
-For [FastCGI](/wiki:TracFastCgi/):
+For [FastCGI](/wiki/TracFastCgi/):
 
     FastCgiConfig -initial-env TRAC_ENV_PARENT_DIR=/parent/dir/of/projects \
                   -initial-env TRAC_ENV_INDEX_TEMPLATE=/path/to/template
 
-For [mod_python](/wiki:TracModPython/):
+For [mod_python](/wiki/TracModPython/):
 
     PythonOption TracEnvParentDir /parent/dir/of/projects
     PythonOption TracEnvIndexTemplate /path/to/template
 
-For [CGI](/wiki:TracCgi/):
+For [CGI](/wiki/TracCgi/):
 
     SetEnv TRAC_ENV_INDEX_TEMPLATE /path/to/template
 
-For [wiki:TracStandalone], you'll need to set up the `TRAC_ENV_INDEX_TEMPLATE` environment variable in the shell used to launch tracd:
+For [wiki/TracStandalone], you'll need to set up the `TRAC_ENV_INDEX_TEMPLATE` environment variable in the shell used to launch tracd:
  - Unix
    {{{
 #!sh

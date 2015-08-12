@@ -51,9 +51,9 @@ should be displayed for each change, or only a shortened version of it.
 For each revision log entry, there are 7 columns:
  1. The first column contains a pair of radio buttons and should be used 
     for selecting the ''old'' and the ''new'' revisions that will be 
-    used for [wiki:TracRevisionLog#viewingtheactualchanges viewing the actual changes].
+    used for [wiki/TracRevisionLog#viewingtheactualchanges viewing the actual changes].
  1. A color code (similar to the one used for the
-    [wiki:TracChangeset#ChangesetHeader changesets]) indicating kind of change.
+    [wiki/TracChangeset#ChangesetHeader changesets]) indicating kind of change.
     Clicking on this column refreshes the revision log so that it restarts
     with this change.
  1. The *Revision* number, displayed as `@xyz`.

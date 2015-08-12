@@ -3,13 +3,13 @@
 <!-- Author: hywel -->
 # HemeLB Development
 
-In order to keep HemeLB's code of high quality, we use a process of peers reviewing your code immediately after being pushed to the main repository. The review is requested with the relevant [Ticket](/wiki:TracTickets/) option. The reviewer should aim at providing feedback in a reasonable time or reassigning the ticket to someone else.
+In order to keep HemeLB's code of high quality, we use a process of peers reviewing your code immediately after being pushed to the main repository. The review is requested with the relevant [Ticket](/wiki/TracTickets/) option. The reviewer should aim at providing feedback in a reasonable time or reassigning the ticket to someone else.
 
 One exception to this review process is merging. Merges should be kept in separate commits from original code - i.e. don't merge in the middle of doing original work. Instead, merge (then commit the merge) right before pushing. For simple merges, if all tests pass after you do the merge, or with only minor changes, you don't need to request a review for the merge.
 
 ## Large changes / enhancements
 
-Before you crack on with your 1000-line changes to create brand new feature X, it's worth thinking about the design and documenting it. The same review process described above should be applied to your design, by creating a wiki page under [wiki:Designs]. If the core team agree with your ideas, you're good to start writing the code.
+Before you crack on with your 1000-line changes to create brand new feature X, it's worth thinking about the design and documenting it. The same review process described above should be applied to your design, by creating a wiki page under [wiki/Designs]. If the core team agree with your ideas, you're good to start writing the code.
 
 Once you've written the code, request a review to check that you've written it to a high quality, explained anything complicated using comments, stuck to the original design and that you've tested the code appropriately. When you request the review, list on the ticket the changeset ids (GUIDs, rather than sequential ids) with your original code. Once that's all done, you can close the ticket and pat yourself on the back.
 

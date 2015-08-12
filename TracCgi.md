@@ -89,7 +89,7 @@ Similarly, if you have static resources in a project's htdocs directory (which i
       Allow from all
     </Directory>
 
-Alternatively to hacking `/trac/chrome/site`, you can directly specify path to static resources using `htdocs_location` configuration option in [trac.ini](/wiki:TracIni/):
+Alternatively to hacking `/trac/chrome/site`, you can directly specify path to static resources using `htdocs_location` configuration option in [trac.ini](/wiki/TracIni/):
 
     [trac]
     htdocs_location = http://yourhost.example.org/trac-htdocs
@@ -156,4 +156,4 @@ and you'll have to create your .htpasswd file with htdigest instead of htpasswd 
 where the "trac" parameter above is the same as AuthName above  ("Realm" in apache-docs). 
 
 ----
-See also:  TracGuide, TracInstall, [wiki:TracModWSGI], TracFastCgi, TracModPython
+See also:  TracGuide, TracInstall, [wiki/TracModWSGI], TracFastCgi, TracModPython

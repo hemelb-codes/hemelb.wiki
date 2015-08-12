@@ -4,9 +4,9 @@
 ### Goals
 1. Place order for CI server (MB, PC)
  * Not met. Peter is away for a few weeks.
-1. Review design [wiki:ColloidBoundaryConditions] (#557) (RN) [CL]
+1. Review design [wiki/ColloidBoundaryConditions] (#557) (RN) [CL]
  * Met.
-1. Implement [wiki:ColloidBoundaryConditions] (#557) (DH) [CL]
+1. Implement [wiki/ColloidBoundaryConditions] (#557) (DH) [CL]
  * Partially met - ongoing. 
 1. Test Output of Colloids (DH) [CL]
  * Met - simple test cases (3 particles, either 3 or 15 ranks) pass. 

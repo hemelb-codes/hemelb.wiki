@@ -5,10 +5,10 @@
 
 ### Sprint reviews
 
-* wiki:ReviewMinutes020
+* wiki/ReviewMinutes020
 
 ### Sprint planning
 
-* wiki:PlanMinutes021
+* wiki/PlanMinutes021
 
 ### Mid-sprint

@@ -28,7 +28,7 @@ It is possible to filter the displayed events with the various filters in the op
  * _Opened and closed tickets_ — display or hide ticket open or close events.
  * _Wiki changes_ — display or hide Wiki change events.
 
-See TracIni's [wiki:TracIni#timeline-section "[timeline] section"] for timeline configuration options.
+See TracIni's [wiki/TracIni#timeline-section "[timeline] section"] for timeline configuration options.
 
 ## RSS Support
 

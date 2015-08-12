@@ -34,9 +34,9 @@ A  ticket contains the following information attributes:
  * *Summary* — A brief description summarizing the problem or issue.
  * *Description* — The body of the ticket. A good description should be specific, descriptive and to the point.
 
-*Note:* Versions of Trac prior to 0.9 did not have the _type_ field, but instead provided a _severity_ field and different default values for the _priority_ field. This change was done to simplify the ticket model by removing the somewhat blurry distinction between _priority_ and _severity_. However, the old model is still available if you prefer it: just add/modify the default values of the _priority_ and _severity_, and optionally hide the _type_ field by removing all the possible values through [trac-admin](/wiki:TracAdmin/).
+*Note:* Versions of Trac prior to 0.9 did not have the _type_ field, but instead provided a _severity_ field and different default values for the _priority_ field. This change was done to simplify the ticket model by removing the somewhat blurry distinction between _priority_ and _severity_. However, the old model is still available if you prefer it: just add/modify the default values of the _priority_ and _severity_, and optionally hide the _type_ field by removing all the possible values through [trac-admin](/wiki/TracAdmin/).
 
-*Note:* the [trac:TicketTypes type], [trac:TicketComponent component], version, priority and severity fields can be managed with [trac-admin](/wiki:TracAdmin/) or with the [trac:WebAdmin WebAdmin] plugin.
+*Note:* the [trac:TicketTypes type], [trac:TicketComponent component], version, priority and severity fields can be managed with [trac-admin](/wiki/TracAdmin/) or with the [trac:WebAdmin WebAdmin] plugin.
 
 *Note:* Description of the builtin _priority_ values is available at [trac:TicketTypes#Whyistheseverityfieldgone TicketTypes]
 
@@ -63,7 +63,7 @@ to understand.
 
 ## Default Values for Drop-Down Fields
 
-The option selected by default for the various drop-down fields can be set in [trac.ini](/wiki:TracIni/), in the `[ticket]` section:
+The option selected by default for the various drop-down fields can be set in [trac.ini](/wiki/TracIni/), in the `[ticket]` section:
 
  * `default_component`: Name of the component selected by default
  * `default_milestone`: Name of the default milestone
@@ -78,14 +78,14 @@ If any of these options are omitted, the default value will either be the first 
 
 ## Hiding Fields and Adding Custom Fields
 
-Many of the default ticket fields can be hidden from the ticket web interface simply by removing all the possible values through [trac-admin](/wiki:TracAdmin/). This of course only applies to drop-down fields, such as _type_, _priority_, _severity_, _component_, _version_ and _milestone_.
+Many of the default ticket fields can be hidden from the ticket web interface simply by removing all the possible values through [trac-admin](/wiki/TracAdmin/). This of course only applies to drop-down fields, such as _type_, _priority_, _severity_, _component_, _version_ and _milestone_.
 
 Trac also lets you add your own custom ticket fields. See TracTicketsCustomFields for more information.
 
 
 ## Assign-to as Drop-Down List
 
-If the list of possible ticket owners is finite, you can change the _assign-to_ ticket field from a text input to a drop-down list. This is done by setting the `restrict_owner` option of the `[ticket]` section in [trac.ini](/wiki:TracIni/) to “true”. In that case, Trac will use the list of all users who have accessed the project to populate the drop-down field.
+If the list of possible ticket owners is finite, you can change the _assign-to_ ticket field from a text input to a drop-down list. This is done by setting the `restrict_owner` option of the `[ticket]` section in [trac.ini](/wiki/TracIni/) to “true”. In that case, Trac will use the list of all users who have accessed the project to populate the drop-down field.
 
 To appear in the dropdown list, a user needs be registered with the project, _i.e._ a user session should exist in the database. Such an entry is automatically created in the database the first time the user submits a change in the project, for example when editing the user's details in the _Settings_ page, or simply by authenticating if the user has a login. Also, the user must have `TICKET_MODIFY` [TracPermissions permissions].
 

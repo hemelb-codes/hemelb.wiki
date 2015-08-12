@@ -3,7 +3,7 @@
 <!-- Author: trac -->
 # Trac with FastCGI
 
-[FastCGI](http://www.fastcgi.com/) interface allows Trac to remain resident much like with [mod_python](/wiki:TracModPython/). It is faster than external CGI interfaces which must start a new process for each request. However, unlike mod_python, FastCGI supports [Apache SuEXEC](http://httpd.apache.org/docs/suexec.html), i.e. run with different permissions than web server. Additionally, it is supported by much wider variety of web servers.
+[FastCGI](http://www.fastcgi.com/) interface allows Trac to remain resident much like with [mod_python](/wiki/TracModPython/). It is faster than external CGI interfaces which must start a new process for each request. However, unlike mod_python, FastCGI supports [Apache SuEXEC](http://httpd.apache.org/docs/suexec.html), i.e. run with different permissions than web server. Additionally, it is supported by much wider variety of web servers.
 
 *Note for Windows:* Trac's FastCGI does not run under Windows, as Windows does not implement `Socket.fromfd`, which is used by `_fcgi.py`. If you want to connect to IIS, you may want to try [trac:TracOnWindowsIisAjp AJP].
 
@@ -261,7 +261,7 @@ Changing date/time format also supported by lighttpd over environment variable L
                      )
 For details about languages specification see [trac:TracFaq TracFaq] question 2.13.
 
-Other important information like [this updated TracInstall page](http://trac.lighttpd.net/trac/wiki/TracInstall), [and this](/wiki:TracCgi#MappingStaticResources/) are useful for non-fastcgi specific installation aspects.
+Other important information like [this updated TracInstall page](http://trac.lighttpd.net/trac/wiki/TracInstall), [and this](/wiki/TracCgi#MappingStaticResources/) are useful for non-fastcgi specific installation aspects.
 
 If you use trac-0.9, read [about small bug](http://lists.edgewall.com/archive/trac/2005-November/005311.html)
 
@@ -444,4 +444,4 @@ If you worry enough about security, run trac instances under separate users.
 Another way to run trac as a FCGI external application is offered in ticket #T6224
 
 ----
-See also:  TracGuide, TracInstall, [ModWSGI](/wiki:TracModWSGI/), [CGI](/wiki:TracCgi/), [ModPython](/wiki:TracModPython/), [trac:TracNginxRecipe TracNginxRecipe]
+See also:  TracGuide, TracInstall, [ModWSGI](/wiki/TracModWSGI/), [CGI](/wiki/TracCgi/), [ModPython](/wiki/TracModPython/), [trac:TracNginxRecipe TracNginxRecipe]
