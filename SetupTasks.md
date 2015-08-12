@@ -10,8 +10,8 @@ Organised by component.
 * [#HemeLB]
 
 For particular platforms see:
-* [SetupTasksOsx](SetupTasksOsx\)
-* [SetupTasksUbuntu](SetupTasksUbuntu\)
+* [SetupTasksOsx](SetupTasksOsx/)
+* [SetupTasksUbuntu](SetupTasksUbuntu/)
 
 ## General
 
