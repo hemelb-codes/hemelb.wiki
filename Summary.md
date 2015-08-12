@@ -1,4 +1,4 @@
-## Dependencies 
+h2. Dependencies 
 
 * [[wiki:[[MercurialConventions]] | Mercurial]] for version control
 * [wiki:CMake] as a build system
@@ -12,12 +12,12 @@
 * "CPPUnit":http://cppunit.sourceforge.net/ for unittests
 * An "MPI":http://www.mpi-forum.org/ library with support for MPI-I/O
 
-## Main Code 
+h2. Main Code 
 
 
 * [wiki:Decomposition] discussion of how domain decomposition works in HemeLB.
 
-## Tools 
+h2. Tools 
 
 * [wiki:Fabric] (source:deploy/)
 * The "Tools" directory

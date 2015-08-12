@@ -1,0 +1,24 @@
+h2. Describes the new brief summary file for geometries 
+
+
+This will be a yaml formatted file, with a type field as the first field indicating the geometry type.
+Which quantities are then given is dependent upon the type, but *MUST* be sufficient to know everything about the geometry, given the type.
+That is, there should be a mapping from the type to a piecewise equation for the locus of the idealised bounding surface.
+Resolution must be some reflection of how the polygon-based description deviates from the idealised geometry. It's interpretation is geometry-dependent.
+
+<pre><code>
+type: <string>
+resolution: <double>
+[[... | type specific information]]
+</code></pre>
+
+Type specific information for a cylinder:
+<pre><code>
+ends:
+  - [<double>,<double>,<double>]
+  - [<double>,<double>,<double>]
+radius: <double>
+</code></pre>
+For a cylinder, resolution is an integer, giving the number of segments around the circumference
+
+Similar type specific information will be defined for other geometries.
