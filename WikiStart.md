@@ -13,7 +13,7 @@ A summary of the HemeLB software and dependencies is [here](Summary/).
  * [Change Log](ChangeLog/)
  * [Unit testing](UnitTests/)
  * [Developers Guide](DevelopersGuide/)
- * [wiki:PublicationPlan]
+ * [PublicationPlan](PublicationPlan/)
  * [Designs of various things for review](Designs/)
  * [Code review notes for longer code reviews](Reviews/) 
  * [File Formats](FileFormats/)
@@ -23,8 +23,8 @@ A summary of the HemeLB software and dependencies is [here](Summary/).
  * [Sprint Goals](SprintGoals/)
  * [Project progression](Projects/)
  * [Developer Notes](DeveloperNotes/)
- * [wiki:Colloids] 
- * [wiki:Multiscale] 
+ * [Colloids](Colloids/)
+ * [Multiscale](Multiscale/)
  * [Progress on the PV paper in blog format, roughly.](PV_paper_progress/)
  * [How to set up new connections to the CCS PACS server](PACSServerConnexion/)
  * [Setup tool release: list of people to be contacted for requirements and draft e-mail](SetupToolRelease/)
@@ -35,7 +35,7 @@ A summary of the HemeLB software and dependencies is [here](Summary/).
  * GridsInGrids
 
 == Help with HemeLB
- * [SetupTasks Setup tasks]
+ * [Setup tasks](SetupTasks/)
  * [Using CMake to build and install HemeLB](CMake/)
  * [Using Fabric to build and run HemeLB on remote systems](Fabric/)
  * [Using the analysis tool to inspect HemeLB run results](Analysis/)
