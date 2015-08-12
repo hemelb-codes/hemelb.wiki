@@ -141,4 +141,4 @@ This WSGI script 'fixes' things, hope it helps:
             environ['REMOTE_USER'] = environ['REMOTE_USER'].split("\\", 1)[1]
         return trac.web.main.dispatch_request(environ, start_response)
 ----
-See also:  TracGuide, TracInstall, [FastCGI](wiki/TracFastCgi/), [ModPython](wiki/TracModPython/), [trac:TracNginxRecipe TracNginxRecipe]
+See also:  TracGuide, TracInstall, [FastCGI](TracFastCgi/), [ModPython](TracModPython/), [trac:TracNginxRecipe TracNginxRecipe]

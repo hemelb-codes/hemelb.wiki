@@ -118,7 +118,7 @@ If you had the webadmin plugin installed, you can uninstall it as it is part of 
 
 === 7. Restart the Web Server === #RestarttheWebServer
 
-If you are not running [CGI](wiki/TracCgi/), reload the new Trac code by restarting your web server.
+If you are not running [CGI](TracCgi/), reload the new Trac code by restarting your web server.
 
 ## Known Issues
 

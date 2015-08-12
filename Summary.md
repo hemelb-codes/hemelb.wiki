@@ -2,10 +2,10 @@
 <!-- Version: 3 -->
 <!-- Author: jamespjh -->
 ## Dependencies
-* [Mercurial](wiki/MercurialConventions/) for version control
+* [Mercurial](MercurialConventions/) for version control
 * [wiki:CMake] as a build system
 * [wiki:Fabric] for deployment
-* [VMTK](wiki/Vmtk/), the Vascular Modelling ToolKit, to aid in constructing the simulation domain
+* [VMTK](Vmtk/), the Vascular Modelling ToolKit, to aid in constructing the simulation domain
 * [VTK](http://www.vtk.org) is used by the setuptool and some of the post-processing
 * [Python](http://www.python.org) is our scripting language of choice. [Numpy](http://numpy.scipy.org/) is also required
 * [zlib](http://www.zlib.net/) for file compression

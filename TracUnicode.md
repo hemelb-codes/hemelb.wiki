@@ -8,7 +8,7 @@ Trac stores all text using UTF-8 encoding, including text in tickets and wiki pa
 
 As such, it supports most (all?) commonly used character encodings.
 
-If your encoding is not UTF-8, you can use [mod_python](wiki/TracModPython/) to handle it.  For example, if your local encoding is gbk, you can set 
+If your encoding is not UTF-8, you can use [mod_python](TracModPython/) to handle it.  For example, if your local encoding is gbk, you can set 
    default_charset = gbk
 in trac.ini.
 

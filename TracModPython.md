@@ -4,7 +4,7 @@
 # Trac and mod_python
 [[TracGuideToc]]
 
-Trac supports [mod_python](http://www.modpython.org/), which speeds up Trac's response times considerably, especially compared to [TracCgi CGI], and permits use of many Apache features not possible with [tracd](wiki/TracStandalone/)/mod_proxy.
+Trac supports [mod_python](http://www.modpython.org/), which speeds up Trac's response times considerably, especially compared to [TracCgi CGI], and permits use of many Apache features not possible with [tracd](TracStandalone/)/mod_proxy.
 
 These instructions are for Apache 2; if you are still using Apache 1.3, you may have some luck with [trac:wiki:TracModPython2.7 TracModPython2.7].
 
@@ -79,7 +79,7 @@ Compressed python eggs like Genshi are normally extracted into a directory named
 or you can uncompress the Genshi egg to resolve problems extracting from it.
 ### Configuring Authentication
 
-Creating password files and configuring authentication works similar to the process for [CGI](wiki/TracCgi#AddingAuthentication/):
+Creating password files and configuring authentication works similar to the process for [CGI](TracCgi#AddingAuthentication/):
 
     #!xml
     <Location /projects/myproject/login>
@@ -384,4 +384,4 @@ You may encounter segfaults (reported on debian etch) if php5-mhash module is in
 Some people also have troubles when using php5 compiled with its own 3rd party libraries instead of system libraries. Check here [http://www.djangoproject.com/documentation/modpython/#if-you-get-a-segmentation-fault]
 
 ----
-See also:  TracGuide, TracInstall, [ModWSGI](wiki/TracModWSGI/), [FastCGI](wiki/TracFastCgi/),  [trac:TracNginxRecipe TracNginxRecipe]
+See also:  TracGuide, TracInstall, [ModWSGI](TracModWSGI/), [FastCGI](TracFastCgi/),  [trac:TracNginxRecipe TracNginxRecipe]

@@ -35,7 +35,7 @@ A local, custom set of lightweight scripts to achieve some of the functionality 
     * cppunit
   * bin
     * symlinks to executables as appropriate
-  * run - space where input/output files get put when you're running, see [separate design](wiki/RunSpacesDesign/) to be written.
+  * run - space where input/output files get put when you're running, see [separate design](RunSpacesDesign/) to be written.
 
 Procedure for a local build:
 

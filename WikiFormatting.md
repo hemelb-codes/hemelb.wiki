@@ -587,7 +587,7 @@ If the descriptive title is omitted, then the explicit prefix is discarded, unle
       }}}
 {{{#!td
    * [Edgewall Software](http://www.edgewall.com)
-   * [Title Index](wiki/TitleIndex/) 
+   * [Title Index](TitleIndex/) 
    * [wiki:TitleIndex] 
    * [wiki:ISO9000]
 }}}
@@ -605,7 +605,7 @@ Following the [trac:WikiCreole] trend, the descriptive title can also be specifi
       }}}
 {{{#!td
    * [[Software](http://www.edgewall.com|Edgewall)]
-   * [[Index](wiki/TitleIndex|Title/)]
+   * [[Index](TitleIndex|Title/)]
      or even [[TitleIndex|Title Index]]
    * [[wiki:TitleIndex]]
      ''' but not ![[TitleIndex]]! '''
@@ -770,7 +770,7 @@ The detailed help for a specific macro can also be obtained more directly by app
 ## Processors
 
 Trac supports alternative markup formats using WikiProcessors. For example, processors are used to write pages in 
-[reStructuredText](wiki/WikiRestructuredText/) or [HTML](wiki/WikiHtml/). 
+[reStructuredText](WikiRestructuredText/) or [HTML](WikiHtml/). 
 
 ||= Wiki Markup =||= Display =||
 |--------------------------------------------------------

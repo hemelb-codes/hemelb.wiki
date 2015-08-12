@@ -3,7 +3,7 @@
 <!-- Author: hywel -->
 # HemeLB Development
 
-In order to keep HemeLB's code of high quality, we use a process of peers reviewing your code immediately after being pushed to the main repository. The review is requested with the relevant [Ticket](wiki/TracTickets/) option. The reviewer should aim at providing feedback in a reasonable time or reassigning the ticket to someone else.
+In order to keep HemeLB's code of high quality, we use a process of peers reviewing your code immediately after being pushed to the main repository. The review is requested with the relevant [Ticket](TracTickets/) option. The reviewer should aim at providing feedback in a reasonable time or reassigning the ticket to someone else.
 
 One exception to this review process is merging. Merges should be kept in separate commits from original code - i.e. don't merge in the middle of doing original work. Instead, merge (then commit the merge) right before pushing. For simple merges, if all tests pass after you do the merge, or with only minor changes, you don't need to request a review for the merge.
 

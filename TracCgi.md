@@ -89,7 +89,7 @@ Similarly, if you have static resources in a project's htdocs directory (which i
       Allow from all
     </Directory>
 
-Alternatively to hacking `/trac/chrome/site`, you can directly specify path to static resources using `htdocs_location` configuration option in [trac.ini](wiki/TracIni/):
+Alternatively to hacking `/trac/chrome/site`, you can directly specify path to static resources using `htdocs_location` configuration option in [trac.ini](TracIni/):
 
     [trac]
     htdocs_location = http://yourhost.example.org/trac-htdocs

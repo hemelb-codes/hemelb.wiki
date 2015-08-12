@@ -3,5 +3,5 @@
 <!-- Author: jamespjh -->
 ## Multiscale boundary conditions
 
-* [Velocity-Output boundary conditions](wiki/VelocityOutputBCs/)
-* [Velocity-Input boundary conditions](wiki/VelocityInputBCs/)
+* [Velocity-Output boundary conditions](VelocityOutputBCs/)
+* [Velocity-Input boundary conditions](VelocityInputBCs/)

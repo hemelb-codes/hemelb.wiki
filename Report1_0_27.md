@@ -78,13 +78,13 @@
  * ARCHER application for HemeLB and deformable particles (MB, TK)
   * Met.
  * Rupert knowledge transfer:
-  * [Mercurial repo management](wiki/Mercurial/).
-  * [Setup tool](wiki/SetupToolOverview/).
+  * [Mercurial repo management](Mercurial/).
+  * [Setup tool](SetupToolOverview/).
   * Colloids code.
   * BV.
   * 1D network script.
   * HemeTools
-  * [Poisson solver for velocity inlet.](wiki/LaminarFlowSolver/)
+  * [Poisson solver for velocity inlet.](LaminarFlowSolver/)
  * Nanomaterials:
   * Manage production runs. (DG)
    * Met.

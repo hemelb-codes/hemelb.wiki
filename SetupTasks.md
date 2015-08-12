@@ -114,7 +114,7 @@ See http://www.cgal.org and platform-specific guides (should work either `apt` o
 
 ### VMTK
 
-On [Ubuntu](wiki/SetupTasksUbuntu/), using `apt` without Canopy //may// work.
+On [Ubuntu](SetupTasksUbuntu/), using `apt` without Canopy //may// work.
 Unfortunately the binary installer for VMTK will not work for our purposes, so we have to build it.
 
 VMTK depends on VTK and ITK. These must all have their Python interfaces built too. Further, they must all three be compiled against the same Python interpreter.
