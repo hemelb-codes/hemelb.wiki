@@ -1,19 +1,20 @@
-h2. Key 
-
-* CC: Coalesced communications paper - 5th October [[+1 | week]]
+<!-- Name: Goals0_2_15 -->
+<!-- Version: 6 -->
+<!-- Author: dholmes -->
+## Key
+* CC: Coalesced communications paper - 5th October [+1 week]
 * PV: Physics validation paper - Awaiting feedback from Peter.
-* MS: Multiscale project - 1st November [[No | change]]
-* RH: Rheology paper - 1st November [[No | change]]
-* NBC: Nash Boundary Condition paper - 1st December [[Provisional, | new paper]]
+* MS: Multiscale project - 1st November [No change]
+* RH: Rheology paper - 1st November [No change]
+* NBC: Nash Boundary Condition paper - 1st December [Provisional, new paper]
 * BV: Biology validation paper - UNSCHEDULED, Pending planning on MS and Rheology papers
-* BM: Biomarkers paper - TBD [[This | will be determined following discussions with @neurist people]]
+* BM: Biomarkers paper - TBD [This will be determined following discussions with @neurist people]
 * CL: Colloids project
 * RM: Remodelling project
 * MSC : Second MS paper on coupling - Xmas [provisional] 
 
 
-h2. Goals 
-
+## Goals
 1. Try to set up code and benchmarks on Raven GPU System (AG).
 1. Finish Colloid BCs (DH) [CL]
 1. Further testing of colloids - e.g. thousands of particles (DH) [CL]
@@ -26,7 +27,7 @@ h2. Goals
 1. Define MS science case for paper (DG, RN, TK) [MS]
 1. Finish velocity measuring BCs (DG, JH) [MS]
 1. Write next draft of RSIF paper (DG) [MS]
-1. Plan implementation of velocity imposing BC (RN) [[NBC, | MS]]
+1. Plan implementation of velocity imposing BC (RN) [NBC, MS]
 1. Literature search for Phantom site BC equivalents (TK, RN) [NBC]
 1. Run simulations with LRI retina vasculature model (MB) [RM]
 1. Get pressure data from PyNS and recommission reading pressure from file in HemeLB (MB) [RH]

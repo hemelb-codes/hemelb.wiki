@@ -1,150 +1,142 @@
-[[[[TracGuideToc]]]]
+<!-- Name: TracLinks -->
+<!-- Version: 2 -->
+<!-- Author: trac -->
+# Trac Links
+[[TracGuideToc]]
 
-[[TracLinks]] are a fundamental feature of Trac, because they allow easy hyperlinking between the various entities in the system—such as tickets, reports, changesets, Wiki pages, milestones, and source files—from anywhere [[WikiFormatting]] is used.
+TracLinks are a fundamental feature of Trac, because they allow easy hyperlinking between the various entities in the system—such as tickets, reports, changesets, Wiki pages, milestones, and source files—from anywhere WikiFormatting is used.
 
-[[TracLinks]] are generally of the form *type:id* (where _id_ represents the
+TracLinks are generally of the form *type:id* (where _id_ represents the
 number, name or path of the item) though some frequently used kinds of items
 also have short-hand notations.
 
-h2. Where to use [[TracLinks]] 
+## Where to use TracLinks
+You can use TracLinks in:
 
-You can use [[TracLinks]] in:
+ * Source code (Subversion) commit messages
+ * Wiki pages
+ * Full descriptions for tickets, reports and milestones
 
-* Source code (Subversion) commit messages
-* Wiki pages
-* Full descriptions for tickets, reports and milestones
+and any other text fields explicitly marked as supporting WikiFormatting.
 
-and any other text fields explicitly marked as supporting [[WikiFormatting]].
+## Overview
 
-h2. Overview 
-
-
-||||||
-<pre><code>#!td
- Wiki pages :: `[[CamelCase]]` or `wiki:[[CamelCase]]`
+||= Wiki Markup =||= Display =||
+{{{#!td
+ Wiki pages :: `CamelCase` or `wiki:CamelCase`
  Parent page :: `[..]`
  Tickets :: `#1` or `ticket:1`
  Ticket comments :: `comment:1:ticket:2`
  Reports :: `{1}` or `report:1`
  Milestones :: `milestone:1.0`
  Attachment :: `attachment:example.tgz` (for current page attachment), `attachment:attachment.1073.diff:ticket:944` (absolute path)
- Changesets :: `r1`, `[[1]`, | `changeset:1` or (restricted) `[1/trunk]]`, `changeset:1/trunk`
- Revision log :: `r1:3`, `[[1:3]` | or `log:@1:3`, `log:trunk@1:3`, `[2:5/trunk]]`
+ Changesets :: `r1`, `[1]`, `changeset:1` or (restricted) `[1/trunk]`, `changeset:1/trunk`
+ Revision log :: `r1:3`, `[1:3]` or `log:@1:3`, `log:trunk@1:3`, `[2:5/trunk]`
  Diffs :: `diff:@1:3`, `diff:plugins/0.12/mercurial-plugin@9128:9953`,
           `diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default` 
           or `diff:trunk/trac@3538//sandbox/vc-refactoring@3539`
  Files :: `source:trunk/COPYING`, `source:/trunk/COPYING@200` (at version 200), `source:/trunk/COPYING@200#L25` (at version 200, line 25)
-</code></pre>
-<pre><code>#!td
- Wiki pages :: [[CamelCase]] or wiki:[[CamelCase]]
+}}}
+{{{#!td
+ Wiki pages :: CamelCase or wiki:CamelCase
  Parent page :: [..]
  Tickets :: #1 or ticket:1
  Ticket comments :: comment:1:ticket:2 
  Reports :: {1} or report:1
  Milestones :: milestone:1.0
  Attachment :: attachment:example.tgz (for current page attachment), attachment:attachment.1073.diff:ticket:944 (absolute path)
- Changesets :: r1, [[1], | changeset:1 or (restricted) [1/trunk]], changeset:1/trunk
- Revision log :: r1:3, [[1:3] | or log:@1:3, log:trunk@1:3, [2:5/trunk]]
+ Changesets :: r1, [1], changeset:1 or (restricted) [1/trunk], changeset:1/trunk
+ Revision log :: r1:3, [1:3] or log:@1:3, log:trunk@1:3, [2:5/trunk]
  Diffs :: diff:@1:3, diff:plugins/0.12/mercurial-plugin@9128:9953,
           diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default 
           or diff:trunk/trac@3538//sandbox/vc-refactoring@3539
  Files :: source:trunk/COPYING, source:/trunk/COPYING@200 (at version 200), source:/trunk/COPYING@200#L25 (at version 200, line 25)
-</code></pre>
+}}}
 
-*Note:* The wiki:[[CamelCase]] form is rarely used, but it can be convenient to refer to
-pages whose names do not follow [[WikiPageNames]] rules, i.e., single words,
-non-alphabetic characters, etc. See [[WikiPageNames]] for more about features specific
+*Note:* The wiki:CamelCase form is rarely used, but it can be convenient to refer to
+pages whose names do not follow WikiPageNames rules, i.e., single words,
+non-alphabetic characters, etc. See WikiPageNames for more about features specific
 to links to Wiki page names.
 
 
-<pre><code>#!table class=""
+{{{#!table class=""
 |||| Trac links using the full (non-shorthand) notation can also be given a custom link title like this: ||
 {{{#!td
-{{{
-[[ticket:1 | This is a link to ticket number one]] or
-[[[ticket:1|This | is another link to ticket number one]]].
-</code></pre>
+
+    [ticket:1 This is a link to ticket number one] or
+    [[ticket:1|This is another link to ticket number one]].
 }}}
-<pre><code>#!td
-[[ticket:1 | This is a link to ticket number one]] or
-[[[ticket:1|This | is another link to ticket number one]]].
-</code></pre>
+{{{#!td
+[ticket:1 This is a link to ticket number one] or
+[[ticket:1|This is another link to ticket number one]].
+}}}
 |--------------------------------------------------------------------------------------
 |||| If the title is omitted, only the id (the part after the colon) is displayed:  ||
-<pre><code>#!td
-{{{
-[[ticket:1] | or [[ticket:2]]]
-</code></pre>
+{{{#!td
+
+    [ticket:1] or [[ticket:2]]
 }}}
-<pre><code>#!td
-[[ticket:1] | or [[ticket:2]]]
-</code></pre>
+{{{#!td
+[ticket:1] or [[ticket:2]]
+}}}
 |--------------------------------------------------------------------------------------
 |||| `wiki` is the default if the namespace part of a full link is omitted:  || 
-<pre><code>#!td
-{{{
-[[[[SandBox]] | the sandbox]] or
-[[[[[SandBox]]|the | sandbox]]]
-</code></pre>
+{{{#!td
+
+    [SandBox the sandbox] or
+    [[SandBox|the sandbox]]
 }}}
-<pre><code>#!td
-[[[[SandBox]] | the sandbox]] or
-[[[[[SandBox]]|the | sandbox]]]
-</code></pre>
+{{{#!td
+[SandBox the sandbox] or
+[[SandBox|the sandbox]]
+}}}
 |--------------------------------------------------------------------------------------
 |||| The short form _realm:target_ can also be wrapped within a <...> pair, [[br]] which allow for arbitrary characters (i.e. anything but >)  ||
-<pre><code>#!td
-{{{
-<wiki:Strange(page@!)>
-</code></pre>
+{{{#!td
+
+    <wiki:Strange(page@!)>
 }}}
-<pre><code>#!td
+{{{#!td
 <wiki:Strange(page@!)>
-</code></pre>
+}}}
 }}}
 
-[[TracLinks]] are a very simple idea, but actually allow quite a complex network of information. In practice, it's very intuitive and simple to use, and we've found the "link trail" extremely helpful to better understand what's happening in a project or why a particular change was made.
+TracLinks are a very simple idea, but actually allow quite a complex network of information. In practice, it's very intuitive and simple to use, and we've found the "link trail" extremely helpful to better understand what's happening in a project or why a particular change was made.
 
 
-h2. Advanced use of [[TracLinks]] 
+## Advanced use of TracLinks
 
-
-h3. Relative links 
-
+### Relative links
 
 To create a link to a specific anchor in a page, use '#':
-<pre><code>
- [[#Relativelinks | relative links] or [[#Relativelinks|relative links]]]
-</code></pre>
+
+     [#Relativelinks relative links] or [[#Relativelinks|relative links]]
 Displays:
-  [[#Relativelinks | relative links] or [[#Relativelinks|relative links]]]
+  [#Relativelinks relative links] or [[#Relativelinks|relative links]]
 
 Hint: when you move your mouse over the title of a section, a '¶' character will be displayed. This is a link to that specific section and you can use this to copy the `#...` part inside a relative link to an anchor.
 
-To create a link to a [[trac:[[SubWiki]] | [[SubWiki]]]]-page just use a '/':
-<pre><code>
- [[WikiPage]]/Sub[[WikiPage]] or ./Sub[[WikiPage]]
-</code></pre>
+To create a link to a [trac:SubWiki SubWiki]-page just use a '/':
 
-To link from a [[trac:[[SubWiki]] | [[SubWiki]]]] page to a parent, simply use a '..':
-<pre><code>
-  [[..] | or [[..]]]
-</code></pre>
-  [[..] | or [[..]]]
+     WikiPage/SubWikiPage or ./SubWikiPage
 
-To link from a [[trac:[[SubWiki]] | [[SubWiki]]] page to a [=#sibling sibling]] page, use a '../':
-<pre><code>
-  [[../Sibling | see next sibling] or [[../Sibling|see next sibling]]]
-</code></pre>
-  [[../Sibling | see next sibling] or [[../Sibling|see next sibling]]]
+To link from a [trac:SubWiki SubWiki] page to a parent, simply use a '..':
+
+      [..] or [[..]]
+  [..] or [[..]]
+
+To link from a [trac:SubWiki SubWiki] page to a [=#sibling sibling] page, use a '../':
+
+      [../Sibling see next sibling] or [[../Sibling|see next sibling]]
+  [../Sibling see next sibling] or [[../Sibling|see next sibling]]
 
 But in practice you often won't need to add the `../` prefix to link to a sibling page.
 For resolving the location of a wiki link, it's the target page closest in the hierarchy
 to the page where the link is written which will be selected. So for example, within 
 a sub-hierarchy, a sibling page will be targeted in preference to a toplevel page.
-This makes it easy to copy or move pages to a sub-hierarchy by [[[[WikiNewPage]]#renaming|renaming]] without having to adapt the links.
+This makes it easy to copy or move pages to a sub-hierarchy by [[WikiNewPage#renaming|renaming]] without having to adapt the links.
 
-In order to link explicitly to a [[=#toplevel | toplevel]] Wiki page,
+In order to link explicitly to a [=#toplevel toplevel] Wiki page,
 use the `wiki:/` prefix.
 Be careful **not** to use the `/` prefix alone, as this corresponds to the
 [#Server-relativelinks] syntax and with such a link you will lack the `/wiki/` 
@@ -153,23 +145,20 @@ part in the resulting URL.
 _(Changed in 0.11)_ Note that in Trac 0.10, using e.g. `[../newticket]`  may have worked for linking to the `/newticket` top-level URL, but since 0.11, such a link will stay in the wiki namespace and therefore link to a sibling page. 
 See [#Server-relativelinks] for the new syntax.
 
-h3. [[InterWiki]] links 
+### InterWiki links
 
+Other prefixes can be defined freely and made to point to resources in other Web applications. The definition of those prefixes as well as the URLs of the corresponding Web applications is defined in a special Wiki page, the InterMapTxt page. Note that while this could be used to create links to other Trac environments, there's a more specialized way to register other Trac environments which offers greater flexibility.
 
-Other prefixes can be defined freely and made to point to resources in other Web applications. The definition of those prefixes as well as the URLs of the corresponding Web applications is defined in a special Wiki page, the [[InterMapTxt]] page. Note that while this could be used to create links to other Trac environments, there's a more specialized way to register other Trac environments which offers greater flexibility.
+### InterTrac links
 
-h3. [[InterTrac]] links 
+This can be seen as a kind of InterWiki link specialized for targeting other Trac projects.
 
+Any type of Trac link can be written in one Trac environment and actually refer to resources in another Trac environment. All that is required is to prefix the Trac link with the name of the other Trac environment followed by a colon. The other Trac environment must be registered on the InterTrac page. 
 
-This can be seen as a kind of [[InterWiki]] link specialized for targeting other Trac projects.
+A distinctive advantage of InterTrac links over InterWiki links is that the shorthand form of Trac links (e.g. `{}`, `r`, `#`) can also be used. For example if T was set as an alias for Trac, links to Trac tickets can be written #T234, links to Trac changesets can be written [trac 1508].
+See InterTrac for the complete details. 
 
-Any type of Trac link can be written in one Trac environment and actually refer to resources in another Trac environment. All that is required is to prefix the Trac link with the name of the other Trac environment followed by a colon. The other Trac environment must be registered on the [[InterTrac]] page. 
-
-A distinctive advantage of [[InterTrac]] links over [[InterWiki]] links is that the shorthand form of Trac links (e.g. `{}`, `r`, `#`) can also be used. For example if T was set as an alias for Trac, links to Trac tickets can be written #T234, links to Trac changesets can be written [[trac | 1508]].
-See [[InterTrac]] for the complete details. 
-
-h3. Server-relative links 
-
+### Server-relative links
 
 It is often useful to be able to link to objects in your project that
 have no built-in Trac linking mechanism, such as static resources, `newticket`,
@@ -178,85 +167,76 @@ a shared `/register` page on the server, etc.
 To link to resources inside the project, use either an absolute path from the project root, 
 or a relative link from the URL of the current page (_Changed in 0.11_):
 
-<pre><code>
-[[/newticket | Create a new ticket] or [[//newticket|Create a new ticket]]]
-[[/ | home] or [[/|home]]]
-</code></pre>
 
-Display: [[/newticket | Create a new ticket] or [[//newticket|Create a new ticket]]]
-[[/ | home] or [[/|home]]]
+    [/newticket Create a new ticket] or [[//newticket|Create a new ticket]]
+    [/ home] or [[/|home]]
+
+Display: [/newticket Create a new ticket] or [[//newticket|Create a new ticket]]
+[/ home] or [[/|home]]
 
 To link to another location on the server (possibly outside the project but on the same host), use the `//` prefix (_Changed in 0.11_):
 
-<pre><code>
-[[//register | Register Here] or [[//register|Register Here]]]
-</code></pre>
 
-Display: [[//register | Register Here] or [[//register|Register Here]]]
+    [//register Register Here] or [[//register|Register Here]]
 
-h3. Quoting space in [[TracLinks]] 
+Display: [//register Register Here] or [[//register|Register Here]]
 
+### Quoting space in TracLinks
 
-Immediately after a [[TracLinks]] prefix, targets containing space characters should
+Immediately after a TracLinks prefix, targets containing space characters should
 be enclosed in a pair of quotes or double quotes.
 Examples:
-* !wiki:"The whitespace convention"
-* !attachment:'the file.txt' or
-* !attachment:"the file.txt" 
-* !attachment:"the file.txt:ticket:123" 
+ * !wiki:"The whitespace convention"
+ * !attachment:'the file.txt' or
+ * !attachment:"the file.txt" 
+ * !attachment:"the file.txt:ticket:123" 
 
-Note that by using [trac:[[WikiCreole]]] style links, it's quite natural to write links containing spaces:
-* ![[[The | whitespace convention]]]
-* ![[[attachment:the | file.txt]]]
+Note that by using [trac:WikiCreole] style links, it's quite natural to write links containing spaces:
+ * ![[The whitespace convention]]
+ * ![[attachment:the file.txt]]
 
-h3. Escaping Links 
-
+### Escaping Links
 
 To prevent parsing of a TracLink, you can escape it by preceding it with a '!' (exclamation mark).
-<pre><code>
- !No[[LinkHere]].
- ![42] is not a link either.
-</code></pre>
+
+     !NoLinkHere.
+     ![42] is not a link either.
 
 Display:
- !No[[LinkHere]].
+ NoLinkHere.
  ![42] is not a link either.
 
 
-h3. Parameterized Trac links 
-
+### Parameterized Trac links
 
 Many Trac resources have more than one way to be rendered, depending on some extra parameters. For example, a Wiki page can accept a `version` or a `format` parameter, a report can make use of dynamic variables, etc.
 
 Trac links can support an arbitrary set of parameters, written in the same way as they would be for the corresponding URL. Some examples:
- - `wiki:[[WikiStart]]?format=txt`
+ - `wiki:WikiStart?format=txt`
  - `ticket:1?version=1`
- - `[[/newticket?component=module1 | create a ticket for module1]]`
- - `[[/newticket?summary=Add+short+description+here | create a ticket with URL with spaces]]`
+ - `[/newticket?component=module1 create a ticket for module1]`
+ - `[/newticket?summary=Add+short+description+here create a ticket with URL with spaces]`
 
 
-h2. [[TracLinks]] Reference 
-
+## TracLinks Reference
 The following sections describe the individual link types in detail, as well as notes on advanced usage of links.
 
-h3. attachment: links 
-
+### attachment: links
 
 The link syntax for attachments is as follows:
-* !attachment:the_file.txt creates a link to the attachment the_file.txt of the current object
-* !attachment:the_file.txt:wiki:[[MyPage]] creates a link to the attachment the_file.txt of the MyPage wiki page
-* !attachment:the_file.txt:ticket:753 creates a link to the attachment the_file.txt of the ticket 753
+ * !attachment:the_file.txt creates a link to the attachment the_file.txt of the current object
+ * !attachment:the_file.txt:wiki:MyPage creates a link to the attachment the_file.txt of the MyPage wiki page
+ * !attachment:the_file.txt:ticket:753 creates a link to the attachment the_file.txt of the ticket 753
 
 Note that the older way, putting the filename at the end, is still supported: !attachment:ticket:753:the_file.txt.
 
 If you'd like to create a direct link to the content of the attached file instead of a link to the attachment page, simply use `raw-attachment:` instead of `attachment:`.
 
-This can be useful for pointing directly to an HTML document, for example. Note that for this use case, you'd have to allow the web browser to render the content by setting `[[attachment] | render_unsafe_content = yes` (see [[TracIni]]#attachment-section). Caveat: only do that in environments for which you're 100% confident you can trust the people who are able to attach files, as otherwise this would open up your site to [wikipedia:Cross-site_scripting cross-site scripting]] attacks.
+This can be useful for pointing directly to an HTML document, for example. Note that for this use case, you'd have to allow the web browser to render the content by setting `[attachment] render_unsafe_content = yes` (see TracIni#attachment-section). Caveat: only do that in environments for which you're 100% confident you can trust the people who are able to attach files, as otherwise this would open up your site to [wikipedia:Cross-site_scripting cross-site scripting] attacks.
 
 See also [#export:links].
 
-h3. comment: links 
-
+### comment: links
 
 When you're inside a given ticket, you can simply write e.g. !comment:3 to link to the third change comment.
 It is possible to link to a comment of a specific ticket from anywhere using one of the following syntax:
@@ -267,18 +247,15 @@ It is also possible to link to the ticket's description using one of the followi
  - `comment:description:ticket:123`
  - `ticket:123#comment:description`
 
-h3. query: links 
+### query: links
 
+See TracQuery#UsingTracLinks and [#ticket:links].
 
-See [[TracQuery]]#[[UsingTracLinks]] and [#ticket:links].
+### search: links
 
-h3. search: links 
+See TracSearch#SearchLinks 
 
-
-See [[TracSearch]]#[[SearchLinks]] 
-
-h3. ticket: links 
-
+### ticket: links
  _alias:_ `bug:`
 
 Besides the obvious `ticket:id` form, it is also possible to specify a list of tickets or even a range of tickets instead of the `id`. This generates a link to a custom query view containing this fixed set of tickets.
@@ -289,8 +266,7 @@ Example:
 
 _(since Trac 0.11)_
 
-h3. timeline: links 
-
+### timeline: links
 
 Links to the timeline can be created by specifying a date in the ISO:8601 format. The date can be optionally followed by a time specification. The time is interpreted as being UTC time, but alternatively you can specify your local time, followed by your timezone if you don't want to compute the UTC time.
 
@@ -302,20 +278,17 @@ Examples:
 
 _(since Trac 0.11)_
 
-h3. wiki: links 
+### wiki: links
 
+See WikiPageNames and [#QuotingspaceinTracLinks quoting space in TracLinks] above.
 
-See [[WikiPageNames]] and [[#[[QuotingspaceinTracLinks]] | quoting space in [[TracLinks]]]] above.
-
-h3. Version Control related links 
-
+### Version Control related links
 
 It should be noted that multiple repository support works by creating a kind of virtual namespace for versioned files in which the toplevel folders correspond to the repository names. Therefore, in presence of multiple repositories, a _/path_ specification in the syntax of links detailed below should start with the name of the repository. If omitted, the default repository is used. In case a toplevel folder of the default repository has the same name as a repository, the latter "wins". One can always access such folder by fully qualifying it (the default repository can be an alias of a named repository, or conversely, it is always possible to create an alias for the default repository, ask your Trac administrator).
 
 For example, `source:/trunk/COPYING` targets the path `/trunk/COPYING` in the default repository, whereas `source:/projectA/trunk/COPYING` targets the path `/trunk/COPYING` in the repository named `projectA`. This can be the same file if `'projectA'` is an alias to the default repository or if `''` (the default repository) is an alias to `'projectA'`.
 
-h4. source: links 
-
+#### source: links
  _aliases:_ `browser:`, `repos:`
 
 The default behavior for a source:/some/path link is to open the browser in that directory directory 
@@ -335,20 +308,18 @@ Finally, one can also highlight an arbitrary set of lines:
 
 Note that in presence of multiple repositories, the name of the repository is simply integrated in the path you specify for `source:` (e.g. `source:reponame/trunk/README`). _(since 0.12)_
 
-h4. export: links 
-
+#### export: links
 
 To force the download of a file in the repository, as opposed to displaying it in the browser, use the `export` link.  Several forms are available:
-* `export:/some/file` - get the HEAD revision of the specified file
-* `export:123:/some/file` - get revision 123 of the specified file
-* `export:/some/file@123` - get revision 123 of the specified file
+ * `export:/some/file` - get the HEAD revision of the specified file
+ * `export:123:/some/file` - get revision 123 of the specified file
+ * `export:/some/file@123` - get revision 123 of the specified file
 
-This can be very useful for displaying XML or HTML documentation with correct stylesheets and images, in case that has been checked in into the repository. Note that for this use case, you'd have to allow the web browser to render the content by setting `[browser] render_unsafe_content = yes` (see [[TracIni]]#browser-section), otherwise Trac will force the files to be downloaded as attachments for security concerns. 
+This can be very useful for displaying XML or HTML documentation with correct stylesheets and images, in case that has been checked in into the repository. Note that for this use case, you'd have to allow the web browser to render the content by setting `[browser] render_unsafe_content = yes` (see TracIni#browser-section), otherwise Trac will force the files to be downloaded as attachments for security concerns. 
 
 If the path is to a directory in the repository instead of a specific file, the source browser will be used to display the directory (identical to the result of `source:/some/dir`).
 
-h4. log: links 
-
+#### log: links
 
 The `log:` links are used to display revision ranges. In its simplest form, it can link to the latest revisions of the specified path, but it can also support displaying an arbitrary set of revisions.
  - `log:/` - the latest revisions starting at the root of the repository
@@ -367,5 +338,5 @@ Finally, note that in all of the above, a revision range can be written either a
 In the presence of multiple repositories, the name of the repository should be specified as the first part of the path, e.g. `log:repos/branches` or `[20-40/repos]`.
 
 ----
-See also: [[WikiFormatting]], [[TracWiki]], [[WikiPageNames]], [[InterTrac]], [[InterWiki]]
+See also: WikiFormatting, TracWiki, WikiPageNames, InterTrac, InterWiki
  

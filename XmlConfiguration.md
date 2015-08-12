@@ -1,28 +1,29 @@
+<!-- Name: XmlConfiguration -->
+<!-- Version: 22 -->
+<!-- Author: miguel -->
+# Main XML configuration file
+
 Older versions of the file were inconsistent and odd. From Oct 2013, use only versions with a version tag.
 
-h2. Version 3 
-
+## Version 3
 All parameters that correspond to a property of the modelled system should be given as follows:
-<pre><code>
-<$NAME value="$VALUE" unit="$UNITS" />
-</code></pre>
+
+    <$NAME value="$VALUE" unit="$UNITS" />
 where:
-* `$NAME` is a descriptive (considering the context of containing elements) name for the physical quantity;
-* `$UNITS` is a string specifying the units in which the value is given; and,
-* `$VALUE` is a string which can be converted to the C++ type of the quantity (`T`) by `operator>>(stream&, T&)`.
+ * `$NAME` is a descriptive (considering the context of containing elements) name for the physical quantity;
+ * `$UNITS` is a string specifying the units in which the value is given; and,
+ * `$VALUE` is a string which can be converted to the C++ type of the quantity (`T`) by `operator>>(stream&, T&)`.
 For example:
-<pre><code>
-<step_length value="0.0001" units="s" />
-</code></pre>
+
+    <step_length value="0.0001" units="s" />
 or:
-<pre><code>
-<position value="(0.0,0.0,0.05)" units="m" />
-</code></pre>
+
+    <position value="(0.0,0.0,0.05)" units="m" />
 (since `operator>>` has been overriden to parse such a string into a `util::Vector3D<float>`)
 
 * `<hemelbsettings version="int">` - root element. It MUST have a version attribute, an integer. This is currently 2
   * Required: `<simulation>`  - specify some global properties of the simulation, main time-related
-    * Required: `<stresstype value="int">` - the type of stresses to calculate. Must correspond to the `enum hemelb::lb::[[StressTypes]]`
+    * Required: `<stresstype value="int">` - the type of stresses to calculate. Must correspond to the `enum hemelb::lb::StressTypes`
     * Required: `<step_length value="float" units="s" />` - the length of a time step; units must be s (seconds)
     * Required: `<steps value="int" units="lattice" />` - the length of the main simulation; units must be lattice
     * Required: `<voxel_size value="float" units="m" />` - the voxel size in the gmy file
@@ -81,7 +82,7 @@ or:
         * `type="plane"` - all lattice points within sqrt(3)*voxel size of the specified plane
           * Required: `<point value="(x,y,z)" units="m" />`
           * Required: `<normal value="(x,y,z)" units="dimensionless" />`
-          * Optional: `<radius value="float" units="m" />` If absent assume r => infinite plane
+          * Optional: `<radius value="float" units="m" />` If absent assume r == 0, => infinite plane
         * `type="line"` - all lattice points close to a finite line between the two points specified
           * Required twice: `<point value="(x,y,z)" units="m" />`
         * `type="surfacepoint"` - all lattice points close to the points specified

@@ -1,22 +1,29 @@
+<!-- Name: PublicationPlan -->
+<!-- Version: 10 -->
+<!-- Author: miguel -->
+# Plan for Publications based on HemeLB (2014)
+
 Preliminary discussion:
-* Weighted decomposition journal paper.
-* NHNN validation (Aditya's work).
-* 3D-3D coupling (PALABOS-HemeLB, CER2EBRAL).
-* Other aspects of physics validation (e.g. haemodynamics/forcing/biocolloids).
-* Comparison against Finite Volume with Alistair Revell (U. Manchester).
-* Work with Moorfields eye hospital.
-* Quasi-static dynamics.
-* RBC models (depends on ARCHER funding).
-* Vascular remodelling.
+ * Weighted decomposition journal paper.
+ * NHNN validation (Aditya's work).
+ * 3D-3D coupling (PALABOS-HemeLB, CER2EBRAL).
+ * Other aspects of physics validation (e.g. haemodynamics/forcing/biocolloids).
+ * Comparison against Finite Volume with Alistair Revell (U. Manchester).
+ * Work with Moorfields eye hospital.
+ * Quasi-static dynamics.
+ * RBC models (depends on ARCHER funding).
+ * Vascular remodelling.
+
+# Plan for Publications based on HemeLB (2013 Q1-2)
 
 Running:
 
 * PVR: Physics validation revision (RN 20%).
 * NBC: Nash Boundary Condition paper (RN 80%).
-* Submit abstract to DSFD (5th March).
+ * Submit abstract to DSFD (5th March).
 * Traction estimates for LRI (MOB 80%).
 * Vascular remodelling (FSG) (MOB 20%).
-* Find and submit to biomedical eng. conference.
+ * Find and submit to biomedical eng. conference.
 * Heart rate sampling (DG 100%).
 
 Queued:
@@ -25,8 +32,10 @@ Queued:
 * CL: Colloids project.
 * Multiscale follow-up.
 * JYU collaboration.
-* BM: Biomarkers paper [[This | will be determined following discussions with @neurist people]]
+* BM: Biomarkers paper [This will be determined following discussions with @neurist people]
 
+
+# Plan for Publications based on HemeLB (November 2011 – April 2012)
 
 *Strategy:* We consider that HemeLB is approaching the level of functionality necessary to be used for production runs. Before this can be done, a good characterization of the code performance and accuracy needs to be carried out. The output of this task will be a series of reference papers that, in future publications, can be cited when arguing about HemeLB’s accuracy and performance.
 
@@ -35,8 +44,7 @@ HemeLB version 0.1 was recently released internally. Version 0.1 will be used to
 *Target journals/conferences:* Supercomputing 2012, DSFD 2012, Phil. Trans. A, Phys. Rev. E, J. Biomech. Eng.  _(please complete)_
 
 
-h2. Paper A: Validation 
-
+## Paper A: Validation
 
 A paper or series of papers establishing against analytical solutions, other LB codes, and physical intuition, the correctness of HemeLB physics. This paper will cover many combinations of choices from each of several parameters for runs. Ideally the full combinatoric product of these options will be covered, but this depends on available simulation time:
 
@@ -59,8 +67,7 @@ The paper will evaluate the accuracy and stability of the various BCs in 3D comp
 
 Authors: Nash, Carver, Bernabeu,  Hetherington, Coveney. (Nash and Carver joint first? Two papers?)
 
-h2. Paper B: Generalised Newtonian rheology 
-
+## Paper B: Generalised Newtonian rheology
 
 Title: "Validation of a generalised Newtonian fluid framework for a massively parallel LB sparse solver"
 
@@ -71,8 +78,7 @@ Authors: Bernabeu, Nash, Carver, Hetherington, Coveney.
 * Performance comparison.
 * Evaluation of impact on wall shear stress in simulations with realistic geometries (aneurysms, complete brain vasculature). This will hopefully help justifying the use of generalised Newtonian models in future work related to tissue remodelling.
 
-h2. Paper C: Performance measurement 
-
+## Paper C: Performance measurement
 
 A paper covering the efficiency of HemeLB, by comparison with OpenLB. Again, this will cover the combinatoric product of several factors.
 Part of HemeLB contribution to CRESTA.

@@ -1,5 +1,7 @@
-h2. Sprint Goals for 0.2.2 
-
+<!-- Name: Goals0_2_2 -->
+<!-- Version: 9 -->
+<!-- Author: miguel -->
+## Sprint Goals for 0.2.2
 
 1. Build performance model for HemeLB and compare to performance at small core counts (DG)
 2. Characterise performance as a function of sparseness (DG)

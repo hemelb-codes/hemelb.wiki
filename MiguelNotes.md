@@ -1,181 +1,180 @@
+<!-- Name: MiguelNotes -->
+<!-- Version: 19 -->
+<!-- Author: miguel -->
 Notes that sometimes come handy:
-* Getting KDiff3 to work properly with `hg merge` in MacOSX "here":http://mercurial.selenic.com/wiki/KDiff3
+ * Getting KDiff3 to work properly with `hg merge` in MacOSX [here](http://mercurial.selenic.com/wiki/KDiff3)
 
-* Running the snapshot converter as a module
-<pre><code>
-env PYTHONPATH=/Users/mobernabeu/Documents/workspace/hemelb/Tools:$PYTHONPATH python -m hemeTools.converters.[[SnapshotUnstructuredGridReader]] ../../network_0_125mm.gmy snapshot_020000.dat
-</code></pre>
+ * Running the snapshot converter as a module
 
-* Having a quick look at the number of blocks/sites in a geometry
-<pre><code>
-env PYTHONPATH=/Users/mobernabeu/Documents/workspace/hemelb/Tools:$PYTHONPATH python /Users/mobernabeu/Documents/workspace/hemelb/Scripts/GmyParser.py config.gmy
-</code></pre>
+    env PYTHONPATH=/Users/mobernabeu/Documents/workspace/hemelb/Tools:$PYTHONPATH python -m hemeTools.converters.SnapshotUnstructuredGridReader ../../network_0_125mm.gmy snapshot_020000.dat
 
-* NumPy for MATLAB users: "here":http://www.scipy.org/NumPy_for_Matlab_Users
+ * Having a quick look at the number of blocks/sites in a geometry
 
-* Animated solutions of Womersley flow: http://lions.math.hr/tok-kroz-cijev/tekstovi/womersley/womersley_en.html
+    env PYTHONPATH=/Users/mobernabeu/Documents/workspace/hemelb/Tools:$PYTHONPATH python /Users/mobernabeu/Documents/workspace/hemelb/Scripts/GmyParser.py config.gmy
 
-* Building with options remotely: 
-<pre><code>
-fab localhost sync configure_code_only:HEMELB_KERNEL=NNCY build_code_only install_code_only
-</code></pre>
+ * NumPy for MATLAB users: [here](http://www.scipy.org/NumPy_for_Matlab_Users)
 
-* Merging mercurial branches: http://stackoverflow.com/questions/2237222/how-to-correctly-close-a-feature-branch-in-mercurial
+ * Animated solutions of Womersley flow: http://lions.math.hr/tok-kroz-cijev/tekstovi/womersley/womersley_en.html
 
-* Building the setup tool from `hemelb/Tools/setuptool`:
-<pre><code>
-python setup.py build_ext --inplace
-</code></pre>
+ * Building with options remotely: 
 
-* Running the setup tool from `/Users/mobernabeu/Documents/workspace/hemelb/Tools/setuptool`
-<pre><code>
-env PYTHONPATH=$CWD:$PYTHONPATH scripts/hemelb-setup
-</code></pre>
+    fab localhost sync configure_code_only:HEMELB_KERNEL=NNCY build_code_only install_code_only
 
-* In order to do a "make clean" of the setup tool you need to get rid of (relative to `hemelb/Tools/setuptool`)
-<pre><code>
-build/
-[[HemeLbSetupTool]]/Model/_Generation.so
-[[HemeLbSetupTool]]/Model/Generation.py 
-[[HemeLbSetupTool]]/Model/Generation/Wrap.cpp
-</code></pre>
+ * Merging mercurial branches: http://stackoverflow.com/questions/2237222/how-to-correctly-close-a-feature-branch-in-mercurial
 
-* Checkout a user project: go into `trunk/projects` and `svn co https://chaste.cs.ox.ac.uk/svn/Chaste/projects/{ozzy,[[VascularRemodelling]]}`
+# Setup tool
+ * Building the setup tool from `hemelb/Tools/setuptool`:
 
-<pre><code>
-fab hector15[[LbgkBflLadd]] sync code_only
-fab hector15[[LbgkBflLadd]] hemelb:config=Cylinder_Re1.0_D20_Axis29_Ioletvelocity,cores=64,wall_time="0:20:0"
-</code></pre>
+    python setup.py build_ext --inplace
 
-<pre><code>
-+hectorLRIruns:
-+  import: hector
-+  cmake_options:
-+    HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
-+    CMAKE_CXX_COMPILER: "CC"
-+    CMAKE_C_COMPILER: "cc"
-+    CMAKE_CXX_FLAGS_RELEASE: ""
-+    HEMELB_OPTIMISATION: "-O3"
-+    HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
-+    CTEMPLATE_PATCH_ALIGN: "ON"
-+    HEMELB_WALL_BOUNDARY: BFL
-+    HEMELB_KERNEL: NNCYMOUSE
-+    HEMELB_WALL_INLET_BOUNDARY: NASHZEROTHORDERPRESSUREBFL
-+    HEMELB_WALL_OUTLET_BOUNDARY: NASHZEROTHORDERPRESSUREBFL
-+  job_name_template: '${config}_${build_number}_${machine_name}_LRI_$cores'
-+  install_path_template: '$work_path/install/FabricHemelb_LRI'
-</code></pre>
+ * Running the setup tool from `/Users/mobernabeu/Documents/workspace/hemelb/Tools/setuptool`
 
-<pre><code>
-hector15[[LbgkSbb]]:
-  import: hector
-  cmake_options: 
-    HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
-    CMAKE_CXX_COMPILER: "CC"
-    CMAKE_C_COMPILER: "cc"
-    CMAKE_CXX_FLAGS_RELEASE: ""
-    HEMELB_OPTIMISATION: "-O3"
-    HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
-    CTEMPLATE_PATCH_ALIGN: "ON"
-    HEMELB_LATTICE: [[D3Q15]]
-    HEMELB_WALL_BOUNDARY: SIMPLEBOUNCEBACK
-    HEMELB_KERNEL: LBGK
-  job_name_template: '${config}_${build_number}_${machine_name}_15_LBGK_SBB_$cores'
-  install_path_template: '$work_path/install/FabricHemelb_15_LBGK_SBB'
+    env PYTHONPATH=$CWD:$PYTHONPATH scripts/hemelb-setup
 
-hector15[[LbgkBfl]]:
-  import: hector
-  cmake_options:
-    HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
-    CMAKE_CXX_COMPILER: "CC"
-    CMAKE_C_COMPILER: "cc"
-    CMAKE_CXX_FLAGS_RELEASE: ""
-    HEMELB_OPTIMISATION: "-O3"
-    HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
-    CTEMPLATE_PATCH_ALIGN: "ON"
-    HEMELB_LATTICE: [[D3Q15]]
-    HEMELB_WALL_BOUNDARY: BFL
-    HEMELB_KERNEL: LBGK
-  job_name_template: '${config}_${build_number}_${machine_name}_15_LBGK_BFL_$cores'
-  install_path_template: '$work_path/install/FabricHemelb_15_LBGK_BFL'
+ * In order to do a "make clean" of the setup tool you need to get rid of (relative to `hemelb/Tools/setuptool`)
 
-hector15[[LbgkSbbLadd]]:
-  import: hector
-  cmake_options:
-    HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
-    CMAKE_CXX_COMPILER: "CC"
-    CMAKE_C_COMPILER: "cc"
-    CMAKE_CXX_FLAGS_RELEASE: ""
-    HEMELB_OPTIMISATION: "-O3"
-    HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
-    CTEMPLATE_PATCH_ALIGN: "ON"
-    HEMELB_LATTICE: [[D3Q15]]
-    HEMELB_KERNEL: LBGK
-    HEMELB_IOLET_BOUNDARY: LADDIOLET
-    HEMELB_WALL_IOLET_BOUNDARY: LADDIOLETSBB
-  job_name_template: '${config}_${build_number}_${machine_name}_15_LBGK_SBB_LADD_$cores'
-  install_path_template: '$work_path/install/FabricHemelb_15_LBGK_SBB_LADD'
+    build/
+    HemeLbSetupTool/Model/_Generation.so
+    HemeLbSetupTool/Model/Generation.py 
+    HemeLbSetupTool/Model/Generation/Wrap.cpp
 
-hector15[[LbgkBflLadd]]:
-  import: hector
-  cmake_options:
-    HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
-    CMAKE_CXX_COMPILER: "CC"
-    CMAKE_C_COMPILER: "cc"
-    CMAKE_CXX_FLAGS_RELEASE: ""
-    HEMELB_OPTIMISATION: "-O3"
-    HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
-    CTEMPLATE_PATCH_ALIGN: "ON"
-    HEMELB_LATTICE: [[D3Q15]]
-    HEMELB_WALL_BOUNDARY: BFL
-    HEMELB_KERNEL: LBGK
-    HEMELB_IOLET_BOUNDARY: LADDIOLET
-    HEMELB_WALL_IOLET_BOUNDARY: LADDIOLETBFL
-  job_name_template: '${config}_${build_number}_${machine_name}_15_LBGK_BFL_LADD_$cores'
-  install_path_template: '$work_path/install/FabricHemelb_15_LBGK_BFL_LADD'
+# Chaste stuff
+ * Checkout a user project: go into `trunk/projects` and `svn co https://chaste.cs.ox.ac.uk/svn/Chaste/projects/{ozzy,VascularRemodelling}`
 
-hector19[[LbgkSbb]]:
-  import: hector
-  cmake_options: 
-    HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
-    CMAKE_CXX_COMPILER: "CC"
-    CMAKE_C_COMPILER: "cc"
-    CMAKE_CXX_FLAGS_RELEASE: ""
-    HEMELB_OPTIMISATION: "-O3"
-    HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
-    CTEMPLATE_PATCH_ALIGN: "ON"
-    HEMELB_LATTICE: [[D3Q19]]
-    HEMELB_WALL_BOUNDARY: SIMPLEBOUNCEBACK
-    HEMELB_KERNEL: LBGK
-  job_name_template: '${config}_${build_number}_${machine_name}_19_LBGK_SBB_$cores'
-  install_path_template: '$work_path/install/FabricHemelb_19_LBGK_SBB'
+# HECToR builds and runs
 
-hector19[[LbgkBfl]]:
-  import: hector
-  cmake_options: 
-    HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
-    CMAKE_CXX_COMPILER: "CC"
-    CMAKE_C_COMPILER: "cc"
-    CMAKE_CXX_FLAGS_RELEASE: ""
-    HEMELB_OPTIMISATION: "-O3"
-    HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
-    CTEMPLATE_PATCH_ALIGN: "ON"
-    HEMELB_LATTICE: [[D3Q19]]
-    HEMELB_WALL_BOUNDARY: BFL
-    HEMELB_KERNEL: LBGK
-  job_name_template: '${config}_${build_number}_${machine_name}_19_LBGK_BFL_$cores'
-  install_path_template: '$work_path/install/FabricHemelb_19_LBGK_BFL'
-</code></pre>
+    fab hector15LbgkBflLadd sync code_only
+    fab hector15LbgkBflLadd hemelb:config=Cylinder_Re1.0_D20_Axis29_Ioletvelocity,cores=64,wall_time="0:20:0"
 
 
-* OpenQVis: Actually two files, one with metadata, other raw
-* Field3D: HDF5 format, has c++ library.
-*  binvox: RLE'd raw + metadata
-*  NiftI: neuro-imaging format
-*  Blender: does not seem well documented though
-* VTK's vtk[[MultiBlockDataSet]]
+    +hectorLRIruns:
+    +  import: hector
+    +  cmake_options:
+    +    HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
+    +    CMAKE_CXX_COMPILER: "CC"
+    +    CMAKE_C_COMPILER: "cc"
+    +    CMAKE_CXX_FLAGS_RELEASE: ""
+    +    HEMELB_OPTIMISATION: "-O3"
+    +    HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
+    +    CTEMPLATE_PATCH_ALIGN: "ON"
+    +    HEMELB_WALL_BOUNDARY: BFL
+    +    HEMELB_KERNEL: NNCYMOUSE
+    +    HEMELB_WALL_INLET_BOUNDARY: NASHZEROTHORDERPRESSUREBFL
+    +    HEMELB_WALL_OUTLET_BOUNDARY: NASHZEROTHORDERPRESSUREBFL
+    +  job_name_template: '${config}_${build_number}_${machine_name}_LRI_$cores'
+    +  install_path_template: '$work_path/install/FabricHemelb_LRI'
 
-<pre><code>
-import quantities as pq
-assert isinstance(q, pq.Quantity)
-</code></pre>
+
+    hector15LbgkSbb:
+      import: hector
+      cmake_options: 
+        HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
+        CMAKE_CXX_COMPILER: "CC"
+        CMAKE_C_COMPILER: "cc"
+        CMAKE_CXX_FLAGS_RELEASE: ""
+        HEMELB_OPTIMISATION: "-O3"
+        HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
+        CTEMPLATE_PATCH_ALIGN: "ON"
+        HEMELB_LATTICE: D3Q15
+        HEMELB_WALL_BOUNDARY: SIMPLEBOUNCEBACK
+        HEMELB_KERNEL: LBGK
+      job_name_template: '${config}_${build_number}_${machine_name}_15_LBGK_SBB_$cores'
+      install_path_template: '$work_path/install/FabricHemelb_15_LBGK_SBB'
+    
+    hector15LbgkBfl:
+      import: hector
+      cmake_options:
+        HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
+        CMAKE_CXX_COMPILER: "CC"
+        CMAKE_C_COMPILER: "cc"
+        CMAKE_CXX_FLAGS_RELEASE: ""
+        HEMELB_OPTIMISATION: "-O3"
+        HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
+        CTEMPLATE_PATCH_ALIGN: "ON"
+        HEMELB_LATTICE: D3Q15
+        HEMELB_WALL_BOUNDARY: BFL
+        HEMELB_KERNEL: LBGK
+      job_name_template: '${config}_${build_number}_${machine_name}_15_LBGK_BFL_$cores'
+      install_path_template: '$work_path/install/FabricHemelb_15_LBGK_BFL'
+    
+    hector15LbgkSbbLadd:
+      import: hector
+      cmake_options:
+        HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
+        CMAKE_CXX_COMPILER: "CC"
+        CMAKE_C_COMPILER: "cc"
+        CMAKE_CXX_FLAGS_RELEASE: ""
+        HEMELB_OPTIMISATION: "-O3"
+        HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
+        CTEMPLATE_PATCH_ALIGN: "ON"
+        HEMELB_LATTICE: D3Q15
+        HEMELB_KERNEL: LBGK
+        HEMELB_IOLET_BOUNDARY: LADDIOLET
+        HEMELB_WALL_IOLET_BOUNDARY: LADDIOLETSBB
+      job_name_template: '${config}_${build_number}_${machine_name}_15_LBGK_SBB_LADD_$cores'
+      install_path_template: '$work_path/install/FabricHemelb_15_LBGK_SBB_LADD'
+    
+    hector15LbgkBflLadd:
+      import: hector
+      cmake_options:
+        HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
+        CMAKE_CXX_COMPILER: "CC"
+        CMAKE_C_COMPILER: "cc"
+        CMAKE_CXX_FLAGS_RELEASE: ""
+        HEMELB_OPTIMISATION: "-O3"
+        HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
+        CTEMPLATE_PATCH_ALIGN: "ON"
+        HEMELB_LATTICE: D3Q15
+        HEMELB_WALL_BOUNDARY: BFL
+        HEMELB_KERNEL: LBGK
+        HEMELB_IOLET_BOUNDARY: LADDIOLET
+        HEMELB_WALL_IOLET_BOUNDARY: LADDIOLETBFL
+      job_name_template: '${config}_${build_number}_${machine_name}_15_LBGK_BFL_LADD_$cores'
+      install_path_template: '$work_path/install/FabricHemelb_15_LBGK_BFL_LADD'
+    
+    hector19LbgkSbb:
+      import: hector
+      cmake_options: 
+        HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
+        CMAKE_CXX_COMPILER: "CC"
+        CMAKE_C_COMPILER: "cc"
+        CMAKE_CXX_FLAGS_RELEASE: ""
+        HEMELB_OPTIMISATION: "-O3"
+        HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
+        CTEMPLATE_PATCH_ALIGN: "ON"
+        HEMELB_LATTICE: D3Q19
+        HEMELB_WALL_BOUNDARY: SIMPLEBOUNCEBACK
+        HEMELB_KERNEL: LBGK
+      job_name_template: '${config}_${build_number}_${machine_name}_19_LBGK_SBB_$cores'
+      install_path_template: '$work_path/install/FabricHemelb_19_LBGK_SBB'
+    
+    hector19LbgkBfl:
+      import: hector
+      cmake_options: 
+        HEMELB_USE_ALL_WARNINGS_GNU: "OFF"
+        CMAKE_CXX_COMPILER: "CC"
+        CMAKE_C_COMPILER: "cc"
+        CMAKE_CXX_FLAGS_RELEASE: ""
+        HEMELB_OPTIMISATION: "-O3"
+        HEMELB_DEPENDENCIES_SET_RPATH: "OFF"
+        CTEMPLATE_PATCH_ALIGN: "ON"
+        HEMELB_LATTICE: D3Q19
+        HEMELB_WALL_BOUNDARY: BFL
+        HEMELB_KERNEL: LBGK
+      job_name_template: '${config}_${build_number}_${machine_name}_19_LBGK_BFL_$cores'
+      install_path_template: '$work_path/install/FabricHemelb_19_LBGK_BFL'
+
+
+# Regular mesh formats
+
+ * OpenQVis: Actually two files, one with metadata, other raw
+ * Field3D: HDF5 format, has c++ library.
+ *  binvox: RLE'd raw + metadata
+ *  NiftI: neuro-imaging format
+ *  Blender: does not seem well documented though
+ * VTK's vtkMultiBlockDataSet
+
+# Python notes
+
+    import quantities as pq
+    assert isinstance(q, pq.Quantity)

@@ -1,18 +1,19 @@
-h2. Key 
+<!-- Name: Goals0_2_9 -->
+<!-- Version: 7 -->
+<!-- Author: miguel -->
+## Key
 
-
-* CC: Coalesced communications paper - 31st August [[No | change]]
-* PV: Physics validation paper - 31st August [[No | change]]
-* BV: Biology validation paper - 28th September [[No | change]]
-* MS: Multiscale project - 15th November [[No | change]]
-* RH: Rheology paper - 15th November [[No | change]]
-* BM: Biomarkers paper - 31st November [[No | change]]
+* CC: Coalesced communications paper - 31st August [No change]
+* PV: Physics validation paper - 31st August [No change]
+* BV: Biology validation paper - 28th September [No change]
+* MS: Multiscale project - 15th November [No change]
+* RH: Rheology paper - 15th November [No change]
+* BM: Biomarkers paper - 31st November [No change]
 * CL : Colloids project
 * RM : Remodelling project
 * MSC : Second MS paper on coupling - Xmas [provisional] 
 
-h2. Goals 
-
+## Goals
 
 1. Finish implementation of colloid cross-core travel (DH) [CL]
 1. Clean up analysis tool to make complex analysis easier (JH) [PV].
@@ -32,12 +33,11 @@ h2. Goals
 1. Prepare HemeLB to run in 3 comm modes: immediate, separated, coalesced (JH) [CC]
 1. Resolve Hywel's IP situation (HC) []
 1. Make multiscale code compliant with HemeLB's conventions (JH, DG) [MS]
-1. Design and implement shear stress analysis framework (MB) [[PV, | RH]]
+1. Design and implement shear stress analysis framework (MB) [PV, RH]
 1. Finish debugging Junk&Yang BC (MB) [PV]
 1. Write skeleton for Interface Focus multiscale paper (DG) [MS1]
 
-h2. Draft goals 
-
+## Draft goals
 
 1. Prepare tech debt metric: known bug count, KBC (JH)
 1. Get KBC below n (All)

@@ -1,33 +1,33 @@
-h2. Tools 
-
+<!-- Name: SetupTasksUbuntu -->
+<!-- Version: 4 -->
+<!-- Author: derek -->
+## Tools
 
 Install each of the following
 
-* zlib-dev (zlib1g-dev on Ubuntum, necessary for installing setuptools from source if your distro doesn't have python 2.7 or higher)
-* python 2.7 ((either via a package or via `wget http://www.python.org/ftp/python/2.7.2/Python-2.7.2.tgz && tar -xvf Python-2.7.2.tgz && cd Python-2.7.2 && ./configure && make && make install`)
-* python-argparse
-* setuptools (binaries like easy_install, not the same as the setuptool, our in-house programme for generating geometry files)
-* numpy
+ * zlib-dev (zlib1g-dev on Ubuntum, necessary for installing setuptools from source if your distro doesn't have python 2.7 or higher)
+ * python 2.7 ((either via a package or via `wget http://www.python.org/ftp/python/2.7.2/Python-2.7.2.tgz && tar -xvf Python-2.7.2.tgz && cd Python-2.7.2 && ./configure && make && make install`)
+ * python-argparse
+ * setuptools (binaries like easy_install, not the same as the setuptool, our in-house programme for generating geometry files)
+ * numpy
 
 then run `hemelb/Tools$ python setup.py install --user`
 
-h2. Setup tool 
-
+## Setup tool
 
 Install the following:
-* Tools, as above
-* cmake
-* cmake-curses
-* git-core
-* python-vmtk 
-* swig
-* libvtk51-dev
+ * Tools, as above
+ * cmake
+ * cmake-curses
+ * git-core
+ * python-vmtk 
+ * swig
+ * libvtk51-dev
 then do `hemelb/Tools/setuptool$ python setup.py install --user`
 
 Note: python-vmtk can be tricky to install on some platforms. However, if you use the default version of python (/usr/bin/python) and a recent Linux distribution, you may be able to install it very easily through the package manager (e.g., by using 'apt-get install vmtk').
 
-h2. Detail installation on Ubuntu 12.04 LTS with EPD python 
-
+## Detail installation on Ubuntu 12.04 LTS with EPD python
 
 Installing EPD python
   1. Create an account at https://www.enthought.com/products/getepd.php. 
@@ -46,9 +46,9 @@ Installing EPD python
        `export PYTHONPATH=$PYTHONPATH:hemelb-dev/hemelb/Tools:hemelb-dev/hemelb/Tools/setuptool` 
 
 
-Fixing a bug in `wxVTK[[RenderWindowInteractor]].py`. If not fixed, this bug causes segmentation fault when launching `hemelb-setup`
+Fixing a bug in `wxVTKRenderWindowInteractor.py`. If not fixed, this bug causes segmentation fault when launching `hemelb-setup`
   1. Open file
-       `/epd/lib/python2.7/site-packages/vtk/wx/wxVTK[[RenderWindowInteractor]].py`
+       `/epd/lib/python2.7/site-packages/vtk/wx/wxVTKRenderWindowInteractor.py`
   2. Change line	350 from
        `d = '_%s_%s' % (d[2:], 'void_p')`
      to
@@ -74,34 +74,33 @@ Compiling setup-tool
      type
         `python setup.py build_ext --inplace`
 
-h2. Alternative Detail Installation on Ubuntu 12.04 LTS 
-
+## Alternative Detail Installation on Ubuntu 12.04 LTS
 
 *Needed Packages*
 
 Zlib Dev
-* zlib1g-dev
+ * zlib1g-dev
 
 Python and some extensions
-* python2.7
-* python-argparse
-* python-setuptools
-* python-numpy
+ * python2.7
+ * python-argparse
+ * python-setuptools
+ * python-numpy
 
 VMTK
-* libvmtk0.9
-* python-vmtk
+ * libvmtk0.9
+ * python-vmtk
 
 CGAL
-* libcgal8
-* libcgal-dev
+ * libcgal8
+ * libcgal-dev
 
 wxWidgets
 
-* wx-common 
-* python-wxgtk2.8 
-* python-wxtools 
-* python-wxversion 
+ * wx-common 
+ * python-wxgtk2.8 
+ * python-wxtools 
+ * python-wxversion 
 
 *Some dependencies that popped up (just fyi)*
 
@@ -114,7 +113,7 @@ libboost-thread1.46-dev libboost-thread1.46.1 libboost1.46-dev
 JPEG-LS:
 libcharls1 
 
-Grassroots [[DiCo]]M is a C++ library for DICOM medical files:
+Grassroots DiCoM is a C++ library for DICOM medical files:
 libgdcm2.0 
 
 Multiprecision arithmetic library developers tools:
@@ -139,9 +138,9 @@ As a prerequisite you will need to run the same command in hemelb-dev/hemelb/Too
 
 In order to do a clean build (after modifications, etc.),  you will need to remove the following files:
 
-   [[HemeLbSetupTool]]/Model/Generation.py 
-   [[HemeLbSetupTool]]/Model/Generation/Wrap.cpp
-   [[HemeLbSetupTool]]/Model/_Generation.so
+   HemeLbSetupTool/Model/Generation.py 
+   HemeLbSetupTool/Model/Generation/Wrap.cpp
+   HemeLbSetupTool/Model/_Generation.so
 
 
 *Compiling setup-tool*

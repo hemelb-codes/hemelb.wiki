@@ -1,4 +1,7 @@
-The present setup tool iterates over all sites calling [[ClassifySite]] on a site with known fluidness. From this site the code iterates over all neighbour sites and 
+<!-- Name: SetupToolIssues -->
+<!-- Version: 3 -->
+<!-- Author: jens -->
+The present setup tool iterates over all sites calling ClassifySite on a site with known fluidness. From this site the code iterates over all neighbour sites and 
 classifies them as fluid or solid on the basis of the number of intersections. I.E an odd number of intersections is equal to a change of fluidness. 
 This is a natural algorithm to use since we need to catalog all distances from the outer most fluid sites to the interface to the solid region. The algorithm is error prone since numerical stability issues will prevent some intersections from being found. This eventually throws an error since all intersections are checked. 
 

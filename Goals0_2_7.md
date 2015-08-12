@@ -1,3 +1,6 @@
+<!-- Name: Goals0_2_7 -->
+<!-- Version: 10 -->
+<!-- Author: miguel -->
 
 * [PV] : Physics validation paper
 * [BV] : Biology validation paper
@@ -8,8 +11,7 @@
 * [CL] : Colloids project
 * [RM] : Remodelling project
 
-h2. Goals 
-
+## Goals
 1. Write talks for Dublin meeting and PARA2012 (RN, JH)
 1. Development for the Remodelling project (MB) [RM]
 1. Write EPSRC nanomaterial proposal (DG)
@@ -30,7 +32,7 @@ h2. Goals
 1. Attend OPL meeting in Hamburg (DG)
 1. Review UK life sciences report for PVC (MB)
 1. Revise CHASTE paper (MB)
-1. Continue discussions with Hose, Cebral, Frangi etc. re. GIMIAS, patient segmentations and phantom data (HC) [[BV, | BM]]
+1. Continue discussions with Hose, Cebral, Frangi etc. re. GIMIAS, patient segmentations and phantom data (HC) [BV, BM]
 1. Write BHF report, Complex report and chase Wendy about transfer report (HC)
 1. Create functional tests for MPWide coupling in HemeLB (DG) [MS]
 1. Construct and runs coupled PyNS-PyNS simulations (DG) [MS]

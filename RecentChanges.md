@@ -1,3 +1,6 @@
-* [[[[TitleIndex]] | Index by Title]] _' | '_ Index by Date *
+<!-- Name: RecentChanges -->
+<!-- Version: 2 -->
+<!-- Author: trac -->
+* [TitleIndex Index by Title] * | * Index by Date *
 
-[[[[RecentChanges]]]]
+[[RecentChanges]]

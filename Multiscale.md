@@ -1,22 +1,21 @@
-h2. Things to try 
-
+<!-- Name: Multiscale -->
+<!-- Version: 11 -->
+<!-- Author: derek -->
+## Things to try
 
 * Model an injection in HemeLB either through an inlet or by creating fluid in certain places.
-* [[[HemeLB | Thrombus]]]
+* [[HemeLB Thrombus]]
 
-h2. General ideas 
-
+## General ideas
 
 * HemeLB - HemeLB coupling
 * HemeLB - PyNS coupling (arch project)
 * HemeLB - Jussi Timonen's particle code coupling
 * HemeLB - Thrombus coupling
 
-h2. Piece-by-Piece Workplan 
+## Piece-by-Piece Workplan
 
-
-h3. Phase 1 Homogeneous coupling - Two parallel tracks 
-
+### Phase 1 Homogeneous coupling - Two parallel tracks
 
 *1A: Couple PyNS with PyNS using the MPWide Python API.*
 - Develop Python API for MPWide.
@@ -29,8 +28,7 @@ h3. Phase 1 Homogeneous coupling - Two parallel tracks
 - Define and test a simple coupling problem (e.g. long cylinder).
 - Define and test a realistic coupling problem.
 
-h3. Phase 2 Cross-code coupling - At least three parallel tracks 
-
+### Phase 2 Cross-code coupling - At least three parallel tracks
 
 *2A: Developing HemeLB - PyNS coupling*
 
@@ -44,8 +42,7 @@ e.g.:
 - HemeLB - Jussi Timonen's particle code coupling
 - HemeLB - Thrombus coupling
 
-h2. Paper resources 
-
+## Paper resources
 
 The influence of contrastagentinjection on physiologicalflow in the circle of Willis
 G. Mulder, A.C.B. Bogaerds, P. Rongen, F.N. van de Vosse

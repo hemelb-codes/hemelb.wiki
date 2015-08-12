@@ -1,19 +1,19 @@
-h2. Miguel 
+<!-- Name: DeveloperNotes -->
+<!-- Version: 10 -->
+<!-- Author: mdavezac -->
+## Miguel
+* MiguelResearchPlans
+* MiguelTimeManagement
+* MiguelNotes
+* MiguelSurfaceExtractionLriImages
+* MiguelBacklog
+* RetinalFlowMethodsReview
+* SettingAutopushFromEntropyToGithub
 
-* [[MiguelResearchPlans]]
-* [[MiguelTimeManagement]]
-* [[MiguelNotes]]
-* [[MiguelSurfaceExtractionLriImages]]
-* [[MiguelBacklog]]
-* [[RetinalFlowMethodsReview]]
-* [[SettingAutopushFromEntropyToGithub]]
+## Derek
+* DerekNotes
+* [[Dereks Programming Notes]]
+* [[Notes on noncircular inlets]]
 
-h2. Derek 
-
-* [[DerekNotes]]
-* [[[Dereks | Programming Notes]]]
-* [[[Notes | on noncircular inlets]]]
-
-h2. Mayeul 
-
-* [[[Red-blood | cells communication scheme]]]
+## Mayeul
+* [[Red-blood cells communication scheme]]

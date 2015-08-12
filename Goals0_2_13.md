@@ -1,17 +1,18 @@
-h2. Key 
-
-* CC: Coalesced communications paper - 14th September [[+1 | week]]
-* PV: Physics validation paper - 27th September [[+2 | weeks]]
-* BV: Biology validation paper - 25th October [[+2 | weeks]]
-* MS: Multiscale project - 1st November [[No | change]]
-* RH: Rheology paper - 1st November [[No | change]]
-* BM: Biomarkers paper - TBC [[This | will be determined following discussions with @neurist people]]
+<!-- Name: Goals0_2_13 -->
+<!-- Version: 6 -->
+<!-- Author: miguel -->
+## Key
+* CC: Coalesced communications paper - 14th September [+1 week]
+* PV: Physics validation paper - 27th September [+2 weeks]
+* BV: Biology validation paper - 25th October [+2 weeks]
+* MS: Multiscale project - 1st November [No change]
+* RH: Rheology paper - 1st November [No change]
+* BM: Biomarkers paper - TBC [This will be determined following discussions with @neurist people]
 * CL: Colloids project
 * RM: Remodelling project
 * MSC : Second MS paper on coupling - Xmas [provisional] 
 
-h2. Goals 
-
+## Goals
 
 1. Rerun jobs for on-and-off lattice and womersley after fix. (HC,MB) [PV]
 1. Finish run scripts, perform runs with torus and analyse (RN) [PV]

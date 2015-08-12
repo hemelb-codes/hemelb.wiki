@@ -1,20 +1,22 @@
-h2. Designs 
-
+<!-- Name: Designs -->
+<!-- Version: 15 -->
+<!-- Author: jamespjh -->
+## Designs
 
 Here we list pages created for design reviews.
 
-* [[wiki:[[DependencyServiceDesign]] | Dependency service]]
-* [[wiki:[[RunSpacesDesign]] | Run spaces]]
-* [[wiki:[[LatticesDesign]] | Multiple lattice-Boltzmann lattices]]
-* [[wiki:[[UndefinedValueAudit]] | Undefined Values Audit]]
-* [[wiki:[[NewGeometryFiles]] | New geometry file design]]
-* [[wiki:[[PropertyExtraction]] | Component for extracting and writing-to-disk properties of the flow]]
-* [[wiki:[[ProcessorsWantingBlocks]] | System for communicating which processors want which blocks]]
-* [wiki:[[TracComponents]]]
-* [[wiki:[[NeighbourAware]]BCs | Neighbour-aware boundary conditions]]
-* [wiki:[[NewRepoLayout]]]
-* [wiki:[[MultiscaleBoundaryConditions]]]
-* [wiki:[[MultiCommsPerTimestep]]]
-* [wiki:[[InitialisationOfBcComms]]]
-* [wiki:[[OnePointBoundaryCondition]]]
-* [wiki:[[VisualisationInterfaceSpecification]]]
+* [Dependency service](/wiki:DependencyServiceDesign/)
+* [Run spaces](/wiki:RunSpacesDesign/)
+* [Multiple lattice-Boltzmann lattices](/wiki:LatticesDesign/)
+* [Undefined Values Audit](/wiki:UndefinedValueAudit/)
+* [New geometry file design](/wiki:NewGeometryFiles/)
+* [Component for extracting and writing-to-disk properties of the flow](/wiki:PropertyExtraction/)
+* [System for communicating which processors want which blocks](/wiki:ProcessorsWantingBlocks/)
+* [wiki:TracComponents]
+* [Neighbour-aware boundary conditions](/wiki:NeighbourAwareBCs/)
+* [wiki:NewRepoLayout]
+* [wiki:MultiscaleBoundaryConditions]
+* [wiki:MultiCommsPerTimestep]
+* [wiki:InitialisationOfBcComms]
+* [wiki:OnePointBoundaryCondition]
+* [wiki:VisualisationInterfaceSpecification]

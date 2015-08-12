@@ -1,3 +1,7 @@
+<!-- Name: MpiGroup -->
+<!-- Version: 1 -->
+<!-- Author: rupert -->
+# MpiGroup
 Wrap `MPI_Group` handles.
 
 Constructors:

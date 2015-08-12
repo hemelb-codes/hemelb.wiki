@@ -1,5 +1,7 @@
-h3. Review of milestone 0.2.0 
-
+<!-- Name: ReviewMinutes020 -->
+<!-- Version: 2 -->
+<!-- Author: jamespjh -->
+### Review of milestone 0.2.0
 
 Took too long.
 Added stuff.

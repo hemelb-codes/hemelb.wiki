@@ -1,20 +1,21 @@
-h2. CMake 
+<!-- Name: CMake -->
+<!-- Version: 3 -->
+<!-- Author: jamespjh -->
+## CMake
 
-
-HemeLB uses "CMake":http://www.cmake.org/ to build and install it's C and C++ dependencies, and the main HemeLB executable.
+HemeLB uses [CMake](http://www.cmake.org/) to build and install it's C and C++ dependencies, and the main HemeLB executable.
 
 CMake works best with 'out of source' builds, these are recommended for HemeLB. 
 These involve creating a 'build' directory, then running CMake to configure a build which will place object files in that directory. 
 The source tree remains uncluttered.
 
-To build and install from any CMake file (C[[MakeLists]].txt) do:
-<pre><code>
-     > mkdir build
-     > cd build
-     > cmake <path to directory containing C[[MakeLists]].txt> <options>
-     > make
-     > make install (optional, will copy executables into path.)
-</code></pre>
+To build and install from any CMake file (CMakeLists.txt) do:
+
+         > mkdir build
+         > cd build
+         > cmake <path to directory containing CMakeLists.txt> <options>
+         > make
+         > make install (optional, will copy executables into path.)
 
 Common options include -DCMAKE_INSTALL_PREFIX to set the path to install to, if you do not have root.
 
@@ -27,8 +28,7 @@ CMake options can be configured with a GUI on many systems by using ccmake inste
      * press g to generate the build
      * move on to the make step as usual.
 
-h3. CMake build types with HemeLB 
-
+### CMake build types with HemeLB
 
 HemeLB provides three entry points to the CMake system. 
      * When building for use, the "Master build file" is easiest to use
@@ -51,8 +51,7 @@ HemeLB provides three entry points to the CMake system.
      * Will download and build HemeLB dependencies as necessary
      * Invokes Code and Dependencies builds.
 
-h3. Useful CMAKE options. 
-
+### Useful CMAKE options.
 
 Many configuration options can be set to influence the cmake build. These can be set with -D<OPTION>=<VALUE> or using the ccmake gui. Documentation for these options appears in CCMake.
 

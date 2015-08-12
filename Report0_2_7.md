@@ -1,17 +1,18 @@
-h2. Key 
-
-* CC: Coalesced communications paper - 31st August [[Pushed | back 1 month to ensure PV stays on track]]
-* PV: Physics validation paper - 31st August [[No | change as effort transfered from CC]]
-* BV: Biology validation paper - 28th September [[No | change]]
-* MS: Multiscale project - 15th November [[No | change]]
-* RH: Rheology paper - 15th November [[No | change]]
-* BM: Biomarkers paper - 31st November [[No | change]] 
+<!-- Name: Report0_2_7 -->
+<!-- Version: 7 -->
+<!-- Author: rupert -->
+## Key
+* CC: Coalesced communications paper - 31st August [Pushed back 1 month to ensure PV stays on track]
+* PV: Physics validation paper - 31st August [No change as effort transfered from CC]
+* BV: Biology validation paper - 28th September [No change]
+* MS: Multiscale project - 15th November [No change]
+* RH: Rheology paper - 15th November [No change]
+* BM: Biomarkers paper - 31st November [No change] 
 * CL : Colloids project
 * RM : Remodelling project
 * MSC : Second MS paper on coupling - Xmas [provisional]
 
-h2. Mid sprint review 
-
+## Mid sprint review
 1. Write talks for Dublin meeting and PARA2012 (RN, JH)
  - Met
 1. Development for the Remodelling project (MB) [RM]
@@ -52,7 +53,7 @@ h2. Mid sprint review
  - Met
 1. Revise CHASTE paper (MB)
  - Partially met but descoped as initial estimate of effort was too optimistic
-1. Continue discussions with Hose, Cebral, Frangi etc. re. GIMIAS, patient segmentations and phantom data (HC) [[BV, | BM]]
+1. Continue discussions with Hose, Cebral, Frangi etc. re. GIMIAS, patient segmentations and phantom data (HC) [BV, BM]
  - Some correspondence. Hose being helpful with ssource of phantom data.
 1. Write BHF report, Complex report and chase Wendy about transfer report (HC)
  - BHF met, Complex met, chasing met, draft transfer report

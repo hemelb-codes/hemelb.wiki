@@ -1,12 +1,13 @@
+<!-- Name: SetupToolRelease -->
+<!-- Version: 6 -->
+<!-- Author: jamespjh -->
 This wiki page is to record stuff related with the release of the HemeLB setup tool as a separate software package in collaboration with RSDT.
 
-h2. People to be e-mailed for requests of interest and requirements 
+## People to be e-mailed for requests of interest and requirements
+ * Dr. Jörg Bernsdorf (German Research School for Simulation Sciences, Aachen, Germany), j.bernsdorf@grs-sim.de
+ * Dr. Jonas Latt (FlowKit, Lausanne, Switzerland), jonas.latt@flowkit.com
 
-* Dr. Jörg Bernsdorf (German Research School for Simulation Sciences, Aachen, Germany), j.bernsdorf@grs-sim.de
-* Dr. Jonas Latt ([[FlowKit]], Lausanne, Switzerland), jonas.latt@flowkit.com
-
-h2. Draft e-mail 
-
+## Draft e-mail
 
 Dear <name>,
 

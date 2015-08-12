@@ -1,5 +1,7 @@
-h2. Sprint 0.2.1 Report 
-
+<!-- Name: Report0_2_1 -->
+<!-- Version: 10 -->
+<!-- Author: hywel -->
+## Sprint 0.2.1 Report
 
 Sprint 0.2.1 was our first sprint using the Scrum process.
 
@@ -13,10 +15,10 @@ Goals:
   * We are not yet data-complete for the performance paper.
   * We made good progress towards the paper, and are on track for a submission.
   * We will come up with a more clearly defined description of our expected progress for the next milestone.
-4. Implement [[D3Q19]] and [[D3Q27]] in HemeLB: Met (HC+RN)
+4. Implement D3Q19 and D3Q27 in HemeLB: Met (HC+RN)
   * This has been a long road over many milestones, but is now ready to use.
 5. Validate HemeLB works with all combinations of lattices and kernels: Met (HC)
-  * We do not cover one of these cases (Multiple relaxation time kernel with [[D3Q27]])
+  * We do not cover one of these cases (Multiple relaxation time kernel with D3Q27)
   * We do not see this one excluded case as a priority
   * We have ended up implementing an additional form of the entropic LB kernel due to a misunderstanding over whether our existing form was working correctly.
 6. Literature review of boundary conditions: Met (RN)

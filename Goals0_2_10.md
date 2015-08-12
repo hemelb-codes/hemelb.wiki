@@ -1,24 +1,25 @@
-h2. Key 
+<!-- Name: Goals0_2_10 -->
+<!-- Version: 6 -->
+<!-- Author: derek -->
+## Key
 
-
-* CC: Coalesced communications paper - 31st August [[No | change]]
-* PV: Physics validation paper - 31st August [[No | change]]
-* BV: Biology validation paper - 28th September [[No | change]]
-* MS: Multiscale project - 15th November [[No | change]]
-* RH: Rheology paper - 15th November [[No | change]]
-* BM: Biomarkers paper - 31st November [[No | change]]
+* CC: Coalesced communications paper - 31st August [No change]
+* PV: Physics validation paper - 31st August [No change]
+* BV: Biology validation paper - 28th September [No change]
+* MS: Multiscale project - 15th November [No change]
+* RH: Rheology paper - 15th November [No change]
+* BM: Biomarkers paper - 31st November [No change]
 * CL: Colloids project
 * RM: Remodelling project
 * MSC : Second MS paper on coupling - Xmas [provisional] 
 * CD: CRESTA deliverables - final submission 1st October
 
-h2. Goals 
-
+## Goals
 1. Submit the SC paper to a journal
 1. Finish implementation of colloid cross-core travel (DH) [CL]
 1. Chase sysadmins about CI purchase (MB)
 1. Revise CHASTE paper (MB)
-1. Port a script and do runs for nanoscale (DG) [[other | MAPPER]]
+1. Port a script and do runs for nanoscale (DG) [other MAPPER]
 1. Commission HemeLB in Huygens (DG) [MS]
 1. Repeat lattice aligned cylinder runs post-BC fix (HC) [PV]
 1. Complete runs with off-lattice cylinder and analyse (MB, RN) [PV]

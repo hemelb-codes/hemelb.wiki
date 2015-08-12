@@ -1,15 +1,16 @@
-h2. Estimates for publications 
+<!-- Name: Report0_2_6 -->
+<!-- Version: 5 -->
+<!-- Author: derek -->
+## Estimates for publications
 
+* CC 26th July [No change]
+* PV 31st August [No change]
+* BV 28th September [No change]
+* MS 15th November [Moved to this date, as accepted as VPH Interface Focus paper, to reflect the official deadline there.]
+* RH 15th November [Moved to this date, as accepted as VPH Interface Focus paper, to reflect the official deadline there.]
+* BM 31st November [No change]
 
-* CC 26th July [[No | change]]
-* PV 31st August [[No | change]]
-* BV 28th September [[No | change]]
-* MS 15th November [[Moved | to this date, as accepted as VPH Interface Focus paper, to reflect the official deadline there.]]
-* RH 15th November [[Moved | to this date, as accepted as VPH Interface Focus paper, to reflect the official deadline there.]]
-* BM 31st November [[No | change]]
-
-h2. Goals 
-
+## Goals
 
 1. Redesign property extraction to support edgeness (MB,RN) [BV,PV,RH,BM,RM]
 *  More than Met. Implemented!
@@ -57,8 +58,7 @@ h2. Goals
 1. Configuration for colloid particles (DH) [CL]
    Met.
 
-h2. Went well 
-
+## Went well
 
 Good sprint in terms of proportion of met goals.
 Sprint model working.
@@ -66,8 +66,7 @@ Long bank holiday good.
 Estimates good.
 Descoping was a good thing.
 
-h2. Went badly 
-
+## Went badly
 
 Make sure to rearrange scrum time when clashes.
 Reviews are a problem at sprint end.

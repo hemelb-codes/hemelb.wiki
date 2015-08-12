@@ -1,80 +1,81 @@
-h2. Sprint Goals 
+<!-- Name: SprintGoals -->
+<!-- Version: 75 -->
+<!-- Author: garymacindoe -->
+## Sprint Goals
+* [1.1.19](/wiki:Goals1_1_19/)
+* [1.1.18](/wiki:Goals1_1_18/)
+* [1.1.17](/wiki:Goals1_1_17/)
+* [1.1.16](/wiki:Goals1_1_16/)
+* [1.1.15](/wiki:Goals1_1_15/)
+* [1.1.14](/wiki:Goals1_1_14/)
+* [1.1.13](/wiki:Goals1_1_13/)
+* [1.1.12](/wiki:Goals1_1_12/)
+* [1.1.11](/wiki:Goals1_1_11/)
+* [1.1.10](/wiki:Goals1_1_10/)
+* [1.1.9](/wiki:Goals1_1_9/)
+* [1.1.8](/wiki:Goals1_1_8/)
+* [1.1.7](/wiki:Goals1_1_7/)
+* [1.1.6](/wiki:Goals1_1_6/)
+* [1.1.5](/wiki:Goals1_1_5/)
+* [1.1.4](/wiki:Goals1_1_4/)
+* [1.1.3](/wiki:Goals1_1_3/)
+* [1.1.2](/wiki:Goals1_1_2/)
+* [1.1.1](/wiki:Goals1_1_1/)
+* [1.1.0](/wiki:Goals1_1_0/)
 
-* [[wiki:Goals1_1_19 | 1.1.19]]
-* [[wiki:Goals1_1_18 | 1.1.18]]
-* [[wiki:Goals1_1_17 | 1.1.17]]
-* [[wiki:Goals1_1_16 | 1.1.16]]
-* [[wiki:Goals1_1_15 | 1.1.15]]
-* [[wiki:Goals1_1_14 | 1.1.14]]
-* [[wiki:Goals1_1_13 | 1.1.13]]
-* [[wiki:Goals1_1_12 | 1.1.12]]
-* [[wiki:Goals1_1_11 | 1.1.11]]
-* [[wiki:Goals1_1_10 | 1.1.10]]
-* [[wiki:Goals1_1_9 | 1.1.9]]
-* [[wiki:Goals1_1_8 | 1.1.8]]
-* [[wiki:Goals1_1_7 | 1.1.7]]
-* [[wiki:Goals1_1_6 | 1.1.6]]
-* [[wiki:Goals1_1_5 | 1.1.5]]
-* [[wiki:Goals1_1_4 | 1.1.4]]
-* [[wiki:Goals1_1_3 | 1.1.3]]
-* [[wiki:Goals1_1_2 | 1.1.2]]
-* [[wiki:Goals1_1_1 | 1.1.1]]
-* [[wiki:Goals1_1_0 | 1.1.0]]
 
+## Old Sprint Goals
 
-h2. Old Sprint Goals 
-
-
-* [[wiki:Goals0_2_1 | 0.2.1]]
-* [[wiki:Goals0_2_2 | 0.2.2]]
-* [[wiki:Goals0_2_3 | 0.2.3]]
-* [[wiki:Goals0_2_4 | 0.2.4]]
-* [[wiki:Goals0_2_5 | 0.2.5]]
-* [[wiki:Goals0_2_6 | 0.2.6]]
-* [[wiki:Goals0_2_7 | 0.2.7]]
-* [[wiki:Goals0_2_8 | 0.2.8]]
-* [[wiki:Goals0_2_9 | 0.2.9]]
-* [[wiki:Goals0_2_10 | 0.2.10]]
-* [[wiki:Goals0_2_11 | 0.2.11]]
-* [[wiki:Goals0_2_12 | 0.2.12]]
-* [[wiki:Goals0_2_13 | 0.2.13]]
-* [[wiki:Goals0_2_14 | 0.2.14]]
-* [[wiki:Goals0_2_15 | 0.2.15]]
-* [[wiki:Goals0_2_16 | 0.2.16]]
-* [[wiki:Goals0_2_17 | 0.2.17]]
-* [[wiki:Goals1_0_1 | 1.0.1]]
-* [[wiki:Goals1_0_2 | 1.0.2]]
-* [[wiki:Goals1_0_3 | 1.0.3]]
-* [[wiki:Goals1_0_4 | 1.0.4]]
-* [[wiki:Goals1_0_5 | 1.0.5]]
-* [[wiki:Goals1_0_6 | 1.0.6]]
-* [[wiki:Goals1_0_7 | 1.0.7]]
-* [[wiki:Goals1_0_8 | 1.0.8]]
-* [[wiki:Goals1_0_9 | 1.0.9]] 
-* [[wiki:Goals1_0_10 | 1.0.10]]
-* [[wiki:Goals1_0_11 | 1.0.11]]
-* [[wiki:Goals1_0_12 | 1.0.12]]
-* [[wiki:Goals1_0_13 | 1.0.13]]
-* [[wiki:Goals1_0_14 | 1.0.14]]
-* [[wiki:Goals1_0_15 | 1.0.15]]
-* [[wiki:Goals1_0_16 | 1.0.16]]
-* [[wiki:Goals1_0_17 | 1.0.17]]
-* [[wiki:Goals1_0_18 | 1.0.18]]
-* [[wiki:Goals1_0_19 | 1.0.19]]
-* [[wiki:Goals1_0_20 | 1.0.20]]
-* [[wiki:Goals1_0_21 | 1.0.21]]
-* [[wiki:Goals1_0_22 | 1.0.22]]
-* [[wiki:Goals1_0_23 | 1.0.23]]
-* [[wiki:Goals1_0_24 | 1.0.24]]
-* [[wiki:Goals1_0_25 | 1.0.25]]
-* [[wiki:Goals1_0_26 | 1.0.26]]
-* [[wiki:Goals1_0_27 | 1.0.27]]
-* [[wiki:Goals1_0_28 | 1.0.28]]
-* [[wiki:Goals1_0_29 | 1.0.29]]
-* [[wiki:Goals1_0_30 | 1.0.30]]
-* [[wiki:Goals1_0_31 | 1.0.31]]
-* [[wiki:Goals1_0_32 | 1.0.32]]
-* [[wiki:Goals1_0_33 | 1.0.33]]
-* [[wiki:Goals1_0_34 | 1.0.34]]
-* [[wiki:Goals1_0_35 | 1.0.35]]
-* [[wiki:Goals1_0_36 | 1.0.36]]
+* [0.2.1](/wiki:Goals0_2_1/)
+* [0.2.2](/wiki:Goals0_2_2/)
+* [0.2.3](/wiki:Goals0_2_3/)
+* [0.2.4](/wiki:Goals0_2_4/)
+* [0.2.5](/wiki:Goals0_2_5/)
+* [0.2.6](/wiki:Goals0_2_6/)
+* [0.2.7](/wiki:Goals0_2_7/)
+* [0.2.8](/wiki:Goals0_2_8/)
+* [0.2.9](/wiki:Goals0_2_9/)
+* [0.2.10](/wiki:Goals0_2_10/)
+* [0.2.11](/wiki:Goals0_2_11/)
+* [0.2.12](/wiki:Goals0_2_12/)
+* [0.2.13](/wiki:Goals0_2_13/)
+* [0.2.14](/wiki:Goals0_2_14/)
+* [0.2.15](/wiki:Goals0_2_15/)
+* [0.2.16](/wiki:Goals0_2_16/)
+* [0.2.17](/wiki:Goals0_2_17/)
+* [1.0.1](/wiki:Goals1_0_1/)
+* [1.0.2](/wiki:Goals1_0_2/)
+* [1.0.3](/wiki:Goals1_0_3/)
+* [1.0.4](/wiki:Goals1_0_4/)
+* [1.0.5](/wiki:Goals1_0_5/)
+* [1.0.6](/wiki:Goals1_0_6/)
+* [1.0.7](/wiki:Goals1_0_7/)
+* [1.0.8](/wiki:Goals1_0_8/)
+* [1.0.9](/wiki:Goals1_0_9/) 
+* [1.0.10](/wiki:Goals1_0_10/)
+* [1.0.11](/wiki:Goals1_0_11/)
+* [1.0.12](/wiki:Goals1_0_12/)
+* [1.0.13](/wiki:Goals1_0_13/)
+* [1.0.14](/wiki:Goals1_0_14/)
+* [1.0.15](/wiki:Goals1_0_15/)
+* [1.0.16](/wiki:Goals1_0_16/)
+* [1.0.17](/wiki:Goals1_0_17/)
+* [1.0.18](/wiki:Goals1_0_18/)
+* [1.0.19](/wiki:Goals1_0_19/)
+* [1.0.20](/wiki:Goals1_0_20/)
+* [1.0.21](/wiki:Goals1_0_21/)
+* [1.0.22](/wiki:Goals1_0_22/)
+* [1.0.23](/wiki:Goals1_0_23/)
+* [1.0.24](/wiki:Goals1_0_24/)
+* [1.0.25](/wiki:Goals1_0_25/)
+* [1.0.26](/wiki:Goals1_0_26/)
+* [1.0.27](/wiki:Goals1_0_27/)
+* [1.0.28](/wiki:Goals1_0_28/)
+* [1.0.29](/wiki:Goals1_0_29/)
+* [1.0.30](/wiki:Goals1_0_30/)
+* [1.0.31](/wiki:Goals1_0_31/)
+* [1.0.32](/wiki:Goals1_0_32/)
+* [1.0.33](/wiki:Goals1_0_33/)
+* [1.0.34](/wiki:Goals1_0_34/)
+* [1.0.35](/wiki:Goals1_0_35/)
+* [1.0.36](/wiki:Goals1_0_36/)

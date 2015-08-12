@@ -1,4 +1,8 @@
-= Particle Configuration
+<!-- Name: Colloids -->
+<!-- Version: 2 -->
+<!-- Author: dholmes -->
+= Colloids Code Design
+== Particle Configuration
 
 The first version of particle configuration will include information that defines the particle (a unique identifier, two radii and an initial position vector).
 
@@ -12,69 +16,64 @@ The third version will add an initial time-step, i.e. when the particle first en
 
 Injection of particles at a certain rate during the simulation will be achieved by calculating the initial positions and the initial time-step parameters pre-simulation, i.e. this is an extension to the setup tool. This approach allows random positioning within a region of the simulation domain and dynamic creation of particles during the simulation but maintains repeatability (the positions are pseudo-random but also pre-determined), avoids the problems associated with the injection region being distributed across multiple processors and avoids problems with dynamic creation of particles.
 
-h2. Particle Configuration File Format 
-= Version 1
-<pre><code>
-<Particles>
- <[[SubGridParticle]]>
-  <[[ParticleId]] value=”int”/>
-  <[[InputRadiusA0]] value=”double”/>
-  <[[HydrostaticRadiusAh]] value=”double”/>
-  <[[InitialPosition]] xValue=”double” yValue=”double” zValue=”double”/> 
- </Sub[[GridParticle]]>
-</Particles>
-</code></pre>
+== Particle Configuration File Format
+=== Version 1
+
+    <Particles>
+     <SubGridParticle>
+      <ParticleId value=”int”/>
+      <InputRadiusA0 value=”double”/>
+      <HydrostaticRadiusAh value=”double”/>
+      <InitialPosition xValue=”double” yValue=”double” zValue=”double”/> 
+     </SubGridParticle>
+    </Particles>
 === Version 2
-<pre><code>
-<Particles>
- <[[SubGridParticle]]>
-  <[[ParticleId]] value=”int”/>
-  <[[InputRadiusA0]] value=”double”/>
-  <[[HydrostaticRadiusAh]] value=”double”/>
-  <[[InitialPosition]] xValue=”double” yValue=”double” zValue=”double”/> 
-  <[[MagneticSpin]] xValue=”double” yValue=”double” zValue=”double”/> 
- </Sub[[GridParticle]]>
-</Particles>
-</code></pre>
+
+    <Particles>
+     <SubGridParticle>
+      <ParticleId value=”int”/>
+      <InputRadiusA0 value=”double”/>
+      <HydrostaticRadiusAh value=”double”/>
+      <InitialPosition xValue=”double” yValue=”double” zValue=”double”/> 
+      <MagneticSpin xValue=”double” yValue=”double” zValue=”double”/> 
+     </SubGridParticle>
+    </Particles>
 === Version 3
-<pre><code>
-<Particles>
- <[[SubGridParticle]]>
-  <[[ParticleId]] value=”int”/>
-  <[[InputRadiusA0]] value=”double”/>
-  <[[HydrostaticRadiusAh]] value=”double”/>
-  <[[InitialPosition]] xValue=”double” yValue=”double” zValue=”double”/> 
-  <[[MagneticSpin]] xValue=”double” yValue=”double” zValue=”double”/> 
-  <[[TimestepRange]] minValue=”int” maxValue=”int”/>
- </Sub[[GridParticle]]>
-</Particles>
-</code></pre>
+
+    <Particles>
+     <SubGridParticle>
+      <ParticleId value=”int”/>
+      <InputRadiusA0 value=”double”/>
+      <HydrostaticRadiusAh value=”double”/>
+      <InitialPosition xValue=”double” yValue=”double” zValue=”double”/> 
+      <MagneticSpin xValue=”double” yValue=”double” zValue=”double”/> 
+      <TimestepRange minValue=”int” maxValue=”int”/>
+     </SubGridParticle>
+    </Particles>
 == Functions
 From subgrid.c in Ludwig:-
-<pre><code>
-Vector3D<double> [[InterpolateLocalFluidVelocity]](
-	const [[MacroscopicPropertyCache]] cached[[LatticeData]],
-	const Neighbourhood neighbourhood,
-	const Vector3D<double> position[[OfParticle]])
-void Particle::[[UpdatePosition]](
-	const Vector3D<double> fluidVelocity,
-	const Vector3D<double> bodyForce1)
-void Particle::[[AccumulateForceOnFluid]](
-	const Vector3D<double> bodyForce2,
-	[[MacroscopicPropertyCache]] cached[[LatticeData]])
-double deltaPeskin(double r)
-double deltaPeskin(Vector3D<double> r)
-</code></pre>
+
+    Vector3D<double> InterpolateLocalFluidVelocity(
+    	const MacroscopicPropertyCache cachedLatticeData,
+    	const Neighbourhood neighbourhood,
+    	const Vector3D<double> positionOfParticle)
+    void Particle::UpdatePosition(
+    	const Vector3D<double> fluidVelocity,
+    	const Vector3D<double> bodyForce1)
+    void Particle::AccumulateForceOnFluid(
+    	const Vector3D<double> bodyForce2,
+    	MacroscopicPropertyCache cachedLatticeData)
+    double deltaPeskin(double r)
+    double deltaPeskin(Vector3D<double> r)
 
 Notes:-
-<pre><code>
-bodyForce1 reta * (1/a0 – 1/ah) * g = (1/a0 – 1/ah) / (6*pi*etaShear) * g
-bodyForce2 = g
-deltaPeskin( r[[i] | ) = deltaPeskin( position[[OfParticle]] - lattice[[SiteLocation]][i]] )
-position[[OfParticle]] - lattice[[SiteLocation]][[i] | = neighbourhood[i]] // for 0 <= i < neighbourhood.size
-g = gravity force vector, initialisation constant, default value (0.0, 0.0, 0.0)
-etaShear = initialisation constant, default value 1.0/6.0
-</code></pre>
+
+    bodyForce1 = drag * g = reta * (1/a0 – 1/ah) * g = (1/a0 – 1/ah) / (6*pi*etaShear) * g
+    bodyForce2 = g
+    deltaPeskin( r[i] ) = deltaPeskin( positionOfParticle - latticeSiteLocation[i] )
+    positionOfParticle - latticeSiteLocation[i] = neighbourhood[i] // for 0 <= i < neighbourhood.size
+    g = gravity force vector, initialisation constant, default value (0.0, 0.0, 0.0)
+    etaShear = initialisation constant, default value 1.0/6.0
 
 == Particle Communication
 There are two types of information that must be communicated each time-step for colloids: the information about each local particle (id, radii, position and the force on particle due to body forces) and the contributions to the fluid velocity interpolation for each remote particle. Both of these messages involve the exchange of variable length lists of data items. This communication pattern can be achieved with the following point-to-point functions, per time-step:
@@ -103,6 +102,6 @@ Particle – an individual particle, storing basic information plus transient va
 
 ParticleSet – the set of particles known to a particular process.
 
-!Mpi[[TypeParticle]] – the MPI type describing the memory layout of a particle object.
+MpiTypeParticle – the MPI type describing the memory layout of a particle object.
 
 ParticleConfigurator – reads and writes particle information (XML file to/from property bag).

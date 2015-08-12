@@ -1,5 +1,7 @@
-h2. HemeLB and [[HomeBrew]] 
-
+<!-- Name: HomeBrew -->
+<!-- Version: 4 -->
+<!-- Author: jamespjh -->
+## HemeLB and HomeBrew
 
 HemeLB has some dependencies which can be tricky to install from source on some versions of OSX.
 
@@ -25,7 +27,7 @@ And you should be good to go.
 
 Currently, there's a version mismatch between the boost hemelb expects and the one installed by brew, but they're compatible.
 
-Make this change to dependencies/C[[MakeLists]].txt in the boost section:
+Make this change to dependencies/CMakeLists.txt in the boost section:
 
 >        find_package(Boost 1.53 COMPONENTS ${BOOST_LIBS})
 

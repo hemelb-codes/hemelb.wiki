@@ -1,5 +1,7 @@
-h2. PV 
-
+<!-- Name: Report0_2_12 -->
+<!-- Version: 9 -->
+<!-- Author: jamespjh -->
+## PV
 
 1. Solve wall slipping issue (HC, JH) [PV]
    Met.
@@ -15,8 +17,7 @@ h2. PV
 1. Finish run scripts, perform runs with torus and analyse (RN) [PV]
    Blocked on bug in used library. RN to fix.
 
-h2. CC 
-
+## CC
 
 1. Carry out measurement runs for coalesced communications (JH, DG) [CC]
    Met.
@@ -25,14 +26,12 @@ h2. CC
 1. Determine publication target for CC (DG) [CC]
    Met. Target is Parallel Computing.
 
-h2. MS 
-
+## MS
 
 1. Debug for 1 day on iolet velocity/flux extraction code (DG) [MS]
    Not met.
 
-h2. EPCC collaboration 
-
+## EPCC collaboration
 
 1. Tidy up (XML abstraction layer units conversion, non-unity viscosity) (DH)
    Met.
@@ -44,16 +43,14 @@ h2. EPCC collaboration
 1. Run HemeLB and regression tests on Raven (Alan, JH for support)
    Met.
 
-h2. CRESTA 
-
+## CRESTA
 
 1. Complete WP6 CRESTA deliverable (JH) [CRESTA]
    Met
 1. WP5 requirements for CRESTA (JH) [CRESTA]
    Met.
 
-h2. Other 
-
+## Other
 
 1. Revise Chaste paper (MB)
    Met.
@@ -84,13 +81,11 @@ h2. Other
 1. Prepare D4.2 Mapper update (DG) [MAPPER]
    Met.
 
-h2. Went well 
-
+## Went well
 
 Standard
 
-h2. Went badly 
-
+## Went badly
 
 Scrum master should have managed reviews and tickets more intensely.
 Intense focus on PV is making us worried about other projects (Multiscale, Rheology...)

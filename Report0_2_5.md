@@ -1,8 +1,9 @@
-h2. Sprint report for 0.2.5 
+<!-- Name: Report0_2_5 -->
+<!-- Version: 1 -->
+<!-- Author: derek -->
+## Sprint report for 0.2.5
 
-
-h3. Goals 
-
+### Goals
 1. Nag Rieken (JH) 
 * Met: We nagged them, and know what to do next
 1. Add force extraction (MB) 
@@ -47,14 +48,12 @@ h3. Goals
 * Minor progress.
 
 
-h3. What did go well in the sprint? 
-
+### What did go well in the sprint?
 
 * Meeting with Jussi Timonen was a success. RN did a good job organizing it.
 * Team is well focused on making direct progress, spending maximal time on tasks directly to leading to papers.
 
-h3. What didn't? 
-
+### What didn't?
 
 * Less successful in terms of fraction of goals met.
 * Large number of whole-day distractions, due to the full-day Jussi meeting, and the sprint being a day shorter than planned.

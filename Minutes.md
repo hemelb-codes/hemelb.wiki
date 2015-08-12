@@ -1,14 +1,14 @@
-h2. Minutes 
+<!-- Name: Minutes -->
+<!-- Version: 1 -->
+<!-- Author: jamespjh -->
+## Minutes
 
+### Sprint reviews
 
-h3. Sprint reviews 
+* wiki:ReviewMinutes020
 
+### Sprint planning
 
-* wiki:[[ReviewMinutes020]]
+* wiki:PlanMinutes021
 
-h3. Sprint planning 
-
-
-* wiki:[[PlanMinutes021]]
-
-h3. Mid-sprint 
+### Mid-sprint

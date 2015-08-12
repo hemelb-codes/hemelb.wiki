@@ -1,3 +1,8 @@
+<!-- Name: InitialisationOfBcComms -->
+<!-- Version: 1 -->
+<!-- Author: hywel -->
+# Initialisation of Boundary Condition Communications
+
 Currently this is done by 3 functions in LatticeData, which make a list of the coordinates and directions of distributions they're sending and send that to the neighbouring core which then initialises lookup arrays with the info.
 
 We could instead change this to a request model where each core collects a list for each neighbour of sets of coordinates + data type + data index. The data index is an in integer between 0 and 26 and data type is one of an enumerated values for the distributions, velocity directions, equilibrium distributions or non-equilibrium distributions.

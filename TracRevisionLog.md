@@ -1,12 +1,15 @@
-[[[[TracGuideToc]]]]
+<!-- Name: TracRevisionLog -->
+<!-- Version: 2 -->
+<!-- Author: trac -->
+# Viewing Revision Logs
+[[TracGuideToc]]
 
 When you browse the repository, it's always possible to query the 
 _Revision Log_ view corresponding to the path you're currently seeing.
 This will display a list of the most recent changesets in which the 
 current path or any other path below it has been modified.
 
-h2. The Revision Log Form 
-
+## The Revision Log Form
 
 It's possible to set the revision at which the revision log should
 start, using the _View log starting at_ field. An empty value
@@ -20,13 +23,13 @@ been listed.
 Also, there are three modes of operation of the revision log.
 
 By default, the revision log _stops on copy_, which means that 
-whenever an _Add'', ''Copy'' or ''Rename_ operation is detected, 
+whenever an _Add_, _Copy_ or _Rename_ operation is detected, 
 no older revision will be shown. That's very convenient when working
 with branches, as one only sees the history corresponding to what
 has been done on the branch.
 
 It's also possible to indicate that one wants to see what happened
-before a _Copy'' or ''Rename_ change, by selecting the 
+before a _Copy_ or _Rename_ change, by selecting the 
 _Follow copies_ mode. This will cross all copies or renames changes.
 Each time the name of the path changes, there will be an additional
 indentation level. That way, the changes on the different paths
@@ -43,40 +46,38 @@ Finally, there's also a checkbox _Show full log messages_,
 which controls whether the full content of the commit log message
 should be displayed for each change, or only a shortened version of it.
 
-h2. The Revision Log Information 
-
+## The Revision Log Information
 
 For each revision log entry, there are 7 columns:
-# The first column contains a pair of radio buttons and should be used 
-    for selecting the _old'' and the ''new_ revisions that will be 
-    used for [[wiki:[[TracRevisionLog]]#viewingtheactualchanges | viewing the actual changes]].
-# A color code (similar to the one used for the
-    [[wiki:[[TracChangeset]]#[[ChangesetHeader]] | changesets]]) indicating kind of change.
+ 1. The first column contains a pair of radio buttons and should be used 
+    for selecting the ''old'' and the ''new'' revisions that will be 
+    used for [wiki:TracRevisionLog#viewingtheactualchanges viewing the actual changes].
+ 1. A color code (similar to the one used for the
+    [wiki:TracChangeset#ChangesetHeader changesets]) indicating kind of change.
     Clicking on this column refreshes the revision log so that it restarts
     with this change.
-# The *Revision* number, displayed as `@xyz`.
-    This is a link to the [[TracBrowser]], using the displayed revision as the base line.
- Next to it, you can see a little "wheel" icon [[Image(htdocs:../common/changeset.png)]],  which is clickable and leads to the [[TracChangeset]] view for that revision.
-# The *Date* at which the change was made.
+ 1. The *Revision* number, displayed as `@xyz`.
+    This is a link to the TracBrowser, using the displayed revision as the base line.
+ Next to it, you can see a little "wheel" icon [[Image(htdocs:../common/changeset.png)]],  which is clickable and leads to the TracChangeset view for that revision.
+ 1. The *Date* at which the change was made.
     The date is displayed as the time elapsed from the date of the revision. The time
     elapsed is displayed as the number of hours, days, weeks, months, or years.
-# The *Author* of the change.
-# The *Log Message*, which contains either the truncated or full commit 
-    log message, depending on the value of the _Show full log messages_ 
+ 1. The *Author* of the change.
+ 1. The *Log Message*, which contains either the truncated or full commit 
+    log message, depending on the value of the ''Show full log messages'' 
     checkbox in the form above.
     
 
-h2. Inspecting Changes Between Revisions 
-
+## Inspecting Changes Between Revisions
 
 The _View changes..._ buttons (placed above and below the list
 of changes, on the left side) will show the set of differences
 corresponding to the aggregated changes starting from the _old_
 revision (first radio-button) to the _new_ revision (second
-radio-button), in the [[TracChangeset]] view.
+radio-button), in the TracChangeset view.
 
 Note that the _old_ revision doesn't need to be actually 
-_older'' than the ''new_ revision: it simply gives a base
+_older_ than the _new_ revision: it simply gives a base
 for the diff. It's therefore entirely possible to easily 
 generate a _reverse diff_, for reverting what has been done
 in the given range of revisions.
@@ -84,24 +85,21 @@ in the given range of revisions.
 Finally, if the two revisions are identical, the corresponding
 changeset will be shown (same effect as clicking on the ChangeSet number).
 
-h2. Alternative Formats 
+## Alternative Formats
 
-
-h3. The ChangeLog Text 
-
+### The ChangeLog Text
 
 At the bottom of the page, there's a _ChangeLog_ link
 that will show the range of revisions as currently shown,
 but as a simple text, matching the usual conventions for
 ChangeLog files.
 
-h3. RSS Support 
-
+### RSS Support
 
 The revision log also provides a RSS feed to monitor the changes.
 To subscribe to a RSS feed for a file or directory, open its
 revision log in the browser and click the orange 'XML' icon at the bottom
-of the page. For more information on RSS support in Trac, see [[TracRss]].
+of the page. For more information on RSS support in Trac, see TracRss.
 
 ----
-See also: [[TracBrowser]], [[TracChangeset]], [[TracGuide]]
+See also: TracBrowser, TracChangeset, TracGuide

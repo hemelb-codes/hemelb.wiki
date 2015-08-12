@@ -1,24 +1,25 @@
-h2. Key 
-
-* CC: Coalesced communications paper - 31st August [[No | change]]
-* PV: Physics validation paper - 13th September [[+ | 2 weeks]]
-* BV: Biology validation paper - 11th October [[+ | 2 weeks]]
-* MS: Multiscale project - 1st November [[- | 2 weeks]]
-* RH: Rheology paper - 1st November [[- | 2 weeks]]
-* BM: Biomarkers paper - 31st November [[No | change]]
+<!-- Name: Goals0_2_11 -->
+<!-- Version: 5 -->
+<!-- Author: rupert -->
+## Key
+* CC: Coalesced communications paper - 31st August [No change]
+* PV: Physics validation paper - 13th September [+ 2 weeks]
+* BV: Biology validation paper - 11th October [+ 2 weeks]
+* MS: Multiscale project - 1st November [- 2 weeks]
+* RH: Rheology paper - 1st November [- 2 weeks]
+* BM: Biomarkers paper - 31st November [No change]
 * CL: Colloids project
 * RM: Remodelling project
 * MSC : Second MS paper on coupling - Xmas [provisional] 
 * CD: CRESTA deliverables - final submission 1st October
 
-h2. Goals 
-
+## Goals
 1. Finish implementation of colloid cross-core travel (DH) [CL]
 1. Implement forcing in HemeLB: design - forcing in macro cache or LB core? (HC, RN, DH) [CL]
 1. Tell LB about forces due to particles #399 (DH) [CL]
 1. Submit the SC paper to JoCS as-is (DG)
 1. Commission HemeLB on HERMIT (DG) [MS]
-1. Port a script and do runs for nanoscale (DG) [[other | MAPPER]]
+1. Port a script and do runs for nanoscale (DG) [other MAPPER]
 1. Revise CHASTE paper (MB)
 1. Chase sysadmins about CI purchase- final spec? (MB)
 1. Solve iolet bugs and repeat lattice-aligned cylinder runs

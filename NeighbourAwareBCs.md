@@ -1,8 +1,9 @@
-h2. Neighbour-aware boundary conditions 
+<!-- Name: NeighbourAwareBCs -->
+<!-- Version: 15 -->
+<!-- Author: jamespjh -->
+## Neighbour-aware boundary conditions
 
-
-h2. State of the art 
-
+## State of the art
 
 * For Domain Edge sites, LB is done in PreSend
 * For Internal sites, LB is done in PreReceive
@@ -13,8 +14,7 @@ h2. State of the art
 * They are happy to use the current Fold data for local sites.
 * They use this to work out the values to stream.
 
-h2. The problem 
-
+## The problem
 
 * What if, for BCs which need data on neighbouring sites, the neighbouring sites are on different cores?
 * We might think we can use the same comms as the communication of the LB streaming results to get this info, but we can't as we need the info to get those results.
@@ -31,8 +31,7 @@ h2. The problem
   * Send some streaming components to neighbour
   * Update self with streamed component values
 
-h2. No-go for single communication step 
-
+## No-go for single communication step
 
 * Could we, by rearranging the way we do things, still do this with one communication step?
 * Consider a 1-d model, with an Fleft, Fright, and Fcentre, Fl, Fr, Fc. Three sites, on each of three cores, giving quantities F1l to F3r.
@@ -42,13 +41,11 @@ h2. No-go for single communication step
 * So we cannot make available, to Core 1, the values it needs in a single communication step.
 * We **could** give the **old** value of F2l if we wanted, but that introduces a two-step-delay error.
 
-h2. Two-communication step solutions 
-
+## Two-communication step solutions
 
 We therefore must come up with a two-communication step solution.
 
-h2. Lattice field based design 
-
+## Lattice field based design
 
 * Here, we precalculate which if any aspects of the F-field, including macroscopic moments, will be needed by neighbouring cores.
   * To do this, we have a method on site LB stream-and-collide objects, which yields the information about needs from a given site.
@@ -62,34 +59,32 @@ h2. Lattice field based design
 * Then, using this to produce good test case, one can refine the exchange list to be just what is needed.
 * Communication of values in the macroscopic cache, as well as Fs, is possible in this design, and can be implemented as a secondary phase.
 
-h3. First stage of implementation 
+### First stage of implementation
 
-
-* First, implement [[MultiCommsPerTimestep]]
-* New class: !Neighbouring[[DataManager]]
+* First, implement MultiCommsPerTimestep
+* New class: NeighbouringDataManager
   * Constructor takes an instantiated LatticeData and LB objects, determines exchanges necessary.
-  * Once new demanded information needed, space for the Fs for these is stored in this !Neighbouring[[DataManager]]
+  * Once new demanded information needed, space for the Fs for these is stored in this NeighbouringDataManager
     * Look up of site data needs to proceed as if not (local site index) -- then check in the neighbouring data manager.
-    * !Neighbouring[[DataManager]] stores its site data via a map.
-    * Yields new class NeighbouringSite, which inherits site, but gets its data from the !Neighbouring[[DataManager]] instead of the LatticeData
+    * !NeighbouringDataManager stores its site data via a map.
+    * Yields new class !NeighbouringSite, which inherits site, but gets its data from the !NeighbouringDataManager instead of the !LatticeData
   * Exchange of needs takes place in this constructor.
   * This class is an iterated actor registered to phase one.
-  * Child struct !Required[[FieldInformation]]
+  * Child struct RequiredFieldInformation
     * bool requiresDensity
     * vector3D<bool> requiresVelocity
     * vector<bool> requiresF
     * etc.
     * has an operator or, when assembling requirements across neighbouring sites.
-  * Stores a map<proc_t,map <site_t, !Required[[FieldInformation]]> > indicating which fields are required on which site.
+  * Stores a map<proc_t,map <site_t, RequiredFieldInformation> > indicating which fields are required on which site.
   * Implements RequestComms etc to transfer the required information.
 * New methods to each streamer:
-  * !Get[[RequiredFieldInformation]](direction) : returns the struct of bools used by the !Neighbouring[[DataManager]], giving what it requires from the neighbour in that direction
+  * GetRequiredFieldInformation(direction) : returns the struct of bools used by the NeighbouringDataManager, giving what it requires from the neighbour in that direction
     * Default implementation just returns the false object.
-    * Used by constructor of !Neighbouring[[DataManager]]
+    * Used by constructor of !NeighbouringDataManager
 
 
-h2. Alternative design considered: Boundary request based design 
-
+## Alternative design considered: Boundary request based design
 
 * Here, instead of precalculating an exchange list, the important BCs manage their own comms to receive the data they need before doing LB.
 * That is, some BCs implement multiple phases worth of comms.

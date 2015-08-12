@@ -1,11 +1,13 @@
-h2. Key 
-
-* CC: Coalesced communications paper - 7th September [[+1 | week]]
-* PV: Physics validation paper - 13th September [[No | change]]
-* BV: Biology validation paper - 11th October [[No | change]]
-* MS: Multiscale project - 1st November [[No | change]]
-* RH: Rheology paper - 1st November [[No | change]]
-* BM: Biomarkers paper - 31st November [[No | change -- but to discuss following contact with @neurist people]]
+<!-- Name: Goals0_2_12 -->
+<!-- Version: 6 -->
+<!-- Author: jamespjh -->
+## Key
+* CC: Coalesced communications paper - 7th September [+1 week]
+* PV: Physics validation paper - 13th September [No change]
+* BV: Biology validation paper - 11th October [No change]
+* MS: Multiscale project - 1st November [No change]
+* RH: Rheology paper - 1st November [No change]
+* BM: Biomarkers paper - 31st November [No change -- but to discuss following contact with @neurist people]
 * CL: Colloids project
 * RM: Remodelling project
 * MSC : Second MS paper on coupling - Xmas [provisional] 

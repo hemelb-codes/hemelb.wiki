@@ -1,5 +1,8 @@
+<!-- Name: Goals0_2_14 -->
+<!-- Version: 7 -->
+<!-- Author: miguel -->
 1. Place order for CI server (MB, PC)
-1. Review design wiki:[[ColloidBoundaryConditions]] (#557) (RN,DH) [CL]
+1. Review design wiki:ColloidBoundaryConditions (#557) (RN,DH) [CL]
 1. Test Output of Colloids (DH) [CL]
 1. Continue investigations on hybrid parallelisation (AG) [CRESTA]
 1. Finish run scripts, perform runs with torus and analyse (RN) [PV]

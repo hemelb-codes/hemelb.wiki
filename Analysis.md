@@ -1,5 +1,7 @@
-h2. The HemeLB analysis tool 
-
+<!-- Name: Analysis -->
+<!-- Version: 11 -->
+<!-- Author: derek -->
+## The HemeLB analysis tool
 
 This is located at source:Tools/analysis
 
@@ -10,19 +12,17 @@ To set this up:,
 
 Now, you can examine your HemeLB results with this tool, for example:
 
-<pre><code>
-cd Tools/analysis
-python curate.py display name cores velocity
-</code></pre>
+
+    cd Tools/analysis
+    python curate.py display name cores velocity
 
 NOTE: you should use (at least) python 2.7 to run this, and have no python2.6 packages in your PYTHONPATH.
 
-h3. curate.py 
-
+### curate.py
 
 Syntax:
 
-python curate.py [[--<prop> | <value>]]... <command> <args>
+python curate.py [--<prop> <value>]... <command> <args>
 
 Where <prop> is any result property, this filters the displayed/acted on results using the property
 e.g.
@@ -32,14 +32,12 @@ Special filters:
 --latest <n> : display the latest n results
 --prop "<value" : display results with prop less than value (or > greater or ! not equal)
 
-h3. Available commands 
-
+### Available commands
 
 * display <prop>...
 Display the given properties for the selected results
-<pre><code>
-python curate.py --machine hector --latest 5 display cores velocity
-</code></pre>
+
+    python curate.py --machine hector --latest 5 display cores velocity
 * inspect
 Display all properties for the given results
 * delete
@@ -47,17 +45,15 @@ Delete the results
 * accept/reject
 Set/unset an "acceptance" property on results to true
 e.g.:
-<pre><code>
-python curate.py --machine hector --velocity None reject
-python curate.py --acceptance False delete
-</code></pre>
+
+    python curate.py --machine hector --velocity None reject
+    python curate.py --acceptance False delete
 * cat <filename>
 Cat the given file within the result folder
 e.g. python curate.py --latest 1 cat results/report.txt
 
 
-h3. Available properties 
-
+### Available properties
 
 There is an ever growing number of properties. You can add to these by editing the results node in source:Tools/analysis/config_defaults.yml, or add your own in your Tools/analysis/config.yml
 
@@ -76,7 +72,7 @@ Available properties at time of writing:
 * images_count: Number of images generated
 * snapshots_count: Number of snapshots generated
 * domain_decomposition: Domain decomposition time
-... many other timers, with keys as listed in [[ReportFiles]] ...
+... many other timers, with keys as listed in ReportFiles ...
 * steps: Total number of simulation steps
 * changeset: mercurial revision number
 * block_count: number of blocks in geometry
@@ -121,25 +117,22 @@ Available properties at time of writing:
 
 The yaml file supports properties which are defined differently in different cases, in the following way:
 
-<pre><code>
-optional_properties:
- 'condition1, quoted python expression':
-    <definitions>
- 'condition2':
-    <definitions>
-</code></pre>
+
+    optional_properties:
+     'condition1, quoted python expression':
+        <definitions>
+     'condition2':
+        <definitions>
 
 Behaviour is undefined if more than one condition is satisfied.
 
 See example in source:Tools/analysis/test/fixtures/result_config_fixtures.yml
 
-h3. Creating permanent reports 
-
+### Creating permanent reports
 
 As well as using curate display for creating quick result sets, you can define permanent reports, which are run accross your full results by doing
-<pre><code>
-python analysis.py
-</code></pre>
+
+    python analysis.py
 This is an experimental feature, your mileage may vary.
 
 The reports you make are defined in config_defaults.yml or config.yml
@@ -148,67 +141,66 @@ Graphs can be defined with multiple *dependent* and *independent* variables, mul
 
 A given graph can be used in multiple reports, with filters being combined.
 E.g.
-<pre><code>
-graphs:
-    performance_versus_size:
-        name: "Performance on ${machine} versus number of sites"
-        select:
-            type: hemelb
-        dependent:
-          - non_io_total
-        independent:
-            - sites
-    performance_versus_cores:
-        name: "Performance on ${machine} versus count of cores"
-        select:
-            type: hemelb
-        dependent:
-            - non_io_total
-        independent:
-            - cores
-    sites_versus_voxel_size:
-      name: "Number of sites versus voxel size"
-      select:
-          type: hemelb
-      curves:
-          - profile
-      dependent:
-          - sites
-      independent:
-          - size
-            
-reports:
-  performance_on_planck:
-    name: "Performance report for Planck"
-    defaults:
-      select:
-        machine: planck
-        acceptance: OK
-      curves:
-        - build_number
+
     graphs:
-      performance_versus_cores:
-        curves:
-          - sites
-      performance_versus_size:
-        curves:
-          - cores
-  performance_on_oppenheimer:
-    name: "Performance report for Oppenheimer"
-    defaults:
-      select:
-        machine: oppenheimer
-        acceptance: OK
-      curves:
-        - build_number
-    graphs:
-      performance_versus_cores:
-        curves:
-          - sites
-      performance_versus_size:
-        curves:
-          - cores
-      sites_versus_voxel_size:
-        curves:
-          - cores
-</code></pre>
+        performance_versus_size:
+            name: "Performance on ${machine} versus number of sites"
+            select:
+                type: hemelb
+            dependent:
+              - non_io_total
+            independent:
+                - sites
+        performance_versus_cores:
+            name: "Performance on ${machine} versus count of cores"
+            select:
+                type: hemelb
+            dependent:
+                - non_io_total
+            independent:
+                - cores
+        sites_versus_voxel_size:
+          name: "Number of sites versus voxel size"
+          select:
+              type: hemelb
+          curves:
+              - profile
+          dependent:
+              - sites
+          independent:
+              - size
+                
+    reports:
+      performance_on_planck:
+        name: "Performance report for Planck"
+        defaults:
+          select:
+            machine: planck
+            acceptance: OK
+          curves:
+            - build_number
+        graphs:
+          performance_versus_cores:
+            curves:
+              - sites
+          performance_versus_size:
+            curves:
+              - cores
+      performance_on_oppenheimer:
+        name: "Performance report for Oppenheimer"
+        defaults:
+          select:
+            machine: oppenheimer
+            acceptance: OK
+          curves:
+            - build_number
+        graphs:
+          performance_versus_cores:
+            curves:
+              - sites
+          performance_versus_size:
+            curves:
+              - cores
+          sites_versus_voxel_size:
+            curves:
+              - cores

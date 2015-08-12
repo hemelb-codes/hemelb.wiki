@@ -1,7 +1,9 @@
-h2. Velocity Input Boundary Conditions 
+<!-- Name: VelocityInputBCs -->
+<!-- Version: 4 -->
+<!-- Author: rupert -->
+## Velocity Input Boundary Conditions
 
-
-We already have infrastructure for BCs which work closely with their Iolets ([[NonZeroEquilibriumVelcocityFixedDensity]])
+We already have infrastructure for BCs which work closely with their Iolets (NonZeroEquilibriumVelcocityFixedDensity)
 Assuming that we can get the physics right, then we need to make a velocity available to the BC.
 This should be a velocity average, defined in the Iolet, and a weighting factor for velocity profiles, defined in the BC instance.
 The weighting factor needs to be a function of an effective radius, defined in the site data.

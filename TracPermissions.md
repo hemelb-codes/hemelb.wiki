@@ -1,137 +1,124 @@
-[[[[TracGuideToc]]]]
+<!-- Name: TracPermissions -->
+<!-- Version: 2 -->
+<!-- Author: trac -->
+# Trac Permissions
+[[TracGuideToc]]
 
 Trac uses a simple, case sensitive, permission system to control what users can and can't access.
 
-Permission privileges are managed using the [[[[TracAdmin]] | trac-admin]] tool or (new in version 0.11) the _General / Permissions'' panel in the ''Admin_ tab of the web interface.
+Permission privileges are managed using the [TracAdmin trac-admin] tool or (new in version 0.11) the _General / Permissions_ panel in the _Admin_ tab of the web interface.
 
-In addition to the default permission policy described in this page, it is possible to activate additional permission policies by enabling plugins and listing them in the `[trac] permission_policies` configuration entry in the [[TracIni]]. See [[TracFineGrainedPermissions]] for more details.
+In addition to the default permission policy described in this page, it is possible to activate additional permission policies by enabling plugins and listing them in the `[trac] permission_policies` configuration entry in the TracIni. See TracFineGrainedPermissions for more details.
 
 Non-authenticated users accessing the system are assigned the name "anonymous". Assign permissions to the "anonymous" user to set privileges for anonymous/guest users. The parts of Trac that a user does not have the privileges for will not be displayed in the navigation.
 In addition to these privileges, users can be granted additional individual rights in effect when authenticated and logged into the system. All logged in users belong to the virtual group "authenticated", which inherits permissions from "anonymous".
 
-h2. Graphical Admin Tab 
-
+## Graphical Admin Tab
 _This feature is new in version 0.11._
 
 To access this tab, a user must have `TRAC_ADMIN privileges`. This can be performed as follows (more on the trac-admin script below):
-<pre><code>
-  $ trac-admin /path/to/projenv permission add bob TRAC_ADMIN
-</code></pre>
+
+      $ trac-admin /path/to/projenv permission add bob TRAC_ADMIN
 
 Then, the user `bob` will be able to see the Admin tab, and can then access the permissions menu. This menu will allow you to perform all the following actions, but from the browser without requiring root access to the server (just the correct permissions for your user account).   *Use at least one lowercase character in user names, as all-uppercase names are reserved for permissions.*
 
-# [[Image(htdocs:../common/guide/admin.png)]]
-# [[Image(htdocs:../common/guide/admin-permissions.png)]]
-# [[Image(htdocs:../common/guide/admin-permissions-TICKET_ADMIN.png)]]
+ 1. [[Image(htdocs:../common/guide/admin.png)]]
+ 1. [[Image(htdocs:../common/guide/admin-permissions.png)]]
+ 1. [[Image(htdocs:../common/guide/admin-permissions-TICKET_ADMIN.png)]]
 
-An easy way to quickly secure a new Trac install is to run the above command on the anonymous user, install the "Account[[ManagerPlugin]]":http://trac-hacks.org/wiki/Account[[ManagerPlugin]], create a new admin account graphically and then remove the TRAC_ADMIN permission from the anonymous user.
+An easy way to quickly secure a new Trac install is to run the above command on the anonymous user, install the [AccountManagerPlugin](http://trac-hacks.org/wiki/AccountManagerPlugin), create a new admin account graphically and then remove the TRAC_ADMIN permission from the anonymous user.
 
-h2. Available Privileges 
-
+## Available Privileges
 
 To enable all privileges for a user, use the `TRAC_ADMIN` permission. Having `TRAC_ADMIN` is like being `root` on a *NIX system: it will allow you to perform any operation.
 
 Otherwise, individual privileges can be assigned to users for the various different functional areas of Trac (*note that the privilege names are case-sensitive*):
 
-h3. Repository Browser 
+### Repository Browser
 
+|| `BROWSER_VIEW` || View directory listings in the [repository browser](/wiki:TracBrowser/) ||
+|| `LOG_VIEW` || View revision logs of files and directories in the [repository browser](/wiki:TracBrowser/) ||
+|| `FILE_VIEW` || View files in the [repository browser](/wiki:TracBrowser/) ||
+|| `CHANGESET_VIEW` || View [repository check-ins](/wiki:TracChangeset/) ||
 
-|| `BROWSER_VIEW` || View directory listings in the [[wiki:[[TracBrowser]] | repository browser]] ||
-|| `LOG_VIEW` || View revision logs of files and directories in the [[wiki:[[TracBrowser]] | repository browser]] ||
-|| `FILE_VIEW` || View files in the [[wiki:[[TracBrowser]] | repository browser]] ||
-|| `CHANGESET_VIEW` || View [[wiki:[[TracChangeset]] | repository check-ins]] ||
+### Ticket System
 
-h3. Ticket System 
-
-
-|| `TICKET_VIEW` || View existing [[wiki:[[TracTickets]] | tickets] and perform [wiki:[[TracQuery]] ticket queries]] ||
-|| `TICKET_CREATE` || Create new [[wiki:[[TracTickets]] | tickets]] ||
-|| `TICKET_APPEND` || Add comments or attachments to [[wiki:[[TracTickets]] | tickets]] ||
-|| `TICKET_CHGPROP` || Modify [[wiki:[[TracTickets]] | ticket]] properties (priority, assignment, keywords, etc.) with the following exceptions: edit description field, add/remove other users from cc field when logged in, and set email to pref ||
-|| `TICKET_MODIFY` || Includes both `TICKET_APPEND` and `TICKET_CHGPROP`, and in addition allows resolving [[wiki:[[TracTickets]] | tickets]. Tickets can be assigned to users through a [[[TracTickets]]#Assign-toasDrop-[[DownList]] drop-down list]] when the list of possible owners has been restricted. ||
+|| `TICKET_VIEW` || View existing [tickets](/wiki:TracTickets/) and perform [ticket queries](/wiki:TracQuery/) ||
+|| `TICKET_CREATE` || Create new [tickets](/wiki:TracTickets/) ||
+|| `TICKET_APPEND` || Add comments or attachments to [tickets](/wiki:TracTickets/) ||
+|| `TICKET_CHGPROP` || Modify [ticket](/wiki:TracTickets/) properties (priority, assignment, keywords, etc.) with the following exceptions: edit description field, add/remove other users from cc field when logged in, and set email to pref ||
+|| `TICKET_MODIFY` || Includes both `TICKET_APPEND` and `TICKET_CHGPROP`, and in addition allows resolving [tickets](/wiki:TracTickets/). Tickets can be assigned to users through a [TracTickets#Assign-toasDrop-DownList drop-down list] when the list of possible owners has been restricted. ||
 || `TICKET_EDIT_CC` || Full modify cc field ||
 || `TICKET_EDIT_DESCRIPTION` || Modify description field ||
 || `TICKET_EDIT_COMMENT` || Modify comments ||
-|| `TICKET_ADMIN` || All `TICKET_*` permissions, plus the deletion of ticket attachments and modification of the reporter and description fields. It also allows managing ticket properties in the [[WebAdmin]] panel. ||
+|| `TICKET_ADMIN` || All `TICKET_*` permissions, plus the deletion of ticket attachments and modification of the reporter and description fields. It also allows managing ticket properties in the WebAdmin panel. ||
 
 Attention: the "view tickets" button appears with the `REPORT_VIEW` permission.
 
-h3. Roadmap 
-
+### Roadmap
 
 || `MILESTONE_VIEW` || View milestones and assign tickets to milestones. ||
 || `MILESTONE_CREATE` || Create a new milestone ||
 || `MILESTONE_MODIFY` || Modify existing milestones ||
 || `MILESTONE_DELETE` || Delete milestones ||
 || `MILESTONE_ADMIN` || All `MILESTONE_*` permissions ||
-|| `ROADMAP_VIEW` || View the [[wiki:[[TracRoadmap]] | roadmap] page, is not (yet) the same as MILESTONE_VIEW, see [trac:#4292 #4292]] ||
-|| `ROADMAP_ADMIN` || to be removed with [[trac:#3022 | #3022]], replaced by MILESTONE_ADMIN ||
+|| `ROADMAP_VIEW` || View the [roadmap](/wiki:TracRoadmap/) page, is not (yet) the same as MILESTONE_VIEW, see [trac:#4292 #4292] ||
+|| `ROADMAP_ADMIN` || to be removed with [trac:#3022 #3022], replaced by MILESTONE_ADMIN ||
 
-h3. Reports 
+### Reports
 
-
-|| `REPORT_VIEW` || View [[wiki:[[TracReports]] | reports]], i.e. the "view tickets" link. ||
-|| `REPORT_SQL_VIEW` || View the underlying SQL query of a [[wiki:[[TracReports]] | report]] ||
-|| `REPORT_CREATE` || Create new [[wiki:[[TracReports]] | reports]] ||
-|| `REPORT_MODIFY` || Modify existing [[wiki:[[TracReports]] | reports]] ||
-|| `REPORT_DELETE` || Delete [[wiki:[[TracReports]] | reports]] ||
+|| `REPORT_VIEW` || View [reports](/wiki:TracReports/), i.e. the "view tickets" link. ||
+|| `REPORT_SQL_VIEW` || View the underlying SQL query of a [report](/wiki:TracReports/) ||
+|| `REPORT_CREATE` || Create new [reports](/wiki:TracReports/) ||
+|| `REPORT_MODIFY` || Modify existing [reports](/wiki:TracReports/) ||
+|| `REPORT_DELETE` || Delete [reports](/wiki:TracReports/) ||
 || `REPORT_ADMIN` || All `REPORT_*` permissions ||
 
-h3. Wiki System 
+### Wiki System
 
-
-|| `WIKI_VIEW` || View existing [[wiki:[[TracWiki]] | wiki]] pages ||
-|| `WIKI_CREATE` || Create new [[wiki:[[TracWiki]] | wiki]] pages ||
-|| `WIKI_MODIFY` || Change [[wiki:[[TracWiki]] | wiki]] pages ||
-|| `WIKI_RENAME` || Rename [[wiki:[[TracWiki]] | wiki]] pages ||
-|| `WIKI_DELETE` || Delete [[wiki:[[TracWiki]] | wiki]] pages and attachments ||
+|| `WIKI_VIEW` || View existing [wiki](/wiki:TracWiki/) pages ||
+|| `WIKI_CREATE` || Create new [wiki](/wiki:TracWiki/) pages ||
+|| `WIKI_MODIFY` || Change [wiki](/wiki:TracWiki/) pages ||
+|| `WIKI_RENAME` || Rename [wiki](/wiki:TracWiki/) pages ||
+|| `WIKI_DELETE` || Delete [wiki](/wiki:TracWiki/) pages and attachments ||
 || `WIKI_ADMIN` || All `WIKI_*` permissions, plus the management of _readonly_ pages. ||
 
-h3. Permissions 
-
+### Permissions
 
 || `PERMISSION_GRANT` || add/grant a permission ||
 || `PERMISSION_REVOKE` || remove/revoke a permission ||
 || `PERMISSION_ADMIN` || All `PERMISSION_*` permissions ||
 
-h3. Others 
+### Others
 
-
-|| `TIMELINE_VIEW` || View the [[wiki:[[TracTimeline]] | timeline]] page ||
-|| `SEARCH_VIEW` || View and execute [[wiki:[[TracSearch]] | search]] queries ||
+|| `TIMELINE_VIEW` || View the [timeline](/wiki:TracTimeline/) page ||
+|| `SEARCH_VIEW` || View and execute [search](/wiki:TracSearch/) queries ||
 || `CONFIG_VIEW` || Enables additional pages on _About Trac_ that show the current configuration or the list of installed plugins ||
-|| `EMAIL_VIEW` || Shows email addresses even if [[trac:wiki:0.11/TracIni | trac show_email_addresses configuration option is false]] ||
+|| `EMAIL_VIEW` || Shows email addresses even if [trac:wiki:0.11/TracIni trac show_email_addresses configuration option is false] ||
 
-h2. Creating New Privileges 
+## Creating New Privileges
 
+To create custom permissions, for example to be used in a custom workflow, enable the optional `tracopt.perm.config_perm_provider.ExtraPermissionsProvider` component in the "Plugins" admin panel, and add the desired permissions to the `[extra-permissions]` section in your [trac.ini](/wiki:TracIni#extra-permissions-section/). For more information, please refer to the documentation of the component in the admin panel.
 
-To create custom permissions, for example to be used in a custom workflow, enable the optional `tracopt.perm.config_perm_provider.[[ExtraPermissionsProvider]]` component in the "Plugins" admin panel, and add the desired permissions to the `[[extra-permissions]` | section in your [wiki:[[TracIni]]#extra-permissions-section trac.ini]]. For more information, please refer to the documentation of the component in the admin panel.
+## Granting Privileges
 
-h2. Granting Privileges 
+You grant privileges to users using [trac-admin](/wiki:TracAdmin/). The current set of privileges can be listed with the following command:
 
-
-You grant privileges to users using [[wiki:[[TracAdmin]] | trac-admin]]. The current set of privileges can be listed with the following command:
-<pre><code>
-  $ trac-admin /path/to/projenv permission list
-</code></pre>
+      $ trac-admin /path/to/projenv permission list
 
 This command will allow the user _bob_ to delete reports:
-<pre><code>
-  $ trac-admin /path/to/projenv permission add bob REPORT_DELETE
-</code></pre>
+
+      $ trac-admin /path/to/projenv permission add bob REPORT_DELETE
 
 The `permission add` command also accepts multiple privilege names:
-<pre><code>
-  $ trac-admin /path/to/projenv permission add bob REPORT_DELETE WIKI_CREATE
-</code></pre>
+
+      $ trac-admin /path/to/projenv permission add bob REPORT_DELETE WIKI_CREATE
 
 Or add all privileges:
-<pre><code>
-  $ trac-admin /path/to/projenv permission add bob TRAC_ADMIN
-</code></pre>
 
-h2. Permission Groups 
+      $ trac-admin /path/to/projenv permission add bob TRAC_ADMIN
 
+## Permission Groups
 
 There are two built-in groups, "authenticated" and "anonymous".
 Any user who has not logged in is automatically in the "anonymous" group.
@@ -142,78 +129,69 @@ it is not necessary to add the WIKI_MODIFY permission to the "authenticated" gro
 
 Custom groups may be defined that inherit permissions from the two built-in groups.
 
-Permissions can be grouped together to form roles such as _developer'', ''admin_, etc.
-<pre><code>
-  $ trac-admin /path/to/projenv permission add developer WIKI_ADMIN
-  $ trac-admin /path/to/projenv permission add developer REPORT_ADMIN
-  $ trac-admin /path/to/projenv permission add developer TICKET_MODIFY
-  $ trac-admin /path/to/projenv permission add bob developer
-  $ trac-admin /path/to/projenv permission add john developer
-</code></pre>
+Permissions can be grouped together to form roles such as _developer_, _admin_, etc.
 
-Group membership can be checked by doing a <code>permission list</code> with no further arguments; the resulting output will include group memberships. *Use at least one lowercase character in group names, as all-uppercase names are reserved for permissions*.
+      $ trac-admin /path/to/projenv permission add developer WIKI_ADMIN
+      $ trac-admin /path/to/projenv permission add developer REPORT_ADMIN
+      $ trac-admin /path/to/projenv permission add developer TICKET_MODIFY
+      $ trac-admin /path/to/projenv permission add bob developer
+      $ trac-admin /path/to/projenv permission add john developer
 
-h2. Adding a New Group and Permissions 
+Group membership can be checked by doing a `permission list` with no further arguments; the resulting output will include group memberships. *Use at least one lowercase character in group names, as all-uppercase names are reserved for permissions*.
 
+## Adding a New Group and Permissions
 Permission groups can be created by assigning a user to a group you wish to create, then assign permissions to that group.
 
-The following will add _bob'' to the new group called ''beta_testers'' and then will assign WIKI_ADMIN permissions to that group. (Thus, ''bob_ will inherit the WIKI_ADMIN permission)
-<pre><code> 
+The following will add _bob_ to the new group called _beta_testers_ and then will assign WIKI_ADMIN permissions to that group. (Thus, _bob_ will inherit the WIKI_ADMIN permission)
+{{{ 
    $ trac-admin /path/to/projenv permission add bob beta_testers
    $ trac-admin /path/to/projenv permission add beta_testers WIKI_ADMIN
 
-</code></pre>
+}}}
 
-h2. Removing Permissions 
-
+## Removing Permissions
 
 Permissions can be removed using the 'remove' command. For example:
 
 This command will prevent the user _bob_ from deleting reports:
-<pre><code>
-  $ trac-admin /path/to/projenv permission remove bob REPORT_DELETE
-</code></pre>
+
+      $ trac-admin /path/to/projenv permission remove bob REPORT_DELETE
 
 Just like `permission add`, this command accepts multiple privilege names.
 
 You can also remove all privileges for a specific user:
-<pre><code>
-  $ trac-admin /path/to/projenv permission remove bob '*'
-</code></pre>
+
+      $ trac-admin /path/to/projenv permission remove bob '*'
 
 Or one privilege for all users:
-<pre><code>
-  $ trac-admin /path/to/projenv permission remove '*' REPORT_ADMIN
-</code></pre>
 
-h2. Default Permissions 
+      $ trac-admin /path/to/projenv permission remove '*' REPORT_ADMIN
 
+## Default Permissions
 
 By default on a new Trac installation, the `anonymous` user will have _view_ access to everything in Trac, but will not be able to create or modify anything.
 On the other hand, the `authenticated` users will have the permissions to _create and modify tickets and wiki pages_.
 
 *anonymous*
-<pre><code>
- BROWSER_VIEW 
- CHANGESET_VIEW 
- FILE_VIEW 
- LOG_VIEW 
- MILESTONE_VIEW 
- REPORT_SQL_VIEW 
- REPORT_VIEW 
- ROADMAP_VIEW 
- SEARCH_VIEW 
- TICKET_VIEW 
- TIMELINE_VIEW
- WIKI_VIEW
-</code></pre>
+
+     BROWSER_VIEW 
+     CHANGESET_VIEW 
+     FILE_VIEW 
+     LOG_VIEW 
+     MILESTONE_VIEW 
+     REPORT_SQL_VIEW 
+     REPORT_VIEW 
+     ROADMAP_VIEW 
+     SEARCH_VIEW 
+     TICKET_VIEW 
+     TIMELINE_VIEW
+     WIKI_VIEW
 
 *authenticated*
-<pre><code>
- TICKET_CREATE 
- TICKET_MODIFY 
- WIKI_CREATE 
- WIKI_MODIFY  
-</code></pre>
+
+     TICKET_CREATE 
+     TICKET_MODIFY 
+     WIKI_CREATE 
+     WIKI_MODIFY  
 ----
-See also: [[TracAdmin]], [[TracGuide]] and [[TracFineGrainedPermissions]]
+See also: TracAdmin, TracGuide and TracFineGrainedPermissions

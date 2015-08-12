@@ -1,14 +1,16 @@
-h2. Q1. Your name? 
+<!-- Name: CrestaBenchmarks -->
+<!-- Version: 6 -->
+<!-- Author: rupert -->
+# CRESTA Benchmark Questions
 
+## Q1. Your name?
 Rupert Nash, James Hetherington
 
-h2. Q2. Your application? 
-
+## Q2. Your application?
 HemeLB (Hemodynamics with Lattice Boltzmann)
 
 
-h2. Q3. What are the key algorithms which determine the scaling of your application?  Please provide as much detail as possible, for example: 
-
+## Q3. What are the key algorithms which determine the scaling of your application?  Please provide as much detail as possible, for example:
  - the programming model,
  - the language,
  - the impact on scaling of the algorithm,
@@ -32,40 +34,33 @@ The communication patterns are therefore between neighbouring domains only. Heme
 
 We note that we hope to refine points 2 and 3 through our work in WP5.
 
-h2. Q4. Please indicate which, if any, third-party libraries you utilise in these algorithms. 
-
+## Q4. Please indicate which, if any, third-party libraries you utilise in these algorithms.
 
 We use ParMETIS during the initial domain decomposition only.
 
 
-h2. Q5a. Do you already have a benchmark framework which tests these algorithms?  Please explain if this benchmark runs the complete application or whether it is possible to just run these key computational algorithms. 
-
+## Q5a. Do you already have a benchmark framework which tests these algorithms?  Please explain if this benchmark runs the complete application or whether it is possible to just run these key computational algorithms.
 
 We currently do not have robust benchmarks, but are actively engaged with development of whole-application performance measurement benchmarks. We hope to develop key-algorithm benchmarks ourselves in the near future, covering both the scientific kernel and the visualisation and steering components, which are also expensive in terms of both communication and computation.
 
-h2. Q5b. If so, would you be able to provide us with the benchmarks?  Are there any licence restrictions on the re-use of this code? 
+## Q5b. If so, would you be able to provide us with the benchmarks?  Are there any licence restrictions on the re-use of this code?
 
 
-
-h2. Q6. Do you use, or know of, any third-party benchmarks which provide a good indication of your application's performance? 
-
+## Q6. Do you use, or know of, any third-party benchmarks which provide a good indication of your application's performance?
 
 No
 
-h2. Q7. If you do not have an existing benchmark, would you be able to provide us with the computational kernel of your code and instructions on how it is used, such that we could turn this into a representative benchmark? 
-
+## Q7. If you do not have an existing benchmark, would you be able to provide us with the computational kernel of your code and instructions on how it is used, such that we could turn this into a representative benchmark?
 
 As stated in Q5a above, we are currently engaged with development of benchmarks ourselves. We do not wish to pass this objective over in its entirety to CRESTA collaborators, but would expect to be involved in integration of our work into a CRESTA benchmark suite as part of our contribution to CRESTA as a co-design application.
 
-h2. Q8. Looking towards the future, do you see the algorithms your application uses changing significantly?  Which other algorithms would you like to see included in the benchmark suite in order to help your design process? 
-
+## Q8. Looking towards the future, do you see the algorithms your application uses changing significantly?  Which other algorithms would you like to see included in the benchmark suite in order to help your design process?
 
 We do not see the algorithms themselves changing, but the implementations will change at least somewhat during the hybridisation process.
 
 One of the largest limitations on LB performance is currently the memory bandwidth between cores and RAM. We would like to see benchmarks that stress this component of architectures and coping technologies such as prefetching etc. Depending on implementation, LB codes either read a contiguous part of an array and write to a non-contiguous, scattered part or vice-versa; we would like to see benchmarks that have comparable characteristics.
 
 
-h2. Q9. Do you have any other comments or information which may be useful in us producing the benchmark suite? 
-
+## Q9. Do you have any other comments or information which may be useful in us producing the benchmark suite?
 
 As stated above, we would expect to be actively involved in integration of our benchmarks into the suite, at both the development and review levels. We plan for our whole-application level performance measurement capabilities to be complete in the first quarter of 2011, a time scale which should be compatible with the CRESTA deliverable. James Hetherington would hope, at the beginning of 2012, to identify and meet a developer within the benchmark team, and work closely with this individual to develop this part of the benchmark.

@@ -1,13 +1,15 @@
-h2. Key 
-
+<!-- Name: Goals0_2_17 -->
+<!-- Version: 2 -->
+<!-- Author: derek -->
+## Key
 * S4F: Software for the Future Call - 4th December
-* CC: Coalesced communications paper - 16th October [[+10 | days]]
-* PV: Physics validation paper - 19th Oct [[No | change]]
-* MS: Multiscale project - 1st November [[No | change]]
-* RH: Rheology paper - 1st November [[No | change]]
-* BV: Biology validation paper - 23rd Nov [[Preliminary | date]]
+* CC: Coalesced communications paper - 16th October [+10 days]
+* PV: Physics validation paper - 19th Oct [No change]
+* MS: Multiscale project - 1st November [No change]
+* RH: Rheology paper - 1st November [No change]
+* BV: Biology validation paper - 23rd Nov [Preliminary date]
 * NBC: Nash Boundary Condition paper - Unscheduled until BV under control
-* BM: Biomarkers paper - TBD [[This | will be determined following discussions with @neurist people]]
+* BM: Biomarkers paper - TBD [This will be determined following discussions with @neurist people]
 * CL: Colloids project
 * RM: Remodelling project
 * MSC : Second MS paper on coupling - Xmas [provisional] 

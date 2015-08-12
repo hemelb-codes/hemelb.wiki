@@ -1,5 +1,7 @@
-h2. Multiscale boundary conditions 
+<!-- Name: MultiscaleBoundaryConditions -->
+<!-- Version: 3 -->
+<!-- Author: jamespjh -->
+## Multiscale boundary conditions
 
-
-* [[wiki:[[VelocityOutput]]BCs | Velocity-Output boundary conditions]]
-* [[wiki:[[VelocityInput]]BCs | Velocity-Input boundary conditions]]
+* [Velocity-Output boundary conditions](/wiki:VelocityOutputBCs/)
+* [Velocity-Input boundary conditions](/wiki:VelocityInputBCs/)

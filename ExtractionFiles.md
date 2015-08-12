@@ -1,10 +1,12 @@
+<!-- Name: ExtractionFiles -->
+<!-- Version: 4 -->
+<!-- Author: hywel -->
 These files use XDR to encode data. A file will be created for each property requested.
 
-h2. Main header 
-
+## Main header
 The file begins with a main header (length = 60 bytes)
-* uint32 - !Heme[[LbMagicNumber]]
-* uint32 - !Extraction[[MagicNumber]]
+* uint32 - HemeLbMagicNumber
+* uint32 - ExtractionMagicNumber
 * uint32 - Format version number
 * double - Voxel size (metres)
 * double x 3 - Origin x,y,z components (metres)
@@ -12,22 +14,20 @@ The file begins with a main header (length = 60 bytes)
 * uint32 - Field count
 * uint32 - Length of the field header that follows
   
-The !Extraction[[MagicNumber]] = 0x78747204
+The ExtractionMagicNumber = 0x78747204
 The version number is currently 4
 
-h2. Field header 
-
+## Field header
 This header has fieldCount entries and in each one:
-* XDR string - the field name
-* uint32 - number of floats making up the field
-* double - the offset for all recorded values
+ * XDR string - the field name
+ * uint32 - number of floats making up the field
+ * double - the offset for all recorded values
 
-h2. Data section 
-
+## Data section
 The body of the file contains a number of entries, one per timestep recorded.
 Each record consists of:
-* uint64 - timestep number
-* for each output site (as many as the total number given in the main header)
+ * uint64 - timestep number
+ * for each output site (as many as the total number given in the main header)
   * 3x uint32 for grid position
   * for each field
    * the number of floats specified in the corresponding field header (in version 3 but not in later versions, these are doubles. In versions 4 and later, the values stored have an offset subtracted. The true value can be found from `offset + found value`.

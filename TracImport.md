@@ -1,25 +1,28 @@
-h2. Bugzilla 
+<!-- Name: TracImport -->
+<!-- Version: 2 -->
+<!-- Author: trac -->
+# Importing ticket data
+
+## Bugzilla
+
+Ticket data can be imported from Bugzilla using the [bugzilla2trac.py](http://trac.edgewall.org/browser/trunk/contrib/bugzilla2trac.py) script, available in the contrib/ directory of the Trac distribution.
 
 
-Ticket data can be imported from Bugzilla using the "bugzilla2trac.py":http://trac.edgewall.org/browser/trunk/contrib/bugzilla2trac.py script, available in the contrib/ directory of the Trac distribution.
-
-<pre><code>
-$ bugzilla2trac.py
-bugzilla2trac - Imports a bug database from Bugzilla into Trac.
-
-Usage: bugzilla2trac.py [options]
-
-Available Options:
-  --db <MySQL dbname>              - Bugzilla's database
-  --tracenv /path/to/trac/env      - full path to Trac db environment
-  -h | --host <MySQL hostname>     - Bugzilla's DNS host name
-  -u | --user <MySQL username>     - effective Bugzilla's database user
-  -p | --passwd <MySQL password>   - Bugzilla's user password
-  -c | --clean                     - remove current Trac tickets before importing
-  --help | help                    - this help info
-
-Additional configuration options can be defined directly in the script.
-</code></pre>
+    $ bugzilla2trac.py
+    bugzilla2trac - Imports a bug database from Bugzilla into Trac.
+    
+    Usage: bugzilla2trac.py [options]
+    
+    Available Options:
+      --db <MySQL dbname>              - Bugzilla's database
+      --tracenv /path/to/trac/env      - full path to Trac db environment
+      -h | --host <MySQL hostname>     - Bugzilla's DNS host name
+      -u | --user <MySQL username>     - effective Bugzilla's database user
+      -p | --passwd <MySQL password>   - Bugzilla's user password
+      -c | --clean                     - remove current Trac tickets before importing
+      --help | help                    - this help info
+    
+    Additional configuration options can be defined directly in the script.
 
 Currently, the following data is imported from Bugzilla:
 
@@ -38,17 +41,15 @@ The script provides a number of features to ease the conversion, such as:
 
 For more details on the available options, see the configuration section at the top of the script.
 
-h2. Sourceforge 
+## Sourceforge
 
-
-Ticket data can be imported from Sourceforge using the "sourceforge2trac.py":http://trac.edgewall.org/browser/trunk/contrib/sourceforge2trac.py script, available in the contrib/ directory of the Trac distribution.
+Ticket data can be imported from Sourceforge using the [sourceforge2trac.py](http://trac.edgewall.org/browser/trunk/contrib/sourceforge2trac.py) script, available in the contrib/ directory of the Trac distribution.
 
 See #Trac3521 for an updated sourceforge2trac script.
 
-h2. Mantis 
+## Mantis
 
-
-The mantis2trac script now lives at http://trac-hacks.org/wiki/Mantis[[ImportScript]]. You can always get the latest version from http://trac-hacks.org/changeset/latest/mantisimportscript?old_path=/&filename=mantisimportscript&format=zip
+The mantis2trac script now lives at http://trac-hacks.org/wiki/MantisImportScript. You can always get the latest version from http://trac-hacks.org/changeset/latest/mantisimportscript?old_path=/&filename=mantisimportscript&format=zip
 
 Mantis bugs can be imported using the attached script.
 
@@ -61,47 +62,42 @@ Currently, the following data is imported from Mantis:
 If you use the script, please read the NOTES section (at the top of the file) and make sure you adjust the config parameters for your environment.
 
 mantis2trac.py has the same parameters as the bugzilla2trac.py script:
-<pre><code>
-mantis2trac - Imports a bug database from Mantis into Trac.
 
-Usage: mantis2trac.py [options] 
+    mantis2trac - Imports a bug database from Mantis into Trac.
+    
+    Usage: mantis2trac.py [options] 
+    
+    Available Options:
+      --db <MySQL dbname>              - Mantis database
+      --tracenv /path/to/trac/env      - Full path to Trac db environment
+      -h | --host <MySQL hostname>     - Mantis DNS host name
+      -u | --user <MySQL username>     - Effective Mantis database user
+      -p | --passwd <MySQL password>   - Mantis database user password
+      -c | --clean                     - Remove current Trac tickets before importing
+      --help | help                    - This help info
+    
+    Additional configuration options can be defined directly in the script. 
 
-Available Options:
-  --db <MySQL dbname>              - Mantis database
-  --tracenv /path/to/trac/env      - Full path to Trac db environment
-  -h | --host <MySQL hostname>     - Mantis DNS host name
-  -u | --user <MySQL username>     - Effective Mantis database user
-  -p | --passwd <MySQL password>   - Mantis database user password
-  -c | --clean                     - Remove current Trac tickets before importing
-  --help | help                    - This help info
+## Jira
 
-Additional configuration options can be defined directly in the script.
-</code></pre> 
-
-h2. Jira 
-
-
-The "Jira2Trac plugin":http://trac-hacks.org/wiki/Jira[[ToTracIntegration]] provides you with tools to import Atlassian Jira backup files into Trac.
+The [Jira2Trac plugin](http://trac-hacks.org/wiki/JiraToTracIntegration) provides you with tools to import Atlassian Jira backup files into Trac.
 
 The plugin consists of a Python 3.1 commandline tool that:
 
  - Parses the Jira backup XML file
- - Sends the imported Jira data and attachments to Trac using the "Xml[[RpcPlugin]]":http://trac-hacks.org/wiki/Xml[[RpcPlugin]]
+ - Sends the imported Jira data and attachments to Trac using the [XmlRpcPlugin](http://trac-hacks.org/wiki/XmlRpcPlugin)
  - Generates a htpasswd file containing the imported Jira users and their SHA-512 base64 encoded passwords
 
-h2. Other 
+## Other
 
+Since trac uses a SQL database to store the data, you can import from other systems by examining the database tables. Just go into [sqlite](http://www.sqlite.org/sqlite.html) command line to look at the tables and import into them from your application.
 
-Since trac uses a SQL database to store the data, you can import from other systems by examining the database tables. Just go into "sqlite":http://www.sqlite.org/sqlite.html command line to look at the tables and import into them from your application.
-
-h3. Using a comma delimited file - CSV 
-
+### Using a comma delimited file - CSV
 See [http://trac.edgewall.org/attachment/wiki/TracSynchronize/csv2trac.2.py] for details.  This approach is particularly useful if one needs to enter a large number of tickets by hand. (note that the ticket type type field, (task etc...) is also needed for this script to work with more recent Trac releases)
 Comments on script: The script has an error on line 168, ('Ticket' needs to be 'ticket').  Also, the listed values for severity and priority are swapped. 
 
-h3. Using an Excel (.xls) or comma delimited file (.csv) 
-
-This plugin http://trac-hacks.org/wiki/Ticket[[ImportPlugin]] lets you import into Trac a series of tickets from a CSV file or (if the xlrd library is installed) from an Excel file.
+### Using an Excel (.xls) or comma delimited file (.csv)
+This plugin http://trac-hacks.org/wiki/TicketImportPlugin lets you import into Trac a series of tickets from a CSV file or (if the xlrd library is installed) from an Excel file.
 
 You can also use it to modify tickets in batch, by saving a report as CSV, editing the CSV file, and re-importing the tickets.
 

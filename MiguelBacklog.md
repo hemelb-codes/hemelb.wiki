@@ -1,12 +1,13 @@
-h2. Legend 
- 
+<!-- Name: MiguelBacklog -->
+<!-- Version: 2 -->
+<!-- Author: miguel -->
+== Legend == 
 
-* DD: definition of done
-* SA: sprint assigned
-* TC: tasks created
+ * DD: definition of done
+ * SA: sprint assigned
+ * TC: tasks created
 
-h2. Active backlog (at user story level) 
-
+## Active backlog (at user story level)
 
 * Finish basic Chaste-HemeLB coupling. 
   * DD: Basic coupling via files using Chaste checkpointing. Enough for first paper.
@@ -28,7 +29,6 @@ h2. Active backlog (at user story level)
   * SA: ?
   * TC: ?
 
-h2. Completed tasks 
-
+## Completed tasks
 
 * (Empty)

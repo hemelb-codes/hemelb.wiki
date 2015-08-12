@@ -1,13 +1,15 @@
-h2. Key 
-
+<!-- Name: Report0_2_16 -->
+<!-- Version: 4 -->
+<!-- Author: rupert -->
+## Key
 * S4F: Software for the Future Call - 4th December
-* CC: Coalesced communications paper - 16th October [[+10 | days]]
-* PV: Physics validation paper - 19th Oct [[No | change]]
-* MS: Multiscale project - 1st November [[No | change]]
-* RH: Rheology paper - 1st November [[No | change]]
-* BV: Biology validation paper - 23rd Nov [[Preliminary | date]]
+* CC: Coalesced communications paper - 16th October [+10 days]
+* PV: Physics validation paper - 19th Oct [No change]
+* MS: Multiscale project - 1st November [No change]
+* RH: Rheology paper - 1st November [No change]
+* BV: Biology validation paper - 23rd Nov [Preliminary date]
 * NBC: Nash Boundary Condition paper - Unscheduled until BV under control
-* BM: Biomarkers paper - TBD [[This | will be determined following discussions with @neurist people]]
+* BM: Biomarkers paper - TBD [This will be determined following discussions with @neurist people]
 * CL: Colloids project
 * RM: Remodelling project
 * MSC : Second MS paper on coupling - Xmas [provisional] 
@@ -24,7 +26,7 @@ h2. Key
  - Met
 1. Test and validate velocity measuring BCs (DG, JH) [MS]
  - Not met. DG: Not going to make this this sprint.
-1. Plan implementation of velocity imposing BC (RN) [[NBC, | MS]]
+1. Plan implementation of velocity imposing BC (RN) [NBC, MS]
  - Not met
 1. Skype with Antiga e Manini about PyNS coupling science (DG,RN) [MS]
  - Met
@@ -52,7 +54,7 @@ h2. Key
  - Met
 1. New goal: Define setup and do performance tests for coupled HemeLB simulations (DG, RN) [MS]
  - Definitions met; performance tests not met
-1. New goal: Provide input to [[ExaMultiScale]] proposal (DG)
+1. New goal: Provide input to ExaMultiScale proposal (DG)
  - Met.
 1. New goal: Prepare presentation and attend DS-RT conference (DG)
  - Met

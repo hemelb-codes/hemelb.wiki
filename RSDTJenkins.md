@@ -1,5 +1,7 @@
-h3. RSDT-hosted Jenkins server 
-
+<!-- Name: RSDTJenkins -->
+<!-- Version: 4 -->
+<!-- Author: mdavezac -->
+### RSDT-hosted Jenkins server
 
 
 RSDT hosts a jenkins server at http://development.rc.ucl.ac.uk/jenkins/. The hemelb jobs defined there are available to the heme-team for perusal.
@@ -11,21 +13,19 @@ The jobs are generated automatically from the a set of yaml files living in .jen
 There is a specific job, called setup-jenkins-jobs-heme that can be built to (re-)generate the jobs described in the folder.
 *Alternatively*, the jobs can be updated from a Heme repository as follows:
 
-<pre><code>
-# install/upgrade [[JenkJobs]] and jenkins-job-builder
-> pip install --upgrade git+https:///www.github.com/UCL/JenkJobs.git
-# create/update jobs
-> jenkins-jobs --conf /path/to/configfile.ini update /path/to/heme-repo/.jenkins-rsd [some-job-heme]
-</code></pre>
+
+    # install/upgrade JenkJobs and jenkins-job-builder
+    > pip install --upgrade git+https:///www.github.com/UCL/JenkJobs.git
+    # create/update jobs
+    > jenkins-jobs --conf /path/to/configfile.ini update /path/to/heme-repo/.jenkins-rsd [some-job-heme]
 
 The configuration file tells jenkins-job-builder where to find and how to authenticate with the jenkins server. It goes something like this:
 
-<pre><code>
- [jenkins]
- user=mdavezac
- password= some token
- url=http://development.rc.ucl.ac.uk/jenkins/
-</code></pre>
+
+     [jenkins]
+     user=mdavezac
+     password= some token
+     url=http://development.rc.ucl.ac.uk/jenkins/
 
 
 The token can be obtained from jenkins under people/you/configure/show api token. Or email rc-softdev@ucl.ac.uk for help

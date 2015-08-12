@@ -1,91 +1,96 @@
+<!-- Name: Report1_0_18 -->
+<!-- Version: 3 -->
+<!-- Author: derek -->
+# Legend
 * PVR: Physics validation revision (RN,MB,TK) 
 * NBC: Nash Boundary Condition paper ().
-* Paused.
+ * Paused.
 * LRI: LRI Methods paper (MB)
 * FSG: Vascular remodelling (FSG) (MB, TK)
-* Focus on validation of HemeLB shear stress estimates. Short communication.
-* MAPPER collaboration
+ * Focus on validation of HemeLB shear stress estimates. Short communication.
+ * MAPPER collaboration
 * HRS: Heart rate sampling (DG)
 * PLB: HemeLB-Palabos coupling (DG)
 * LBC : HemeLB-Chaste couplinig (MB, DG)
 
 1. PVR
-* Final tweaks
+ * Final tweaks
   * Met
-* Rebuttal (RN, TK)
+ * Rebuttal (RN, TK)
   * Met
-* RESCOPED: Example of torus run is being considered.
+ * RESCOPED: Example of torus run is being considered.
   * Met
 
 1. RSDT setuptool
-* Add filter to remove non manifold edges (JN)
+ * Add filter to remove non manifold edges (JN)
   * Met
-* Test and Merge CGAL Setuptool (MB)
+ * Test and Merge CGAL Setuptool (MB)
   * Not met as above only just done.
-* Write up report/documentation on the work being done (JN).
+ * Write up report/documentation on the work being done (JN).
   * Not met
 
 1. LRI Methods paper 
-* Chase LRI team (MB)
+ * Chase LRI team (MB)
   * met - they are actively working on it
-* Modify the model based on feedback from experiments. (MB)
+ * Modify the model based on feedback from experiments. (MB)
   * Not met - waiting for response
-* Write conclusions
+ * Write conclusions
   * Met
 
 1. FSG
-* Work with James Osborne. (1day, MB)
+ * Work with James Osborne. (1day, MB)
   * Met
-* Test fabric/hemelb/hector from Roley (DG)
+ * Test fabric/hemelb/hector from Roley (DG)
   * Not met
 
 1. HRS
-* FREEZE: Start study on vascular accommodation (DG)
-* Organize Meeting with Fergus on next steps (DG).
+ * FREEZE: Start study on vascular accommodation (DG)
+ * Organize Meeting with Fergus on next steps (DG).
   * Met
 
 1. PLB
-* (to be picked up once the nanomaterials project has reached the writeup stage)
+ * (to be picked up once the nanomaterials project has reached the writeup stage)
 
 1. Optimisation
-* Finish reoptimize HemeLB using AVX instead of SSE. (DA)
+ * Finish reoptimize HemeLB using AVX instead of SSE. (DA)
   * Met
-* Write brief report (DA)
+ * Write brief report (DA)
   * Met
-* NEW: get VMTK & setup tool working
+ * NEW: get VMTK & setup tool working
   * Met
-* Measure relative costs of collisions (DA)
+ * Measure relative costs of collisions (DA)
   * In progress
-* Find geometry with major load imbalance (DA)
+ * Find geometry with major load imbalance (DA)
   * Not met - candidates found
-* Familarise with ParMETIS (DA)
+ * Familarise with ParMETIS (DA)
   * Met
-* Implement site weights for load balancing (DA)
+ * Implement site weights for load balancing (DA)
   * Met
-* Skeleton for paper-- "a thought provoker" (DG)
+ * Skeleton for paper-- "a thought provoker" (DG)
   * Met
 
 1. Magnetic particles
-* Refamiliarise with code -- make a list of tickets to fix (RN)
+ * Refamiliarise with code -- make a list of tickets to fix (RN)
   * Met
-* Triage and fix them (RN)
+ * Triage and fix them (RN)
   * Not met
 
-* FREEZE: Assist Jens Doleschal with the CRESTA performance efforts. (JJ)
-* FREEZE: Document config.xml format. (MB)
-* FREEZE: Define a consistent config.xml format, including versioning and a schema, and updating the setuptool to comply.
-* HemeLB accounts on julian & planck (MB, RN)
+# Other
+ * FREEZE: Assist Jens Doleschal with the CRESTA performance efforts. (JJ)
+ * FREEZE: Document config.xml format. (MB)
+ * FREEZE: Define a consistent config.xml format, including versioning and a schema, and updating the setuptool to comply.
+ * HemeLB accounts on julian & planck (MB, RN)
   * Met
-* Work on nanomaterials (parametrize charged PEG system) (DG)
+ * Work on nanomaterials (parametrize charged PEG system) (DG)
   * Met
-* Work on cardiac electrophysiology project - set up meeting (MB)
+ * Work on cardiac electrophysiology project - set up meeting (MB)
   * Met
-* FREEZE: Contribute to the MAPPER Foresight Study (DG)
-* Prepare Willets/McLaren demo (MB)
+ * FREEZE: Contribute to the MAPPER Foresight Study (DG)
+ * Prepare Willets/McLaren demo (MB)
   * Met
-* Write [[BlueJoule]] proposal (DG)
+ * Write BlueJoule proposal (DG)
   * Met
-* Fellowship proposal (MB, 1day)
+ * Fellowship proposal (MB, 1day)
   * Not met
-* Write Complex PhD student proposal (DG)
+ * Write Complex PhD student proposal (DG)
   * Met

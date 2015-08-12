@@ -1,12 +1,14 @@
-h2. Key 
-
-* CC: Coalesced communications paper - 16th October [[+10 | days]]
-* PV: Physics validation paper - 19th Oct [[No | change]]
-* MS: Multiscale project - 1st November [[No | change]]
-* RH: Rheology paper - 1st November [[No | change]]
-* BV: Biology validation paper - 23rd Nov [[Preliminary | date]]
+<!-- Name: Goals0_2_16 -->
+<!-- Version: 1 -->
+<!-- Author: rupert -->
+## Key
+* CC: Coalesced communications paper - 16th October [+10 days]
+* PV: Physics validation paper - 19th Oct [No change]
+* MS: Multiscale project - 1st November [No change]
+* RH: Rheology paper - 1st November [No change]
+* BV: Biology validation paper - 23rd Nov [Preliminary date]
 * NBC: Nash Boundary Condition paper - Unscheduled until BV under control
-* BM: Biomarkers paper - TBD [[This | will be determined following discussions with @neurist people]]
+* BM: Biomarkers paper - TBD [This will be determined following discussions with @neurist people]
 * CL: Colloids project
 * RM: Remodelling project
 * MSC : Second MS paper on coupling - Xmas [provisional] 
@@ -17,7 +19,7 @@ h2. Key
 1. Place order for CI server (MB, PC)
 1. Implement CC feedback and submit (DG) [CC]
 1. Test and validate velocity measuring BCs (DG, JH) [MS]
-1. Plan implementation of velocity imposing BC (RN) [[NBC, | MS]]
+1. Plan implementation of velocity imposing BC (RN) [NBC, MS]
 1. Skype with Antiga e Manini about PyNS coupling science (DG,RN) [MS]
 1. MS goals for DG as defined when back
 1. Implement offline computation of OSI and (possibly) TBD (MB) [RH]

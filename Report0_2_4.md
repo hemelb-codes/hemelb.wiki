@@ -1,8 +1,9 @@
-h2. Sprint report for 0.2.4 
+<!-- Name: Report0_2_4 -->
+<!-- Version: 4 -->
+<!-- Author: hywel -->
+## Sprint report for 0.2.4
 
-
-h3. Goals 
-
+### Goals
 1. Complete and submit SC paper (ALL)
   * Met
 1. Include steering in SC paper (JH)
@@ -34,16 +35,14 @@ h3. Goals
 1. Bug fixes and technical debt (ALL)
   * Met, A few done
 
-h3. What did go well in the sprint? 
-
+### What did go well in the sprint?
 
 * Paper submitted
 * Team effort for that
 * We wrote some unit tests
 * Met higher proportion of goals than last time.
 
-h3. What didn't? 
-
+### What didn't?
 
 * Still overscheduled ourselves, but less chronically than previously
 * We had a couple of tickets left over from last sprint that got forgotten about.

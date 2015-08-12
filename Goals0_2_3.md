@@ -1,5 +1,7 @@
-h2. Sprint goals for 0.2.3 
-
+<!-- Name: Goals0_2_3 -->
+<!-- Version: 9 -->
+<!-- Author: miguel -->
+## Sprint goals for 0.2.3
 
 1. SC2012: obtain visualisation performance measurements (DG)
 1. SC2012: obtain steering performance measurements (JH)

@@ -1,16 +1,19 @@
-[[[[TracGuideToc]]]]
+<!-- Name: TracQuery -->
+<!-- Version: 2 -->
+<!-- Author: trac -->
+# Trac Ticket Queries
+[[TracGuideToc]]
 
-In addition to [[wiki:[[TracReports]] | reports]], Trac provides support for _custom ticket queries_, used to display lists of tickets meeting a specified set of criteria. 
+In addition to [reports](/wiki:TracReports/), Trac provides support for _custom ticket queries_, used to display lists of tickets meeting a specified set of criteria. 
 
-To configure and execute a custom query, switch to the _View Tickets'' module from the navigation bar, and select the ''Custom Query_ link.
+To configure and execute a custom query, switch to the _View Tickets_ module from the navigation bar, and select the _Custom Query_ link.
 
-h2. Filters 
-
+## Filters
 
 When you first go to the query page the default filter will display tickets relevant to you:
-* If logged in then all open tickets it will display open tickets assigned to you.
-* If not logged in but you have specified a name or email address in the preferences then it will display all open tickets where your email (or name if email not defined) is in the CC list.
-* If not logged and no name/email defined in the preferences then all open issues are displayed.
+ * If logged in then all open tickets it will display open tickets assigned to you.
+ * If not logged in but you have specified a name or email address in the preferences then it will display all open tickets where your email (or name if email not defined) is in the CC list.
+ * If not logged and no name/email defined in the preferences then all open issues are displayed.
 
 Current filters can be removed by clicking the button to the left with the minus sign on the label.  New filters are added from the pulldown lists at the bottom corners of the filters box ('And' conditions on the left, 'Or' conditions on the right).  Filters with either a text box or a pulldown menu of options can be added multiple times to perform an _or_ of the criteria.
 
@@ -18,102 +21,88 @@ You can use the fields just below the filters box to group the results based on 
 
 Once you've edited your filters click the _Update_ button to refresh your results.
 
-h2. Navigating Tickets 
+## Navigating Tickets
+Clicking on one of the query results will take you to that ticket.  You can navigate through the results by clicking the _Next Ticket_ or _Previous Ticket_ links just below the main menu bar, or click the _Back to Query_ link to return to the query page.  
 
-Clicking on one of the query results will take you to that ticket.  You can navigate through the results by clicking the _Next Ticket'' or ''Previous Ticket'' links just below the main menu bar, or click the ''Back to Query_ link to return to the query page.  
-
-You can safely edit any of the tickets and continue to navigate through the results using the _!Next/Previous/Back to Query'' links after saving your results.  When you return to the query ''any tickets which were edited_ will be displayed with italicized text.  If one of the tickets was edited such that [[[html(<span | style="color: grey">it no longer matches the query criteria </span>)]]] the text will also be greyed. Lastly, if *a new ticket matching the query criteria has been created*, it will be shown in bold. 
+You can safely edit any of the tickets and continue to navigate through the results using the _!Next/Previous/Back to Query_ links after saving your results.  When you return to the query _any tickets which were edited_ will be displayed with italicized text.  If one of the tickets was edited such that [[html(<span style="color: grey">it no longer matches the query criteria </span>)]] the text will also be greyed. Lastly, if *a new ticket matching the query criteria has been created*, it will be shown in bold. 
 
 The query results can be refreshed and cleared of these status indicators by clicking the _Update_ button again.
 
-h2. Saving Queries 
+## Saving Queries
 
-
-Trac allows you to save the query as a named query accessible from the reports module. To save a query ensure that you have _Updated'' the view and then click the ''Save query_ button displayed beneath the results.
+Trac allows you to save the query as a named query accessible from the reports module. To save a query ensure that you have _Updated_ the view and then click the _Save query_ button displayed beneath the results.
 You can also save references to queries in Wiki content, as described below.
 
-_Note:'' one way to easily build queries like the ones below, you can build and test the queries in the Custom report module and when ready - click ''Save query_. This will build the query string for you. All you need to do is remove the extra line breaks.
+_Note:_ one way to easily build queries like the ones below, you can build and test the queries in the Custom report module and when ready - click _Save query_. This will build the query string for you. All you need to do is remove the extra line breaks.
 
-h3. Using [[TracLinks]] 
-
+### Using TracLinks
 
 You may want to save some queries so that you can come back to them later.  You can do this by making a link to the query from any Wiki page.
-<pre><code>
-[[query:status=new|assigned|reopened&version=1.0 | Active tickets against 1.0]]
-</code></pre>
+
+    [query:status=new|assigned|reopened&version=1.0 Active tickets against 1.0]
 
 Which is displayed as:
-  [[query:status=new|assigned|reopened&version=1.0 | Active tickets against 1.0]]
+  [query:status=new|assigned|reopened&version=1.0 Active tickets against 1.0]
 
-This uses a very simple query language to specify the criteria (see [[wiki:[[TracQuery]]#[[QueryLanguage]] | Query Language]]).
+This uses a very simple query language to specify the criteria (see [Query Language](/wiki:TracQuery#QueryLanguage/)).
 
 Alternatively, you can copy the query string of a query and paste that into the Wiki link, including the leading `?` character:
-<pre><code>
-[[query:?status=new&status=assigned&status=reopened&group=owner | Assigned tickets by owner]]
-</code></pre>
+
+    [query:?status=new&status=assigned&status=reopened&group=owner Assigned tickets by owner]
 
 Which is displayed as:
-  [[query:?status=new&status=assigned&status=reopened&group=owner | Assigned tickets by owner]]
+  [query:?status=new&status=assigned&status=reopened&group=owner Assigned tickets by owner]
 
-h3. Using the `[[[[TicketQuery]]]]` Macro 
+### Using the `[[TicketQuery]]` Macro
 
-
-The [[trac:[[TicketQuery]] | [[TicketQuery]]]] macro lets you display lists of tickets matching certain criteria anywhere you can use [[WikiFormatting]].
+The [trac:TicketQuery TicketQuery] macro lets you display lists of tickets matching certain criteria anywhere you can use WikiFormatting.
 
 Example:
-<pre><code>
-[[[[TicketQuery]](version=0.6|0.7&resolution=duplicate)]]
-</code></pre>
+
+    [[TicketQuery(version=0.6|0.7&resolution=duplicate)]]
 
 This is displayed as:
-  [[[[TicketQuery]](version=0.6|0.7&resolution=duplicate)]]
+  [[TicketQuery(version=0.6|0.7&resolution=duplicate)]]
 
-Just like the [[wiki:[[TracQuery]]#[[UsingTracLinks]] | query: wiki links], the parameter of this macro expects a query string formatted according to the rules of the simple [wiki:[[TracQuery]]#[[QueryLanguage]] ticket query language]].
+Just like the [query: wiki links](/wiki:TracQuery#UsingTracLinks/), the parameter of this macro expects a query string formatted according to the rules of the simple [ticket query language](/wiki:TracQuery#QueryLanguage/).
 
 A more compact representation without the ticket summaries is also available:
-<pre><code>
-[[[[[TicketQuery]](version=0.6|0.7&resolution=duplicate, | compact)]]]
-</code></pre>
+
+    [[TicketQuery(version=0.6|0.7&resolution=duplicate, compact)]]
 
 This is displayed as:
-  [[[[[TicketQuery]](version=0.6|0.7&resolution=duplicate, | compact)]]]
+  [[TicketQuery(version=0.6|0.7&resolution=duplicate, compact)]]
 
 Finally, if you wish to receive only the number of defects that match the query, use the ``count`` parameter.
 
-<pre><code>
-[[[[[TicketQuery]](version=0.6|0.7&resolution=duplicate, | count)]]]
-</code></pre>
+
+    [[TicketQuery(version=0.6|0.7&resolution=duplicate, count)]]
 
 This is displayed as:
-  [[[[[TicketQuery]](version=0.6|0.7&resolution=duplicate, | count)]]]
+  [[TicketQuery(version=0.6|0.7&resolution=duplicate, count)]]
 
-h3. Customizing the _table_ format 
+### Customizing the _table_ format
+You can also customize the columns displayed in the table format (_format=table_) by using _col=<field>_ - you can specify multiple fields and what order they are displayed by placing pipes (`|`) between the columns like below:
 
-You can also customize the columns displayed in the table format (_format=table'') by using ''col=<field>_ - you can specify multiple fields and what order they are displayed by placing pipes (`|`) between the columns like below:
 
-<pre><code>
-[[[[TicketQuery]](max=3,status=closed,order=id,desc=1,format=table,col=resolution|summary|owner|reporter)]]
-</code></pre>
+    [[TicketQuery(max=3,status=closed,order=id,desc=1,format=table,col=resolution|summary|owner|reporter)]]
 
 This is displayed as:
-[[[[TicketQuery]](max=3,status=closed,order=id,desc=1,format=table,col=resolution|summary|owner|reporter)]]
+[[TicketQuery(max=3,status=closed,order=id,desc=1,format=table,col=resolution|summary|owner|reporter)]]
 
-h4. Full rows 
+#### Full rows
+In _table_ format you can also have full rows by using _rows=<field>_ like below:
 
-In _table'' format you can also have full rows by using ''rows=<field>_ like below:
 
-<pre><code>
-[[[[TicketQuery]](max=3,status=closed,order=id,desc=1,format=table,col=resolution|summary|owner|reporter,rows=description)]]
-</code></pre>
+    [[TicketQuery(max=3,status=closed,order=id,desc=1,format=table,col=resolution|summary|owner|reporter,rows=description)]]
 
 This is displayed as:
-[[[[TicketQuery]](max=3,status=closed,order=id,desc=1,format=table,col=resolution|summary|owner|reporter,rows=description)]]
+[[TicketQuery(max=3,status=closed,order=id,desc=1,format=table,col=resolution|summary|owner|reporter,rows=description)]]
 
 
-h3. Query Language 
+### Query Language
 
-
-`query:` [[TracLinks]] and the `[[[[TicketQuery]]]]` macro both use a mini “query language” for specifying query filters. Basically, the filters are separated by ampersands (`&`). Each filter then consists of the ticket field name, an operator, and one or more values. More than one value are separated by a pipe (`|`), meaning that the filter matches any of the values. To include a literal `&` or `|` in a value, escape the character with a backslash (`\`).
+`query:` TracLinks and the `[[TicketQuery]]` macro both use a mini “query language” for specifying query filters. Basically, the filters are separated by ampersands (`&`). Each filter then consists of the ticket field name, an operator, and one or more values. More than one value are separated by a pipe (`|`), meaning that the filter matches any of the values. To include a literal `&` or `|` in a value, escape the character with a backslash (`\`).
 
 The available operators are:
 || *`=`* || the field content exactly matches one of the values ||
@@ -134,4 +123,4 @@ The date fields `created` and `modified` can be constrained by using the `=` ope
 || *`modified=..30daysago`* || query tickets that have been inactive for the last 30 days ||
 
 ----
-See also: [[TracTickets]], [[TracReports]], [[TracGuide]]
+See also: TracTickets, TracReports, TracGuide
