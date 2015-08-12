@@ -202,7 +202,7 @@ If you add additional states to your workflow, you may want to customize your mi
 
 ## some ideas for next steps
 
-New enhancement ideas for the workflow system should be filed as enhancement tickets against the `ticket system` component.  If desired, add a single-line link to that ticket here.  Also look at the [th:wiki/AdvancedTicketWorkflowPlugin] as it provides experimental operations.
+New enhancement ideas for the workflow system should be filed as enhancement tickets against the `ticket system` component.  If desired, add a single-line link to that ticket here.  Also look at the [th:wiki:AdvancedTicketWorkflowPlugin] as it provides experimental operations.
 
 If you have a response to the comments below, create an enhancement ticket, and replace the description below with a link to the ticket.
 
@@ -221,5 +221,5 @@ _A workflow plugin can add an arbitrary workflow operation, so this is already p
 _This is either duplicating the existing `set_owner` operation, or needs to be clarified._
 
  * Actions should be selectable based on the ticket type (different Workflows for different tickets)
-_Look into the [th:wiki/AdvancedTicketWorkflowPlugin]'s `triage` operation._
+_Look into the [th:wiki:AdvancedTicketWorkflowPlugin]'s `triage` operation._
 

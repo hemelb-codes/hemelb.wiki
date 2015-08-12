@@ -36,18 +36,18 @@ Otherwise, individual privileges can be assigned to users for the various differ
 
 ### Repository Browser
 
-|| `BROWSER_VIEW` || View directory listings in the [repository browser](/wiki/TracBrowser/) ||
-|| `LOG_VIEW` || View revision logs of files and directories in the [repository browser](/wiki/TracBrowser/) ||
-|| `FILE_VIEW` || View files in the [repository browser](/wiki/TracBrowser/) ||
-|| `CHANGESET_VIEW` || View [repository check-ins](/wiki/TracChangeset/) ||
+|| `BROWSER_VIEW` || View directory listings in the [repository browser](wiki/TracBrowser/) ||
+|| `LOG_VIEW` || View revision logs of files and directories in the [repository browser](wiki/TracBrowser/) ||
+|| `FILE_VIEW` || View files in the [repository browser](wiki/TracBrowser/) ||
+|| `CHANGESET_VIEW` || View [repository check-ins](wiki/TracChangeset/) ||
 
 ### Ticket System
 
-|| `TICKET_VIEW` || View existing [tickets](/wiki/TracTickets/) and perform [ticket queries](/wiki/TracQuery/) ||
-|| `TICKET_CREATE` || Create new [tickets](/wiki/TracTickets/) ||
-|| `TICKET_APPEND` || Add comments or attachments to [tickets](/wiki/TracTickets/) ||
-|| `TICKET_CHGPROP` || Modify [ticket](/wiki/TracTickets/) properties (priority, assignment, keywords, etc.) with the following exceptions: edit description field, add/remove other users from cc field when logged in, and set email to pref ||
-|| `TICKET_MODIFY` || Includes both `TICKET_APPEND` and `TICKET_CHGPROP`, and in addition allows resolving [tickets](/wiki/TracTickets/). Tickets can be assigned to users through a [TracTickets#Assign-toasDrop-DownList drop-down list] when the list of possible owners has been restricted. ||
+|| `TICKET_VIEW` || View existing [tickets](wiki/TracTickets/) and perform [ticket queries](wiki/TracQuery/) ||
+|| `TICKET_CREATE` || Create new [tickets](wiki/TracTickets/) ||
+|| `TICKET_APPEND` || Add comments or attachments to [tickets](wiki/TracTickets/) ||
+|| `TICKET_CHGPROP` || Modify [ticket](wiki/TracTickets/) properties (priority, assignment, keywords, etc.) with the following exceptions: edit description field, add/remove other users from cc field when logged in, and set email to pref ||
+|| `TICKET_MODIFY` || Includes both `TICKET_APPEND` and `TICKET_CHGPROP`, and in addition allows resolving [tickets](wiki/TracTickets/). Tickets can be assigned to users through a [TracTickets#Assign-toasDrop-DownList drop-down list] when the list of possible owners has been restricted. ||
 || `TICKET_EDIT_CC` || Full modify cc field ||
 || `TICKET_EDIT_DESCRIPTION` || Modify description field ||
 || `TICKET_EDIT_COMMENT` || Modify comments ||
@@ -62,25 +62,25 @@ Attention: the "view tickets" button appears with the `REPORT_VIEW` permission.
 || `MILESTONE_MODIFY` || Modify existing milestones ||
 || `MILESTONE_DELETE` || Delete milestones ||
 || `MILESTONE_ADMIN` || All `MILESTONE_*` permissions ||
-|| `ROADMAP_VIEW` || View the [roadmap](/wiki/TracRoadmap/) page, is not (yet) the same as MILESTONE_VIEW, see [trac:#4292 #4292] ||
+|| `ROADMAP_VIEW` || View the [roadmap](wiki/TracRoadmap/) page, is not (yet) the same as MILESTONE_VIEW, see [trac:#4292 #4292] ||
 || `ROADMAP_ADMIN` || to be removed with [trac:#3022 #3022], replaced by MILESTONE_ADMIN ||
 
 ### Reports
 
-|| `REPORT_VIEW` || View [reports](/wiki/TracReports/), i.e. the "view tickets" link. ||
-|| `REPORT_SQL_VIEW` || View the underlying SQL query of a [report](/wiki/TracReports/) ||
-|| `REPORT_CREATE` || Create new [reports](/wiki/TracReports/) ||
-|| `REPORT_MODIFY` || Modify existing [reports](/wiki/TracReports/) ||
-|| `REPORT_DELETE` || Delete [reports](/wiki/TracReports/) ||
+|| `REPORT_VIEW` || View [reports](wiki/TracReports/), i.e. the "view tickets" link. ||
+|| `REPORT_SQL_VIEW` || View the underlying SQL query of a [report](wiki/TracReports/) ||
+|| `REPORT_CREATE` || Create new [reports](wiki/TracReports/) ||
+|| `REPORT_MODIFY` || Modify existing [reports](wiki/TracReports/) ||
+|| `REPORT_DELETE` || Delete [reports](wiki/TracReports/) ||
 || `REPORT_ADMIN` || All `REPORT_*` permissions ||
 
 ### Wiki System
 
-|| `WIKI_VIEW` || View existing [wiki](/wiki/TracWiki/) pages ||
-|| `WIKI_CREATE` || Create new [wiki](/wiki/TracWiki/) pages ||
-|| `WIKI_MODIFY` || Change [wiki](/wiki/TracWiki/) pages ||
-|| `WIKI_RENAME` || Rename [wiki](/wiki/TracWiki/) pages ||
-|| `WIKI_DELETE` || Delete [wiki](/wiki/TracWiki/) pages and attachments ||
+|| `WIKI_VIEW` || View existing [wiki](wiki/TracWiki/) pages ||
+|| `WIKI_CREATE` || Create new [wiki](wiki/TracWiki/) pages ||
+|| `WIKI_MODIFY` || Change [wiki](wiki/TracWiki/) pages ||
+|| `WIKI_RENAME` || Rename [wiki](wiki/TracWiki/) pages ||
+|| `WIKI_DELETE` || Delete [wiki](wiki/TracWiki/) pages and attachments ||
 || `WIKI_ADMIN` || All `WIKI_*` permissions, plus the management of _readonly_ pages. ||
 
 ### Permissions
@@ -91,18 +91,18 @@ Attention: the "view tickets" button appears with the `REPORT_VIEW` permission.
 
 ### Others
 
-|| `TIMELINE_VIEW` || View the [timeline](/wiki/TracTimeline/) page ||
-|| `SEARCH_VIEW` || View and execute [search](/wiki/TracSearch/) queries ||
+|| `TIMELINE_VIEW` || View the [timeline](wiki/TracTimeline/) page ||
+|| `SEARCH_VIEW` || View and execute [search](wiki/TracSearch/) queries ||
 || `CONFIG_VIEW` || Enables additional pages on _About Trac_ that show the current configuration or the list of installed plugins ||
-|| `EMAIL_VIEW` || Shows email addresses even if [trac:wiki/0.11/TracIni trac show_email_addresses configuration option is false] ||
+|| `EMAIL_VIEW` || Shows email addresses even if [trac:wiki:0.11/TracIni trac show_email_addresses configuration option is false] ||
 
 ## Creating New Privileges
 
-To create custom permissions, for example to be used in a custom workflow, enable the optional `tracopt.perm.config_perm_provider.ExtraPermissionsProvider` component in the "Plugins" admin panel, and add the desired permissions to the `[extra-permissions]` section in your [trac.ini](/wiki/TracIni#extra-permissions-section/). For more information, please refer to the documentation of the component in the admin panel.
+To create custom permissions, for example to be used in a custom workflow, enable the optional `tracopt.perm.config_perm_provider.ExtraPermissionsProvider` component in the "Plugins" admin panel, and add the desired permissions to the `[extra-permissions]` section in your [trac.ini](wiki/TracIni#extra-permissions-section/). For more information, please refer to the documentation of the component in the admin panel.
 
 ## Granting Privileges
 
-You grant privileges to users using [trac-admin](/wiki/TracAdmin/). The current set of privileges can be listed with the following command:
+You grant privileges to users using [trac-admin](wiki/TracAdmin/). The current set of privileges can be listed with the following command:
 
       $ trac-admin /path/to/projenv permission list
 

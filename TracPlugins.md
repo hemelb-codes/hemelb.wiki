@@ -36,7 +36,7 @@ If you have downloaded a source distribution of a plugin, and want to build the 
 
 Then you will have a *.egg file. Examine the output of running python to find where this was created.
 
-Once you have the plugin archive, you need to copy it into the `plugins` directory of the [project environment](/wiki/TracEnvironment/). Also, make sure that the web server has sufficient permissions to read the plugin egg. Then, restart the web server (this requirement was not previously mentioned in this document, but in my tests it began working only after I did so).
+Once you have the plugin archive, you need to copy it into the `plugins` directory of the [project environment](wiki/TracEnvironment/). Also, make sure that the web server has sufficient permissions to read the plugin egg. Then, restart the web server (this requirement was not previously mentioned in this document, but in my tests it began working only after I did so).
 
 To uninstall a plugin installed this way, remove the egg from `plugins` directory and restart web server.
 
@@ -72,7 +72,7 @@ Trac also searches for plugins installed in the shared plugins directory _(since
     easy_install http://svn.edgewall.com/repos/trac/plugins/0.12/spam-filter-captcha
 
 #### Enabling the plugin
-Unlike plugins installed per-environment, you'll have to explicitly enable globally installed plugins via [trac.ini](/wiki/TracIni/). This also applies to plugins installed in shared plugins directory, i.e. the path specified in the `[inherit] plugins_dir` configuration option. 
+Unlike plugins installed per-environment, you'll have to explicitly enable globally installed plugins via [trac.ini](wiki/TracIni/). This also applies to plugins installed in shared plugins directory, i.e. the path specified in the `[inherit] plugins_dir` configuration option. 
 
 This is done in the `[components]` section of the configuration file, for example:
 
@@ -105,7 +105,7 @@ To do this from the Apache configuration, use the `SetEnv` directive as follows:
 
     SetEnv PYTHON_EGG_CACHE /path/to/dir
 
-This works whether you are using the [CGI](/wiki/TracCgi/) or the [mod_python](/wiki/TracModPython/) front-end. Put this directive next to where you set the path to the [Trac environment](/wiki/TracEnvironment/), i.e. in the same `<Location>` block.
+This works whether you are using the [CGI](wiki/TracCgi/) or the [mod_python](wiki/TracModPython/) front-end. Put this directive next to where you set the path to the [Trac environment](wiki/TracEnvironment/), i.e. in the same `<Location>` block.
 
 For example (for CGI):
 
@@ -124,7 +124,7 @@ or (for mod_python):
 
  _Note: SetEnv requires the `mod_env` module which needs to be activated for Apache. In this case the SetEnv directive can also be used in the `mod_python` Location block._
 
-For [FastCGI](/wiki/TracFastCgi/), you'll need to `-initial-env` option, or whatever is provided by your web server for setting environment variables. 
+For [FastCGI](wiki/TracFastCgi/), you'll need to `-initial-env` option, or whatever is provided by your web server for setting environment variables. 
 
  ''Note: that if you already use -initial-env to set the project directory for either a single project or parent you will need to add an additional -initial-env directive to the FastCgiConfig directive. I.e.
 
@@ -165,7 +165,7 @@ Trac must be able to read the file.
 
 ### Check the log files
 
-Enable [logging](/wiki/TracLogging/) and set the log level to `DEBUG`, then watch the log file for messages about loading plugins.
+Enable [logging](wiki/TracLogging/) and set the log level to `DEBUG`, then watch the log file for messages about loading plugins.
 
 ### Verify you have proper permissions
 

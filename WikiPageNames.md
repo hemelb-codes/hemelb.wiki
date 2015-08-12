@@ -16,19 +16,19 @@ CamelCase page names must follow these rules:
 
 If you want to create a wiki page that doesn't follow CamelCase rules you can use the following syntax:
 
-     * [wiki/Wiki_page], [wiki/ISO9000],
-       and with a label: [wiki/ISO9000 ISO 9000 standard]
-     * [wiki/"Space Matters"]
-       and with a label: [wiki/"Space Matters" all about white space]
+     * [wiki:Wiki_page], [wiki:ISO9000],
+       and with a label: [wiki:ISO9000 ISO 9000 standard]
+     * [wiki:"Space Matters"]
+       and with a label: [wiki:"Space Matters" all about white space]
      * or simply: ["WikiPageName"]s
      * even better, the new [[WikiCreole link style]]
        and with a label: [[WikiCreole link style|WikiCreole style links]]
 
 This will be rendered as:
- * [wiki/Wiki_page], [wiki/ISO9000],
-   and with a label: [ISO 9000 standard](/wiki/ISO9000/)
- * [Matters"](/wiki/"Space/) _(that page name embeds space characters)_
-   and with a label: [Matters" all about white space](/wiki/"Space/)
+ * [wiki:Wiki_page], [wiki:ISO9000],
+   and with a label: [ISO 9000 standard](wiki/ISO9000/)
+ * [Matters"](wiki/"Space/) _(that page name embeds space characters)_
+   and with a label: [Matters" all about white space](wiki/"Space/)
  * or simply: ["WikiPageName"]s _(old MoinMoin's internal free links style)_
  * even better, the new [[WikiCreole link style]]
    and with a label: [[WikiCreole link style|WikiCreole style links]]

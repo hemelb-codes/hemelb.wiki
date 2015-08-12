@@ -7,7 +7,7 @@ HemeLB's development process is based on agile methods. We use concepts from Scr
 ## Ticketing
 We use Trac to keep a centralised product backlog. We aim at managing all HemeLB related activities as Trac tickets. This includes coding-related activities (bugs, proposed improvements, and user stories) as well as grant and paper writing and any other activity that may benefit from the environment. Whenever possible, tickets should have a concise description of the task and a clear measure of accomplishment. New tickets are created `Unscheduled` and will be included in a future sprint if considered priority in a planning meeting.
 
-Once a ticket has been assigned to a sprint, a single developer will be responsible for it. Work in the ticket is done in an incremental manner with as many commits and code reviews as needed. See wiki/HowToUseTracWithHemeLB for a description of the code review process.
+Once a ticket has been assigned to a sprint, a single developer will be responsible for it. Work in the ticket is done in an incremental manner with as many commits and code reviews as needed. See wiki:HowToUseTracWithHemeLB for a description of the code review process.
 
 ## Planning meeting
 At the beginning of each sprint, a planning meeting is held to decide which tickets from the backlog are included in the new sprint (ticket triage). This is based in short- and mid-term HemeLB collective and individual goals. Ideally, management is represented in the meeting so their input can be brought in.

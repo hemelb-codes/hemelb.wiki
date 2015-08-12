@@ -58,7 +58,7 @@ Install via homebrew
     brew install cgal
 
 ### Install VMTK
-In addition to the [generic notes](/wiki/SetupTasks#VMTK/), when configuring with `ccmake`:
+In addition to the [generic notes](wiki/SetupTasks#VMTK/), when configuring with `ccmake`:
 * Set `CMAKE_OSX_ARCHITECTURES` to `x86_64`, as Canopy Python is only built for 64 bit
 * Add the Canopy Python headers to the search path by setting `CMAKE_CXX_FLAGS` to `-I/Applications/Canopy.app/Contents/include/python2.7`
 * Correct ITK bugs. GCC used to accept some unqualified lookup of dependent base classes for templates that it, according to the standard, shouldn't. Clang does not (see http://clang.llvm.org/compatibility.html#dep_lookup_bases for details). To find them, try to `make` vmtk and watch for errors like:

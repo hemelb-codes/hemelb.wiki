@@ -63,10 +63,10 @@ If no policy explicitly grants the permission, the final result will be `False`
 
 For example, if the `authz_file` contains:
 
-    [wiki/WikiStart@*]
+    [wiki:WikiStart@*]
     * = WIKI_VIEW
     
-    [wiki/PrivatePage@*]
+    [wiki:PrivatePage@*]
     john = WIKI_VIEW
     * =
 and the default permissions are set like this:
@@ -150,7 +150,7 @@ The same access file is typically applied to the corresponding Subversion reposi
       AuthzSVNAccessFile /path/to/svnaccessfile
     </Location>
 
-For information about how to restrict access to entire projects in a multiple project environment see [trac:wiki/TracMultipleProjectsSVNAccess]
+For information about how to restrict access to entire projects in a multiple project environment see [trac:wiki:TracMultipleProjectsSVNAccess]
 
 == Debugging permissions
 In trac.ini set:

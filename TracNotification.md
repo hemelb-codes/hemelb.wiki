@@ -8,7 +8,7 @@ Trac supports notification of ticket changes via email.
 
 Email notification is useful to keep users up-to-date on tickets/issues of interest, and also provides a convenient way to post all ticket changes to a dedicated mailing list. For example, this is how the [Trac-tickets](http://lists.edgewall.com/archive/trac-tickets/) mailing list is set up.
 
-Disabled by default, notification can be activated and configured in [trac.ini](/wiki/TracIni/).
+Disabled by default, notification can be activated and configured in [trac.ini](wiki/TracIni/).
 
 ## Receiving Notification Mails
 When reporting a new ticket or adding a comment, enter a valid email address or your username in the _reporter_, _assigned to/owner_ or _cc_ field. Trac will automatically send you an email when changes are made to the ticket (depending on how notification is configured).
@@ -23,7 +23,7 @@ Alternatively, a default domain name (*`smtp_default_domain`*) can be set in the
 
 ## Configuring SMTP Notification
 
-*Important:* For TracNotification to work correctly, the `[trac] base_url` option must be set in [trac.ini](/wiki/TracIni/). 
+*Important:* For TracNotification to work correctly, the `[trac] base_url` option must be set in [trac.ini](wiki/TracIni/). 
 
 ### Configuration Options
 These are the available options for the `[notification]` section in trac.ini.

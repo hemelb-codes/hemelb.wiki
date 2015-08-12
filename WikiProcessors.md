@@ -10,8 +10,8 @@ for various different purposes, like:
  - [#CodeHighlightingSupport syntax highlighting] or for rendering text verbatim,
  - rendering [#HTMLrelated Wiki markup inside a context], 
    like inside <div> blocks or <span> or within <td> or <th> table cells,
- - using an alternative markup syntax, like [raw HTML](/wiki/WikiHtml/) and
-   [Restructured Text](/wiki/WikiRestructuredText/),
+ - using an alternative markup syntax, like [raw HTML](wiki/WikiHtml/) and
+   [Restructured Text](wiki/WikiRestructuredText/),
    or [textile](http://www.textism.com/tools/textile/)
 
 

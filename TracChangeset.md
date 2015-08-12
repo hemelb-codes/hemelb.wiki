@@ -58,8 +58,8 @@ In addition, various advanced options are available in the preferences form for 
 ### Examining a Changeset
 
 When viewing a repository check-in, such as when following a
-changeset [link](/wiki/TracLinks/) or a changeset event in the 
-[timeline](/wiki/TracTimeline/), Trac will display the exact changes
+changeset [link](wiki/TracLinks/) or a changeset event in the 
+[timeline](wiki/TracTimeline/), Trac will display the exact changes
 made by the check-in.
 
 There will be also navigation links to the _Previous Changeset_

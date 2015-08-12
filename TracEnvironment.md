@@ -35,7 +35,7 @@ Since version 0.9, Trac supports both [SQLite](http://sqlite.org/) and
 support for [MySQL](http://mysql.com/) was added in 0.10.  The default is
 to use SQLite, which is probably sufficient for most projects. The database
 file is then stored in the environment directory, and can easily be 
-[backed up](/wiki/TracBackup/) together with the rest of the environment.
+[backed up](wiki/TracBackup/) together with the rest of the environment.
 
 ### SQLite Connection String
 The connection string for an SQLite database is:
@@ -132,7 +132,7 @@ An environment directory will usually consist of the following files and directo
    * `trac.db` - The SQLite database (if you're using SQLite).
  * `htdocs` - directory containing web resources, which can be referenced in Genshi templates using `/htdocs/site/...` URLs. _(since 0.11)_
  * `log` - default directory for log files, if logging is turned on and a relative path is given.
- * `plugins` - Environment-specific [plugins](/wiki/TracPlugins/) (Python eggs or single file plugins, since [trac:milestone:0.10 0.10])
+ * `plugins` - Environment-specific [plugins](wiki/TracPlugins/) (Python eggs or single file plugins, since [trac:milestone:0.10 0.10])
  * `templates` - Custom Genshi environment-specific templates. _(since 0.11)_
    * `site.html` - method to customize header, footer, and style, described in TracInterfaceCustomization#SiteAppearance
 

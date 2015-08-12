@@ -23,7 +23,7 @@ and any other text fields explicitly marked as supporting WikiFormatting.
 
 ||= Wiki Markup =||= Display =||
 {{{#!td
- Wiki pages :: `CamelCase` or `wiki/CamelCase`
+ Wiki pages :: `CamelCase` or `wiki:CamelCase`
  Parent page :: `[..]`
  Tickets :: `#1` or `ticket:1`
  Ticket comments :: `comment:1:ticket:2`
@@ -38,7 +38,7 @@ and any other text fields explicitly marked as supporting WikiFormatting.
  Files :: `source:trunk/COPYING`, `source:/trunk/COPYING@200` (at version 200), `source:/trunk/COPYING@200#L25` (at version 200, line 25)
 }}}
 {{{#!td
- Wiki pages :: CamelCase or wiki/CamelCase
+ Wiki pages :: CamelCase or wiki:CamelCase
  Parent page :: [..]
  Tickets :: #1 or ticket:1
  Ticket comments :: comment:1:ticket:2 
@@ -53,7 +53,7 @@ and any other text fields explicitly marked as supporting WikiFormatting.
  Files :: source:trunk/COPYING, source:/trunk/COPYING@200 (at version 200), source:/trunk/COPYING@200#L25 (at version 200, line 25)
 }}}
 
-*Note:* The wiki/CamelCase form is rarely used, but it can be convenient to refer to
+*Note:* The wiki:CamelCase form is rarely used, but it can be convenient to refer to
 pages whose names do not follow WikiPageNames rules, i.e., single words,
 non-alphabetic characters, etc. See WikiPageNames for more about features specific
 to links to Wiki page names.
@@ -94,10 +94,10 @@ to links to Wiki page names.
 |||| The short form _realm:target_ can also be wrapped within a <...> pair, [[br]] which allow for arbitrary characters (i.e. anything but >)  ||
 {{{#!td
 
-    <wiki/Strange(page@!)>
+    <wiki:Strange(page@!)>
 }}}
 {{{#!td
-<wiki/Strange(page@!)>
+<wiki:Strange(page@!)>
 }}}
 }}}
 
@@ -137,7 +137,7 @@ a sub-hierarchy, a sibling page will be targeted in preference to a toplevel pag
 This makes it easy to copy or move pages to a sub-hierarchy by [[WikiNewPage#renaming|renaming]] without having to adapt the links.
 
 In order to link explicitly to a [=#toplevel toplevel] Wiki page,
-use the `wiki//` prefix.
+use the `wiki:/` prefix.
 Be careful **not** to use the `/` prefix alone, as this corresponds to the
 [#Server-relativelinks] syntax and with such a link you will lack the `/wiki/` 
 part in the resulting URL.
@@ -186,7 +186,7 @@ Display: [//register Register Here] or [[//register|Register Here]]
 Immediately after a TracLinks prefix, targets containing space characters should
 be enclosed in a pair of quotes or double quotes.
 Examples:
- * !wiki/"The whitespace convention"
+ * !wiki:"The whitespace convention"
  * !attachment:'the file.txt' or
  * !attachment:"the file.txt" 
  * !attachment:"the file.txt:ticket:123" 
@@ -212,7 +212,7 @@ Display:
 Many Trac resources have more than one way to be rendered, depending on some extra parameters. For example, a Wiki page can accept a `version` or a `format` parameter, a report can make use of dynamic variables, etc.
 
 Trac links can support an arbitrary set of parameters, written in the same way as they would be for the corresponding URL. Some examples:
- - `wiki/WikiStart?format=txt`
+ - `wiki:WikiStart?format=txt`
  - `ticket:1?version=1`
  - `[/newticket?component=module1 create a ticket for module1]`
  - `[/newticket?summary=Add+short+description+here create a ticket with URL with spaces]`
@@ -225,7 +225,7 @@ The following sections describe the individual link types in detail, as well as 
 
 The link syntax for attachments is as follows:
  * !attachment:the_file.txt creates a link to the attachment the_file.txt of the current object
- * !attachment:the_file.txt:wiki/MyPage creates a link to the attachment the_file.txt of the MyPage wiki page
+ * !attachment:the_file.txt:wiki:MyPage creates a link to the attachment the_file.txt of the MyPage wiki page
  * !attachment:the_file.txt:ticket:753 creates a link to the attachment the_file.txt of the ticket 753
 
 Note that the older way, putting the filename at the end, is still supported: !attachment:ticket:753:the_file.txt.
@@ -278,7 +278,7 @@ Examples:
 
 _(since Trac 0.11)_
 
-### wiki/ links
+### wiki: links
 
 See WikiPageNames and [#QuotingspaceinTracLinks quoting space in TracLinks] above.
 

@@ -8,7 +8,7 @@ Trac is written in the Python programming language and needs a database, [SQLite
 
 Since version 0.12, Trac can also be localized, and there's probably a translation available for your language. If you want to be able to use the Trac interface in other languages, then make sure you **first** have installed the optional package [#OtherPythonPackages Babel]. Lacking Babel, you will only get the default english version, as usual. If you install Babel later on, you will need to re-install Trac.
 
-If you're interested in contributing new translations for other languages or enhance the existing translations, then please have a look at [trac:wiki/TracL10N TracL10N].
+If you're interested in contributing new translations for other languages or enhance the existing translations, then please have a look at [trac:wiki:TracL10N TracL10N].
 
 What follows are generic instructions for installing and setting up Trac and its requirements. While you may find instructions for installing Trac on specific systems at TracInstallPlatforms on the main Trac site, please be sure to *first read through these general instructions* to get a good understanding of the tasks involved.
 
@@ -94,7 +94,7 @@ A web server is optional because Trac is shipped with a server included, see the
 
 Alternatively you configure Trac to run in any of the following environments.
  * [Apache](http://httpd.apache.org/) with 
-   - [mod_wsgi](http://code.google.com/p/modwsgi/), see [wiki/TracModWSGI] and 
+   - [mod_wsgi](http://code.google.com/p/modwsgi/), see [wiki:TracModWSGI] and 
      http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac
    - [mod_python 3.3.1](http://modpython.org/), deprecated: see TracModPython)
  * a [FastCGI](http://www.fastcgi.com/)-capable web server (see TracFastCgi)
@@ -112,7 +112,7 @@ Alternatively you configure Trac to run in any of the following environments.
  * [docutils](http://docutils.sourceforge.net/), version >= 0.3.9 
    for WikiRestructuredText.
  * [Pygments](http://pygments.pocoo.org) for 
-   [syntax highlighting](/wiki/TracSyntaxColoring/).
+   [syntax highlighting](wiki/TracSyntaxColoring/).
    [SilverCity](http://silvercity.sourceforge.net/) and/or 
    [Enscript](http://gnu.org/software/enscript/enscript.html) may still be used
    but are deprecated and you really should be using Pygments.
@@ -165,7 +165,7 @@ _You'll need root permissions or equivalent for this step._
 This will byte-compile the python source code and install it as an .egg file or folder in the `site-packages` directory
 of your Python installation. The .egg will also contain all other resources needed by standard Trac, such as htdocs and templates.
 
-The script will also install the [trac-admin](/wiki/TracAdmin/) command-line tool, used to create and maintain [project environments](/wiki/TracEnvironment/), as well as the [tracd](/wiki/TracStandalone/) standalone server.
+The script will also install the [trac-admin](wiki/TracAdmin/) command-line tool, used to create and maintain [project environments](wiki/TracEnvironment/), as well as the [tracd](wiki/TracStandalone/) standalone server.
 
 If you install from source and want to make Trac available in other languages, make sure  Babel is installed. Only then, perform the `install` (or simply redo the `install` once again afterwards if you realize Babel was not yet installed):
 
@@ -218,7 +218,7 @@ Additionally, you can install several trac plugins (listed [here](http://pypi.py
 
 A [TracEnvironment Trac environment] is the backend storage where Trac stores information like wiki pages, tickets, reports, settings, etc. An environment is basically a directory that contains a human-readable [TracIni configuration file], and various other files and directories.
 
-A new environment is created using [trac-admin](/wiki/TracAdmin/):
+A new environment is created using [trac-admin](wiki/TracAdmin/):
 
     $ trac-admin /path/to/myproject initenv
 
@@ -242,7 +242,7 @@ Finally, make sure the user account under which the web front-end runs will have
 
 ## Running the Standalone Server
 
-After having created a Trac environment, you can easily try the web interface by running the standalone server [tracd](/wiki/TracStandalone/):
+After having created a Trac environment, you can easily try the web interface by running the standalone server [tracd](wiki/TracStandalone/):
 
     $ tracd --port 8000 /path/to/myproject
 
@@ -252,15 +252,15 @@ Then, fire up a browser and visit `http://localhost:8000/`. You should get a sim
 
 ## Running Trac on a Web Server
 
-Trac provides various options for connecting to a "real" web server: [CGI](/wiki/TracCgi/), [FastCGI](/wiki/TracFastCgi/), [mod_wsgi](/wiki/TracModWSGI/) and [mod_python](/wiki/TracModPython/). For decent performance, it is recommended that you use either FastCGI or mod_wsgi.
+Trac provides various options for connecting to a "real" web server: [CGI](wiki/TracCgi/), [FastCGI](wiki/TracFastCgi/), [mod_wsgi](wiki/TracModWSGI/) and [mod_python](wiki/TracModPython/). For decent performance, it is recommended that you use either FastCGI or mod_wsgi.
 
 Trac also supports [trac:TracOnWindowsIisAjp AJP] which may be your choice if you want to connect to IIS.
 
 #### Generating the Trac cgi-bin directory
 
-In order for Trac to function properly with FastCGI you need to have a `trac.fcgi` file and for mod_wsgi a `trac.wsgi` file. These are Python scripts which load the appropriate Python code. They can be generated using the `deploy` option of [trac-admin](/wiki/TracAdmin/).
+In order for Trac to function properly with FastCGI you need to have a `trac.fcgi` file and for mod_wsgi a `trac.wsgi` file. These are Python scripts which load the appropriate Python code. They can be generated using the `deploy` option of [trac-admin](wiki/TracAdmin/).
 
-There is, however, a bit of a chicken-and-egg problem. The [trac-admin](/wiki/TracAdmin/) command requires an existing environment to function, but complains if the deploy directory already exists. This is a problem, because environments are often stored in a subdirectory of the deploy. The solution is to do something like this:
+There is, however, a bit of a chicken-and-egg problem. The [trac-admin](wiki/TracAdmin/) command requires an existing environment to function, but complains if the deploy directory already exists. This is a problem, because environments are often stored in a subdirectory of the deploy. The solution is to do something like this:
 
     mkdir -p /usr/share/trac/projects/my-project
     trac-admin /usr/share/trac/projects/my-project initenv
@@ -273,11 +273,11 @@ Some Python plugins need to be extracted to a cache directory. By default the ca
 
 ## Configuring Authentication
 
-The process of adding, removing, and configuring user accounts for authentication depends on the specific way you run Trac. The basic procedure is described in the ["Adding Authentication"](/wiki/TracCgi#AddingAuthentication/) section on the TracCgi page. To learn how to setup authentication for the frontend you're using, please refer to one of the following pages:
+The process of adding, removing, and configuring user accounts for authentication depends on the specific way you run Trac. The basic procedure is described in the ["Adding Authentication"](wiki/TracCgi#AddingAuthentication/) section on the TracCgi page. To learn how to setup authentication for the frontend you're using, please refer to one of the following pages:
 
  * TracStandalone if you use the standalone server, `tracd`.
  * TracCgi if you use the CGI or FastCGI web front ends.
- * [wiki/TracModWSGI] if you use the Apache mod_wsgi web front end.
+ * [wiki:TracModWSGI] if you use the Apache mod_wsgi web front end.
  * TracModPython if you use the Apache mod_python web front end.
 
 
@@ -287,7 +287,7 @@ You can configure SVN to automatically add a reference to the changeset into the
  * *`Refs #123`* - to reference this changeset in `#123` ticket
  * *`Fixes #123`* - to reference this changeset and close `#123` ticket with the default status _fixed_
 
-This functionality requires a post-commit hook to be installed as described in [TracRepositoryAdmin](/wiki/TracRepositoryAdmin#ExplicitSync/), and enabling the optional commit updater components by adding the following line to the `[components]` section of your [trac.ini](/wiki/TracIni#components-section/), or enabling the components in the "Plugins" admin panel.
+This functionality requires a post-commit hook to be installed as described in [TracRepositoryAdmin](wiki/TracRepositoryAdmin#ExplicitSync/), and enabling the optional commit updater components by adding the following line to the `[components]` section of your [trac.ini](wiki/TracIni#components-section/), or enabling the components in the "Plugins" admin panel.
 
     tracopt.ticket.commit_updater.* = enabled
 For more information, see the documentation of the `CommitTicketUpdater` component in the "Plugins" admin panel.
@@ -296,11 +296,11 @@ For more information, see the documentation of the `CommitTicketUpdater` compone
 
 Once you have your Trac site up and running, you should be able to create tickets, view the timeline, browse your version control repository if configured, etc.
 
-Keep in mind that anonymous (not logged in) users can by default access most but not all of the features. You will need to configure authentication and grant additional [permissions](/wiki/TracPermissions/) to authenticated users to see the full set of features.
+Keep in mind that anonymous (not logged in) users can by default access most but not all of the features. You will need to configure authentication and grant additional [permissions](wiki/TracPermissions/) to authenticated users to see the full set of features.
 
 _ Enjoy! _
 
 [trac:TracTeam The Trac Team]
 
 ----
-See also: [trac:TracInstallPlatforms TracInstallPlatforms], TracGuide, TracCgi, TracFastCgi, TracModPython, [wiki/TracModWSGI], TracUpgrade, TracPermissions
+See also: [trac:TracInstallPlatforms TracInstallPlatforms], TracGuide, TracCgi, TracFastCgi, TracModPython, [wiki:TracModWSGI], TracUpgrade, TracPermissions

@@ -4,7 +4,7 @@
 # Trac Ticket Queries
 [[TracGuideToc]]
 
-In addition to [reports](/wiki/TracReports/), Trac provides support for _custom ticket queries_, used to display lists of tickets meeting a specified set of criteria. 
+In addition to [reports](wiki/TracReports/), Trac provides support for _custom ticket queries_, used to display lists of tickets meeting a specified set of criteria. 
 
 To configure and execute a custom query, switch to the _View Tickets_ module from the navigation bar, and select the _Custom Query_ link.
 
@@ -44,7 +44,7 @@ You may want to save some queries so that you can come back to them later.  You 
 Which is displayed as:
   [query:status=new|assigned|reopened&version=1.0 Active tickets against 1.0]
 
-This uses a very simple query language to specify the criteria (see [Query Language](/wiki/TracQuery#QueryLanguage/)).
+This uses a very simple query language to specify the criteria (see [Query Language](wiki/TracQuery#QueryLanguage/)).
 
 Alternatively, you can copy the query string of a query and paste that into the Wiki link, including the leading `?` character:
 
@@ -64,7 +64,7 @@ Example:
 This is displayed as:
   [[TicketQuery(version=0.6|0.7&resolution=duplicate)]]
 
-Just like the [query: wiki links](/wiki/TracQuery#UsingTracLinks/), the parameter of this macro expects a query string formatted according to the rules of the simple [ticket query language](/wiki/TracQuery#QueryLanguage/).
+Just like the [query: wiki links](wiki/TracQuery#UsingTracLinks/), the parameter of this macro expects a query string formatted according to the rules of the simple [ticket query language](wiki/TracQuery#QueryLanguage/).
 
 A more compact representation without the ticket summaries is also available:
 

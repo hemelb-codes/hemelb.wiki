@@ -31,10 +31,10 @@ Some users have had success using Ubuntu's packages rather than Canopy.
 This is used for version control. For an introduction, see http://hginit.com/. See also MercurialConventions
 
 ### CMake
-We use [wiki/CMake] for configuration of HemeLB.
+We use [wiki:CMake] for configuration of HemeLB.
 
 ### Fabric
-Used for (remote) deployment. See [wiki/Fabric].
+Used for (remote) deployment. See [wiki:Fabric].
 
 ## Tools
 
@@ -114,7 +114,7 @@ See http://www.cgal.org and platform-specific guides (should work either `apt` o
 
 ### VMTK
 
-On [Ubuntu](/wiki/SetupTasksUbuntu/), using `apt` without Canopy //may// work.
+On [Ubuntu](wiki/SetupTasksUbuntu/), using `apt` without Canopy //may// work.
 Unfortunately the binary installer for VMTK will not work for our purposes, so we have to build it.
 
 VMTK depends on VTK and ITK. These must all have their Python interfaces built too. Further, they must all three be compiled against the same Python interpreter.

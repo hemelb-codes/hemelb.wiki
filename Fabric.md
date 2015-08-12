@@ -5,7 +5,7 @@
 
 HemeLB uses [Fabric](http://docs.fabfile.org) to facilitate deployment to remote systems.
 
-This can checkout the code from source control, launch the wiki/CMake builds, and run unit-tests or jobs.
+This can checkout the code from source control, launch the wiki:CMake builds, and run unit-tests or jobs.
 
 ### Installation
 

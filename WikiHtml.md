@@ -3,7 +3,7 @@
 <!-- Author: trac -->
 # Using HTML in Wiki Text
 
-Trac supports inserting HTML into any wiki context, accomplished using the `#!html` [WikiProcessor](/wiki/WikiProcessors/). 
+Trac supports inserting HTML into any wiki context, accomplished using the `#!html` [WikiProcessor](wiki/WikiProcessors/). 
 
 However a constraint is that this HTML has to be well-formed.
 In particular you can't insert a start tag in an `#!html` block,

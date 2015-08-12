@@ -118,7 +118,7 @@ If you had the webadmin plugin installed, you can uninstall it as it is part of 
 
 === 7. Restart the Web Server === #RestarttheWebServer
 
-If you are not running [CGI](/wiki/TracCgi/), reload the new Trac code by restarting your web server.
+If you are not running [CGI](wiki/TracCgi/), reload the new Trac code by restarting your web server.
 
 ## Known Issues
 
@@ -147,7 +147,7 @@ The [sqlite2pg](http://trac-hacks.org/wiki/SqliteToPgScript) script on [trac-hac
 
 ## Older Versions
 
-For upgrades from versions older than Trac 0.10, refer first to [trac:wiki/0.10/TracUpgrade#SpecificVersions].
+For upgrades from versions older than Trac 0.10, refer first to [trac:wiki:0.10/TracUpgrade#SpecificVersions].
 
 -----
 See also: TracGuide, TracInstall

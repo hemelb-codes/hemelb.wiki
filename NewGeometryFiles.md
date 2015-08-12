@@ -66,10 +66,10 @@ For each site the following is given, in order:
   * 1 - WALL
    * a single precision floating point number giving the distance to the boundary, as a fraction of the lattice vector, _not_ as a distance in lattice units.
   * 2 - INLET
-   * an unsigned integer giving the an index to the inlet array specified in the [XML Config File](/wiki/XMLConfigFile/)
+   * an unsigned integer giving the an index to the inlet array specified in the [XML Config File](wiki/XMLConfigFile/)
    * a single precision floating point number giving the distance to the boundary, as a fraction of the lattice vector, _not_ as a distance in lattice units.
   * 3 - OUTLET
-   * an unsigned integer giving the an index to the outlet array specified in the [XML Config File](/wiki/XMLConfigFile/)
+   * an unsigned integer giving the an index to the outlet array specified in the [XML Config File](wiki/XMLConfigFile/)
    * a single precision floating point number giving the distance to the boundary, as a fraction of the lattice vector, _not_ as a distance in lattice units.
 * An unsigned integer indicating whether a wall normal is available at the current fluid site (yes=1, no=0).
  * A wall normal must be available if one or more links intersect a wall (see previous site links description). 

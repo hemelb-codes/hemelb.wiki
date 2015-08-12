@@ -63,7 +63,7 @@ etc.
 
 ## Available Macros
 
-_Note that the following list will only contain the macro documentation if you've not enabled `-OO` optimizations, or not set the `PythonOptimize` option for [mod_python](/wiki/TracModPython/)._
+_Note that the following list will only contain the macro documentation if you've not enabled `-OO` optimizations, or not set the `PythonOptimize` option for [mod_python](wiki/TracModPython/)._
 
 [[MacroList]]
 
