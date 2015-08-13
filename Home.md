@@ -9,7 +9,7 @@ This is the Trac for HemeLB. Trac is a *minimalistic* approach to *web-based* ma
 A summary of the HemeLB software and dependencies is [here](Summary/).
 ## Quick links
 
- * [report:9 Current Milestone Tickets], [report:10 Previous Milestone Tickets]
+<!-- * [report:9 Current Milestone Tickets], [report:10 Previous Milestone Tickets]-->
  * [Change Log](ChangeLog/)
  * [Unit testing](UnitTests/)
  * [Developers Guide](DevelopersGuide/)
