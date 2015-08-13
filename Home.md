@@ -13,7 +13,7 @@ A summary of the HemeLB software and dependencies is [here](Summary/).
  * [Change Log](ChangeLog/)
  * [Unit testing](UnitTests/)
  * [Developers Guide](DevelopersGuide/)
- * [wiki:PublicationPlan]
+ * [PublicationPlan](PublicationPlan/)
  * [Designs of various things for review](Designs/)
  * [Code review notes for longer code reviews](Reviews/) 
  * [File Formats](FileFormats/)
@@ -34,7 +34,7 @@ A summary of the HemeLB software and dependencies is [here](Summary/).
  * [Deformable particles eCSE project (HemeRBC)](ARCHEReCSEDeformableParticles/)
  * [GridsInGrids](GridsInGrids/)
 
-== Help with HemeLB
+## Help with HemeLB
  * [Setup tasks](SetupTasks/)
  * [Using CMake to build and install HemeLB](CMake/)
  * [Using Fabric to build and run HemeLB on remote systems](Fabric/)
