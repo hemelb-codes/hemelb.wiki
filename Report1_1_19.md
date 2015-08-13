@@ -1,6 +1,4 @@
-<!-- Name: Goals1_1_19 -->
-<!-- Version: 2 -->
-<!-- Author: miguel -->
+
 # Legend
 * FSG: Vascular remodelling (FSG) (MB)
 * MDT paper
