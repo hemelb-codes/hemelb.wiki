@@ -23,8 +23,8 @@ A summary of the HemeLB software and dependencies is [here](Summary/).
  * [Sprint Goals](SprintGoals/)
  * [Project progression](Projects/)
  * [Developer Notes](DeveloperNotes/)
- * [wiki:Colloids] 
- * [wiki:Multiscale] 
+ * [Colloids](Colloids/)
+ * [Multiscale](Multiscale/) 
  * [Progress on the PV paper in blog format, roughly.](PV_paper_progress/)
  * [How to set up new connections to the CCS PACS server](PACSServerConnexion/)
  * [Setup tool release: list of people to be contacted for requirements and draft e-mail](SetupToolRelease/)
@@ -32,10 +32,10 @@ A summary of the HemeLB software and dependencies is [here](Summary/).
  * [Paper skeletons](Papers/)
  * [Journal club](JournalClub/)
  * [Deformable particles eCSE project (HemeRBC)](ARCHEReCSEDeformableParticles/)
- * GridsInGrids
+ * [GridsInGrids](GridsInGrids/)
 
 == Help with HemeLB
- * [SetupTasks Setup tasks]
+ * [Setup tasks](SetupTasks/)
  * [Using CMake to build and install HemeLB](CMake/)
  * [Using Fabric to build and run HemeLB on remote systems](Fabric/)
  * [Using the analysis tool to inspect HemeLB run results](Analysis/)
@@ -46,9 +46,6 @@ A summary of the HemeLB software and dependencies is [here](Summary/).
  * [Guide for treating and converting lattice Data](LatticeDataConversionGuide/)
  * [Jenkins troubleshooting](JenkinsTroubleshooting/)
  * [working with RSDT's Jenkins](RSDTJenkins/)
-
-## Help with Wikis
- * [WikiFormatting How to edit Wiki pages]
 
 ## Help with Trac
 
