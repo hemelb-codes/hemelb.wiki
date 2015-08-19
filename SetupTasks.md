@@ -15,6 +15,8 @@ For particular platforms see:
 
 ## General
 
+_**Note:** This information may be oudated._
+
 ### Python
 We use Python for all the support tools etc. Python 2.7 is required.
 
