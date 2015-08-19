@@ -3,6 +3,8 @@
 <!-- Author: jamespjh -->
 ## CMake
 
+_**Note:** This information may be outdated. Cf. issue [#552](../../issues/552)._
+
 HemeLB uses [CMake](http://www.cmake.org/) to build and install it's C and C++ dependencies, and the main HemeLB executable.
 
 CMake works best with 'out of source' builds, these are recommended for HemeLB. 
