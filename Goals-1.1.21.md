@@ -29,11 +29,11 @@
   - Implement Fixed data storage and add misc groups, etc. required for H5MD
   - Test above and H5MD metadata
  * Implement signalling between virtual inlet and the cell controller (MA) [#544](../issues/544)
- * Multiple cell drop points for same inlet #556 (MA)
+ * Multiple cell drop points for same inlet [#556](../issues/556) (MA)
  * Run simulations (ticket number pending) (MB)
- * Investigate performance #557 (MB)
+ * Investigate performance [#557](../issues/557) (MB)
  * FREEZE: Literature review towards project follow up / application of the developed code (ALL).
- * FREEZE: #691: Flow extensions (MB)
+ * FREEZE: [#516](../issues/516): Flow extensions (MB)
  * FREEZE: Migrate RBCs from core to core (incorporate into coalesced comms framework) (MA)
  * FREEZE: Implement algorithm that figures out communication needs when a cell spans multiple processors (MA) 
 
