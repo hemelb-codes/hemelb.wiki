@@ -28,7 +28,7 @@
  * Implement RBC I/O (GM) (ticket number pending)
   - Implement Fixed data storage and add misc groups, etc. required for H5MD
   - Test above and H5MD metadata
- * Implement signalling between virtual inlet and the cell controller (MA) #544
+ * Implement signalling between virtual inlet and the cell controller (MA) hemelb-dev#544
  * Multiple cell drop points for same inlet #556 (MA)
  * Run simulations (ticket number pending) (MB)
  * Investigate performance #557 (MB)
