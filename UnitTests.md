@@ -3,7 +3,7 @@
 <!-- Author: hywel -->
 # Unit Tests
 
-_**Note:** `Code/build/unitTests` does not exist._
+_**Note:** `Code/build/unitTests` does not exist. Use `unittests_hemelb`._
 
 Unit tests provide a means to define the expected functionality of a unit of code in isolation. These tests allow us to isolate where bugs occur quickly, so writing new tests for untested parts of the code is extremely helpful and wins you Heme-Karma.
 
