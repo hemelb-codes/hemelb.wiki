@@ -80,7 +80,7 @@
  * FREEZE: Add LGPL
 
 # Days Out
- Monday bank holiday (not Scotland :stuck_out_tongue:)
- RN 5 days
+ * Monday bank holiday (not Scotland :stuck_out_tongue:)
+ * RN 5 days
 # Cooler
  * PAUSED: Reconfigure diffTest to remove numerical instability at iolets.
