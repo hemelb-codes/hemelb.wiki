@@ -24,3 +24,11 @@ Here are a few options I can think of:
 + HGB format, which is a binary format that contains lattice sites + decomposition information (could be redundant if used in conjunction with GMY)
 + GMY+TXT, which is the GMY + an ASCII file mapping each global site index to its intended core.
 + GMY+HPB, which is the same as above, except that the mapping information is stored in a binary format.
+
+
+## Developer NOTES 
+
+(to be moved after conclusion of this project)
+
+//Getting Site ID to be able to identify site type
+site_t localSiteId = geometry.GetSiteIdFromSiteCoordinates(localSiteI, localSiteJ, localSiteK);
