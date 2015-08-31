@@ -32,3 +32,5 @@ Here are a few options I can think of:
 
     //Getting Site ID to be able to identify site type
     site_t localSiteId = geometry.GetSiteIdFromSiteCoordinates(localSiteI, localSiteJ, localSiteK);
+
+    const site_t blockNumber = geometry.GetBlockIdFromBlockCoordinates(blockI, blockJ, blockK);
