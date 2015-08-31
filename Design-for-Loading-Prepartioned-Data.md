@@ -34,3 +34,23 @@ Here are a few options I can think of:
     site_t localSiteId = geometry.GetSiteIdFromSiteCoordinates(localSiteI, localSiteJ, localSiteK);
 
     const site_t blockNumber = geometry.GetBlockIdFromBlockCoordinates(blockI, blockJ, blockK);
+
+
+## Old code, to be reused later?
+
+        /** Preliminary development code to create a group communicator
+         std::vector<int> localRanksInNode;
+         int localBaseRank = comms.Rank() - (comms.Rank() % hemelbCoresPerNode);
+         int coresInNodePartition = hemelbCoresPerNode;
+         log::Logger::Log<log::Info, log::OnePerCore>("Cores per node %d.", hemelbCoresPerNode);
+
+         if(localBaseRank + hemelbCoresPerNode > comms.Size()) {
+         coresInNodePartition = comms.Size() - localBaseRank;
+         }
+
+         for(int i=0; i<coresInNodePartition; i++) {
+         localRanksInNode.push_back(localBaseRank + i);
+         }
+
+         net::MpiGroup GroupIntraNode = comms.Group().Include(localRanksInNode);
+         net::MpiCommunicator CommsIntraNode = comms.Create(GroupIntraNode);*/
