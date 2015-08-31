@@ -21,6 +21,6 @@ still relies on the original structure of blocks.
 ### Exchange Format
 
 Here are a few options I can think of:
-1. HGB format, which is a binary format that contains lattice sites + decomposition information (could be redundant if used in conjunction with GMY)
-2. GMY+TXT, which is the GMY + an ASCII file mapping each global site index to its intended core.
-3. GMY+HPB, which is the same as above, except that the mapping information is stored in a binary format.
++ HGB format, which is a binary format that contains lattice sites + decomposition information (could be redundant if used in conjunction with GMY)
++ GMY+TXT, which is the GMY + an ASCII file mapping each global site index to its intended core.
++ GMY+HPB, which is the same as above, except that the mapping information is stored in a binary format.
