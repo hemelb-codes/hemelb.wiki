@@ -30,5 +30,5 @@ Here are a few options I can think of:
 
 (to be moved after conclusion of this project)
 
-//Getting Site ID to be able to identify site type
-site_t localSiteId = geometry.GetSiteIdFromSiteCoordinates(localSiteI, localSiteJ, localSiteK);
+    //Getting Site ID to be able to identify site type
+    site_t localSiteId = geometry.GetSiteIdFromSiteCoordinates(localSiteI, localSiteJ, localSiteK);
