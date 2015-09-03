@@ -12,27 +12,32 @@
 # Goals
 1. GIG
  * Write interface to load partitioned geometries back into Protopart (DG)
+  - Not met.
  * Do quarterly report (RN)
-  - Some progress
+  - Met. Da capo 
  * Write first implementation to import partitioned geometries (DG)
+  - In progress.
+  - Simplification/Refactoring of domain decomposition code
+   - Move geometry dependent code out of domain decompostion
+  - Merged back "Better v-inlets"
  * Finish CGAL port (RN)
   - In progress
  * BLOCKED on port. Try Numba to convert python to compiled code. (RN)
  * FREEZE: Move the HitFinder and NodeClassification to worker threads. (RN)
  * FREEZE: Pass installation procedure to Rupert. (DG)
  * FREEZE: Convert Python to C++. (RN)
- * FREEZE: Code review velocity inlet branch (betterVinlets) (RN)
- * FREEZE: Q1 report, 20 May (RN, DG)
 
 1. RBC
  * Review code to date (MB,GM)   
- * Implement RBC I/O (GM) #562
-  - Implement Fixed data storage and add misc groups, etc. required for H5MD
-  - Test above and H5MD metadata
-  - ONGOING: working on #557 for conference
- * Implement signalling between virtual inlet and the cell controller (MA) [#544](../issues/544)
-  - ONGOING: working on #557 for conference
+ * FREEZE: Implement RBC I/O (GM) #562
+  - FREEZE: Implement Fixed data storage and add misc groups, etc. required for H5MD
+  - FREEZE: Test above and H5MD metadata 
+ * #572 Investigate performance with multiple RBCs (GM)
+  - ONGOING
+ * FREEZE: Implement signalling between virtual inlet and the cell controller (MA) [#544](../issues/544)
  * Multiple cell drop points for same inlet [#556](../issues/556) (MA)
+  - Met.
+ * #573 Find bug re cell placement offset. (MA)
  * Run simulations (ticket number pending) (MB)
   - blocked on #564, #566 and #567
  * Investigate performance [#557](../issues/557) (MB)
