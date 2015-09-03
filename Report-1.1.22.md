@@ -11,17 +11,21 @@
 
 # Goals
 1. GIG
- * Write interface to load partitioned geometries back into Protopart (DG)
- * Do quarterly report (RN)
- * Write first implementation to import partitioned geometries (DG)
- * Finish CGAL port (RN)
-  ?
- * BLOCKED on port. Try Numba to convert python to compiled code. (RN)
- * FREEZE: Move the HitFinder and NodeClassification to worker threads. (RN)
- * FREEZE: Pass installation procedure to Rupert. (DG)
- * FREEZE: Convert Python to C++. (RN)
- * FREEZE: Code review velocity inlet branch (betterVinlets) (RN)
- * FREEZE: Q1 report, 20 May (RN, DG)
+    * Write interface to load partitioned geometries back into Protopart (DG)
+        * Not met.
+    * Do quarterly report (RN)
+        * Met. Da capo 
+    * Write first implementation to import partitioned geometries (DG)
+        - In progress.
+        - Simplification/Refactoring of domain decomposition code
+            - Move geometry dependent code out of domain decompostion
+            - Merged back "Better v-inlets"
+    * Finish CGAL port (RN)
+        - In progress
+    * BLOCKED on port. Try Numba to convert python to compiled code. (RN)
+    * FREEZE: Move the HitFinder and NodeClassification to worker threads. (RN)
+    * FREEZE: Pass installation procedure to Rupert. (DG)
+    * FREEZE: Convert Python to C++. (RN)
 
 1. RBC
  * Review code to date (MB,GM)   
@@ -97,22 +101,7 @@
 * GIG: Grids in grids (setup tool eCSE project)
 
 # Goals
-1. GIG
-    * Write interface to load partitioned geometries back into Protopart (DG)
-        * Not met.
-    * Do quarterly report (RN)
-        * Met. Da capo 
-    * Write first implementation to import partitioned geometries (DG)
-        - In progress.
-        - Simplification/Refactoring of domain decomposition code
-            - Move geometry dependent code out of domain decompostion
-            - Merged back "Better v-inlets"
-    * Finish CGAL port (RN)
-        - In progress
-    * BLOCKED on port. Try Numba to convert python to compiled code. (RN)
-    * FREEZE: Move the HitFinder and NodeClassification to worker threads. (RN)
-    * FREEZE: Pass installation procedure to Rupert. (DG)
-    * FREEZE: Convert Python to C++. (RN)
+
 
 1. RBC
     * Review code to date (MB,GM)   
