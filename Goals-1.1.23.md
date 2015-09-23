@@ -13,11 +13,13 @@
 1. GIG
     * Write tests for partitioning analysis tool (DG)
     * Write a function to load ASCII files into protopart (DG)
-    * Write first implementation to import partitioned geometries (DG)
-        - In progress.
-        - Simplification/Refactoring of domain decomposition code
-            - Move geometry dependent code out of domain decompostion
-            - Merged back "Better v-inlets"
+         - Met.
+    * DESCOPED/BROKEN UP: Write first implementation to import partitioned geometries (DG)
+    * Write code to slice .HGA files for trivial parallel processing. (DG)
+         - Met.
+    * Write code to extract site coordinates from local site and block IDs. (DG)
+    * NEXT SPRINT: Write code to read in HGA slices and populate MoveData structure. (DG)
+    * NEXT SPRINT: Test new decomposition code with 4cube geometry and watch it crash/not work. Formulate new goals based on outcome. (DG)
     * Finish CGAL port (RN)
         - In progress
     * BLOCKED on port. Try Numba to convert python to compiled code. (RN)
@@ -56,6 +58,9 @@
 
 1. NHNN
     * Run full velocity simulation with Rachel's geometry (DG)
+        - Met. It crashed, and a simulation with 75% velocity also crashed. More investigation required...
+    * NEXT SPRINT: Analyze full geometry velocity snapshot at step 142000 for anomalies. (DG)
+    * NEXT SPRINT: Propose a solution to the instability problem based on the analysis. (DG)
 
 1. MDT
     * Debug colloid simulations crashing for long runs / many particles (caching?) (SMS)
