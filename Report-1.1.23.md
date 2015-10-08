@@ -31,33 +31,29 @@
 
 1. RBC
     * Review code to date (MB,GM)
-    * Check that unit tests fail with different non-templated stencils (GM)
-        - possibly related to [#575](../issues/575)
-        - Met #579.
     * Implement RBC I/O (GM) [#562](../issues/562)
         - Implement Fixed data storage and add misc groups, etc. required for H5MD
         - Test above and H5MD metadata
         - Not met.
     * [#572](../issues/572) Test performance with multiple RBC's (GM)
         - ON HOLD.
-    * Run simulations (ticket number still pending) (MB)
-        - [#564](../issues/564), [#566](../issues/566), [#573](../issues/573) closed
-        - blocked in [#575](../issues/575)
-        - Met.
     * Validate RBC deformation [#575](../issues/575) (MB)
         - "crumpling problem"
         - add tests for template cell not being modified, cell recovering to original shape, preserving incompressibility (volume reduced), potential issues due to implementing Timm's (velocity) caching/ordering?
+        - related to different stencil types
         - Met.
     * NEW GOAL: Validate two-point stencil (MA)
     * Prepare conference presentation (MB)
         - Met.
     * FREEZE: Implement signalling between virtual inlet and the cell controller (MA) [#544](../issues/544)
     * FREEZE: Literature review towards project follow up / application of the developed code (ALL).
+        - Miguel and Timm meeting at end of October to discuss follow up
     * FREEZE: [#516](../issues/516): Flow extensions (MB)
     * FREEZE: Migrate RBCs from core to core (incorporate into coalesced comms framework) (MA)
     * FREEZE: Implement algorithm that figures out communication needs when a cell spans multiple processors (MA) 
 
 1. LRI
+    * ELife paper (MB)
     * FROZEN: Continue writing NM manuscript (MB)
     * FROZEN: Write a Heme install guide for NM manuscript (MB)
     * FROZEN: Automate setup-tool installation and link setuptools and CMake (MB)
@@ -93,19 +89,22 @@
         - In progress
     * LB3D release paper draft (SMS)
         - In progress
-    * Workflow test case
-    * FREEZE: Finalize move to GitHub [#558](../issues/558) (all)
+    * Workflow test case (SMS/RR)
+        - In progress
+    * Finalize move to GitHub [#558](../issues/558) (all)
+        - Met :octocat: 
     * Python virtualenv being investigated for setuptool installation (SMS)
-        * ONGOING
-    * FREEZE: List CI related maintenance tasks (all)
+        - ONGOING
+    * Review documentation policies (GA/RR)
+        - try to get the doxygen to work
     * FREEZE: Jenkins fabric unit tests (DG)
+    * Setuptool unit tests (MB)
     * FREEZE: Replace the copyright in HemeLB (all?)
     * FREEZE: Add LGPL
 
 # Days Out
-    * Friday 11/9, Monday 14/9 (MA)
-    * 3-day conference (DG)
-    * Friday 18/9, Monday 21/9 (GM)
+    * 9/10 (GA) 
 
 # Cooler
-    * PAUSED: Reconfigure diffTest to remove numerical instability at iolets.
+    * PAUSED: Reconfigure diffTest to remove numerical instability at iolets. (MB)
+        - if the difftest is run for longer than the 15000 iterations in the test then it will eventually crash :-/
