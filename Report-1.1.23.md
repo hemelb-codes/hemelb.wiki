@@ -31,10 +31,12 @@
 
 1. RBC
     * Review code to date (MB,GM)
+        - Not met.
     * Implement RBC I/O (GM) [#562](../issues/562)
         - Implement Fixed data storage and add misc groups, etc. required for H5MD
+            - Partially met.
         - Test above and H5MD metadata
-        - Not met.
+            - Not met.
     * [#572](../issues/572) Test performance with multiple RBC's (GM)
         - ON HOLD.
     * Validate RBC deformation [#575](../issues/575) (MB)
@@ -53,7 +55,8 @@
     * FREEZE: Implement algorithm that figures out communication needs when a cell spans multiple processors (MA) 
 
 1. LRI
-    * ELife paper (MB)
+    * eLife paper (MB)
+        - Partially met.
     * FROZEN: Continue writing NM manuscript (MB)
     * FROZEN: Write a Heme install guide for NM manuscript (MB)
     * FROZEN: Automate setup-tool installation and link setuptools and CMake (MB)
@@ -66,6 +69,7 @@
     * Propose a solution to the instability problem based on the analysis. (DG)
         - Met.
     * NEW GOAL: Analyse production simulation (DG)
+        - Not met.
 
 1. MDT
     * Debug colloid simulations crashing for long runs / many particles (caching?) (SMS)
@@ -97,8 +101,10 @@
         - ONGOING
     * Review documentation policies (GA/RR)
         - try to get the doxygen to work
+            - Not a priority.
     * FREEZE: Jenkins fabric unit tests (DG)
     * Setuptool unit tests (MB)
+        - Partially met.
     * FREEZE: Replace the copyright in HemeLB (all?)
     * FREEZE: Add LGPL
 
