@@ -47,11 +47,3 @@ A summary of the HemeLB software and dependencies is [here](Summary/).
  * [Jenkins troubleshooting](JenkinsTroubleshooting/)
  * [working with RSDT's Jenkins](RSDTJenkins/)
 
-## Help with Trac
-
- * TracGuide --  Built-in Documentation
- * [The Trac project](http://trac.edgewall.org/) -- Trac Open Source Project
- * [Trac FAQ](http://trac.edgewall.org/wiki/TracFaq) -- Frequently Asked Questions
- * TracSupport --  Trac Support
-
-For a complete list of local wiki pages, see TitleIndex.
