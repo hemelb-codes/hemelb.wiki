@@ -48,6 +48,21 @@ When a variable/argument/return type represents a physical quantity, the type na
  
 In a later milestone compatibility of quantities will be enforced at compile time (e.g. via boost). In the meantime this naming will make the programmer aware of the dimension of the quantities.
 
+## Boundaries
+Some nomenclature for different types of boundaries:
+
+boundary - any generic boundary, whether with a solid wall or an inlet/outlet
+wall - a solid wall 
+hence:
+wall site - a site adjacent to a wall - adjacency being determined by the site having one or more links (from the active velocity set) intersected by a wall
+
+iolet - an inlet or outlet
+inlet - a boundary which will generally have an inflow of fluid
+outlet - a boundary which will generally have an outflow of fluid
+
+hence:
+iolet site - a site adjacent to an iolet, determined by the site having one or more links (from the active velocity set) intersected by an iolet.
+
 ## Class interfaces
 Structs are only to be used for plain old data (POD).  If you add a method, you must make it into a class.
 
