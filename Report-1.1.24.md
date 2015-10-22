@@ -89,8 +89,8 @@
     * FREEZE: Add LGPL
 
 # Days Out
-    * 26/10-30/10 (GA) 
+* 26/10-30/10 (GA) 
 
 # Cooler
-    * PAUSED: Reconfigure diffTest to remove numerical instability at iolets. (MB)
-        - if the difftest is run for longer than the 15000 iterations in the test then it will eventually crash :-/
+* PAUSED: Reconfigure diffTest to remove numerical instability at iolets. (MB)
+    - if the difftest is run for longer than the 15000 iterations in the test then it will eventually crash :-/
