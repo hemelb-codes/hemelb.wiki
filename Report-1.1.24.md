@@ -107,7 +107,7 @@
         - Policies written down for README files
         - ONGOING
     * FREEZE: Executable documentation (GA)
-    * FREEZE: Jenkins fabric unit tests (DG)
+    * Jenkins fabric unit tests (DG)
     * Setuptool unit tests (MB)
     * FREEZE: Replace the copyright in HemeLB (all?)
         - RN suggests to replace with reference to AUTHORS.txt and LICENSE.txt
