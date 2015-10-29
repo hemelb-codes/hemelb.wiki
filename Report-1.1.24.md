@@ -12,8 +12,11 @@
 # Goals
 1. GIG
     * Write tests for partitioning analysis tool (DG)
+      Not met.
     * Write code to read in HGA slices and populate MoveData structure. (DG)
+      Not met.
     * Test new decomposition code with 4cube geometry and watch it crash/not work. Formulate new goals based on outcome. (DG)
+        -not met.
     * Finish CGAL port (RN)
         - Ongoing
     * BLOCKED on port. Try Numba to convert python to compiled code. (RN)
@@ -21,30 +24,41 @@
     * FREEZE: Move the HitFinder and NodeClassification to worker threads. (RN)
     * FREEZE: Pass installation procedure to Rupert. (DG)
     * FREEZE: Convert Python to C++. (RN)
+    * Update fabric for NBC (RN)
+    * Document HemeLB-debugger (RN)
+    * Test debugger on Linux (SMS)
+    * Meeting in December (ALL)
 
 1. RBC
     * Review code to date (MB,GM)
         - Review 2-point stencil stuff. Pull request [#583](../pulls/583).
-        - not met
+        - met
     * Implement RBC I/O (GM) [#562](../issues/562)
         - misc H5MD groups created
         - more tests needed
+        - met
+        - NEW GOAL: Find out why valgrind reports invalid mem access / Circle in HDF bug (?!?)
     * [#572](../issues/572) Test performance with multiple RBC's (GM)
         - ON HOLD.
+        - not met - REMOVE due to lack of time.
     * Validate two-point stencil (MA)
         - ongoing
-    * Communicate cells from node to node by MPI
+        - move task to MB
+        - Test against Colloid code
+    * Communicate cells from node to1 node by MPI
         - Was: Migrate RBCs from core to core (incorporate into coalesced comms framework) (MA)
-        - ongoing
+        - met/FREEZE
+    * NEW GOAL: Velocity interpolation and force spreading (MA)
     * Correctly implement cell-wall forces [#588](../issues/588) (MA)
-        - mostly met (needs a couple more tests)
+        - met
     * Talk to ARCHER people re end date (MB)
+        - not met
     * FREEZE: Implement signalling between virtual inlet and the cell controller (MA) [#544](../issues/544)
     * FREEZE: Literature review towards project follow up / application of the developed code (ALL).
         - Miguel and Timm meeting at end of October to discuss follow up
-    * FREEZE: [#516](../issues/516): Flow extensions (MB)
-    * FREEZE: Implement algorithm that figures out communication needs when a cell spans multiple processors (MA) 
-
+    * REMOVE on technically not needed: [#516](../issues/516): Flow extensions (MB)
+    * Implement algorithm that figures out communication needs when a cell spans multiple processors (MA) 
+      - met
 1. LRI
     * eLife paper (MB)
     * FROZEN: Continue writing NM manuscript (MB)
@@ -53,16 +67,25 @@
 
 1. NHNN
     * Install HemeLB setup tool at Brunel (DG)
+      - not met.
     * Generate reduced resolution geometries (DG)
+      - met.
     * Do smaller runs (DG)
+      - met.
     * Analyse production simulation (DG)
+      - not met.
     * Address file velocity iolet stretching/compressing bug (DG)
+      - partially met - compression done, stretching to be addressed.
 
 1. MDT
     * Debug colloid simulations crashing for long runs / many particles (caching?) (SMS)
+      - partially met. Include long serial run
     * Clean up colloid code (SMS)
-    * NEW GOAL: Evaluate random force component (SMS)
-    * NEW GOAL: Write up progress (SMS)
+      - ongoing
+    * Evaluate random force component (SMS)
+      - ongoing 
+    * Write up progress (SMS)
+      - ongoing
 
 1. FSG
     * FROZEN: Fix barded ends in GTPase solver (MB)
@@ -70,8 +93,10 @@
     * FROZEN: Finish up paper with Ozzy (MB)
 
 1. Other
-    * LB3D profiling (SMS) 
+    * LB3D 7.1 profiling (SMS)
+      - met - Up to Peta-scale runs  
     * LB3D release paper draft (SMS)
+      - ongoing
     * Workflow test case (SMS/RR)
     * Update Fabric infrastructure to use git (RR with help from others)
         - mostly met
