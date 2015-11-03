@@ -6,6 +6,6 @@
 * [MPI Use](MpiUse/)
 * [Exceptions](Exceptions/)
 * [Debugging](Debugging/)
-* [Using Fabric](Fabric)
+* [Using Fabric](Fabric#use-while-developing)
 * [wiki:Mercurial]
 * SetupToolOverview
