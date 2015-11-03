@@ -93,6 +93,20 @@ Machines defined so far:
 * hector - The UK National supercomputing infrastructure.
 * entropy - The CCS fileserver -- (typically only used for result storage tasks, not compute.)
 
+### Use while developing
+
+The easiest way to get all the dependencies built is to run `fab <remote> cold`, however when actively developing the main application, the master build fabric command does a complete reconfigure and rebuild which is rather slow. It is usually more efficient to use the `code_only` commands instead, that just affect the main application.
+* `configure_code_only` wipes the build area and reconfigures (recommended when altering CMake files)
+* `build_code_only` runs `make -j <sensible_number>`
+* `install_code_only` runs `make install`
+* `code_only` does all of the above, in order.
+
+On most remotes, the source management commands reference the current state of Github's master branch. (If your remote does not have Github access for some reason, it will instead "sync", see below in available tasks.)
+
+However when developing you often want to build and run either a branch commit or your current working directory without a commit (e.g. when you've got debugging statements in). To transfer this, it is usually easiest to use `fab <remote> sync` to explicitly transfer your working directory.
+
+So when doing the usual edit, compile loop, I often use `fab <remote> sync install_code_only`.
+
 ### Available tasks
 
 #### Managing source code on the remote
@@ -123,18 +137,18 @@ Master tasks:
 Configure:
 
 * configure - CMake configure step for HemeLB and dependencies.
-* configure_code_only - CMake configure step for HemeLB code only.
+* configure_code_only - Wipe the build directory and run the CMake configure step for HemeLB code only.
 
 Build:
 
 * build - CMake build step for HemeLB and dependencies, via "master build".
-* build_code_only - CMake build step for HemeLB code only, via Code/CMakeLists.txt
+* build_code_only - build step for HemeLB code only (i.e. `make`)
 * build_python_tools - Build and install python scripts. (Alias: tools)
 
 Install:
 
 * install - CMake install step for HemeLB and dependencies - places binaries and libraries in configured locations.
-* install_code_only - CMake install step for HemeLB code only - places binaries and libraries in configured locations.
+* install_code_only - Install step for HemeLB code only - places binaries and libraries in configured locations - i.e. `make install`
 
 Clean:
 
