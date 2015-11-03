@@ -35,7 +35,7 @@ This will setup Fabric in ~/.local/lib/python2.6/site-packages.
 
 You may also need to use the command `fab` rather than `fabric`.
 
-The fabric setup resides in the source:deploy section of the HemeLB mercurial repository.
+The fabric setup resides in the source:deploy section of the HemeLB repository.
 
 User-specific information such as remote machine user-ids should be added to a [source:deploy/machines_user_example.yml machines_user.yml] file placed in the deploy/ folder, which you should create by copying machines_user_example.yml and modifying it to specify your own username. In this file, you also specify where, locally, you wish to store HemeLB setuptool profiles, config files, and results.
 
@@ -97,14 +97,17 @@ Machines defined so far:
 
 #### Managing source code on the remote
 
-* clone - Delete and checkout the repository afresh from mercurial.
-* update - Update the remote from the mercurial repository (actually it seems to update from changes in your local checkout, not the repo)
-* patch - Update the remote repository with local changes via a hg diff patch file.
-* sync - Update the remote repository with local changes via rsync.
+NB: Most remotes have access to Github but some do not (e.g. no git, no outgoing connections permitted). If the remote cannot access Github, it will fall back to a sync (see below) from your local checkout. If it can access Github then the remote will work on the master branch only.
+
+* clone - Delete any existing source on the remote and checkout the repository afresh from Github or sync
+* clone_regression_tests - clone or pull (if they exist) the regression tests from Github, or sync.
+* update - Update the remote from Github (`git pull`) or sync
+* patch - Update the remote repository with the result of `git diff`. NB: the diff is against your local `HEAD` not the remote's HEAD or other state
+* sync - Update the remote repository with local changes via rsync (respecting `.gitignore`)
 * require_recopy - Notify the CMake "master build" system that the code for hemelb needs to be rebuilt.
   * If you change the code, and then want to build using "configure", "build", "install" tasks, you need to run this or the build will not notice the code has changed.
   * For this reason, if you already have a working set of dependencies built, and change the source code of HemeLB itself, you are better off using the "code_only" tasks, which do not have this requirement.
-* revert - Revert local changes in the remote repository.
+* reset - Revert changes in the remote repository. NB: using this on a remote without Github access is an error. Arguments are considered as repository root relative files to be reverted individually.
 * send_distributions - Transmit dependency tarballs to remote.
   * Use on systems which don't have access to the web, see below.
 * fetch_distributions    Fetch dependency tarballs tfrom remote.
@@ -140,9 +143,8 @@ Clean:
 
 #### Select remote machine
 
-* hector - Select parallel nodes of UK national supercomputing service as remote.
-* hector_login  - Select serial nodes of UK national supercomputing service as remote
-* julian  - Select Rupert's CCS Mac as the remote.
+* archer - Select parallel nodes of UK national supercomputing service as remote.
+* julian  - Select CCS Mac Pro as the remote.
 * legion - Select the UCL Legion service as the remote.
 * localhost - ssh into the local machine, pretending it is a fabric remote.
 * entropy - Select UCL fileserver as current remote
