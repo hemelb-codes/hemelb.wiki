@@ -5,7 +5,7 @@ From course organisers:
 
 * Sort out the in situ vis
 
-* Add definition of property extraction stuff to setup tool. Possibly using VMTK and other cleverness to select normal planes, centrelines etc.
+* Add definition of property extraction stuff to setup tool. Possibly using VMTK and other cleverness to select normal planes, centrelines etc. See code added [here](https://github.com/UCL-CCS/hemelb-dev/commit/6de76465a5646f1cd947429e0b2a2cd9f0674bfe)
 
 * Do both and have online def on property extraction.
 
