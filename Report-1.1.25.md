@@ -43,44 +43,61 @@
 
 1. LRI
     * eLife paper (MB)
+         - met
     * FROZEN: Continue writing NM manuscript (MB)
     * FROZEN: Write a Heme install guide for NM manuscript (MB)
-    * FROZEN: Automate setup-tool installation and link setuptools and CMake (MB)
+    * Automate setup-tool installation and link setuptools and CMake (MB)
 
 1. NHNN
     * Install HemeLB setup tool at Brunel (DG)
+        - partially met
     * Analyse production simulation (DG)
+        - not met
     * Address file velocity iolet stretching/compressing bug (DG)
+        - partially met, compressing has been solved
 
 1. MDT
     * Debug colloid simulations crashing for long runs / many particles (caching?) (SMS)
+        - met
     * Clean up colloid code (SMS)
+        - met
     * Evaluate random force component (SMS)
+        - met
     * Write up progress (SMS)
+        - met
+    * NEW GOAL: CREATE NEW GOALS AND PROFIT
 
 1. FSG
-    * FROZEN: Fix barded ends in GTPase solver (MB)
-    * FROZEN: Fix rho-based CPM update rule (MB)
+    * Fix barded ends in GTPase solver (MB)
+    * Fix rho-based CPM update rule (MB)
+        - met
     * FROZEN: Finish up paper with Ozzy (MB)
 
 1. Other
     * LB3D 7.1 profiling (SMS)
+        - met
     * LB3D release paper draft (SMS)
+        - met
+    * NEW GOAL: create new goal
     * Workflow test case (SMS/RR)
+        - ongoing, notes on it...
     * Update Fabric infrastructure to use git (RR with help from others)
+        - met
     * Python virtualenv being investigated for setuptool installation (SMS)
+        - replace with Docker approach
     * Review documentation policies (GA/RR)
         - Policies written down for README files
         - ONGOING
     * FREEZE: Executable documentation (GA)
     * Jenkins fabric unit tests (DG)
-    * Setuptool unit tests (MB)
+        - not met
+    * DESCOPE: Setuptool unit tests (MB)
+        - octree branch (RN) has some tests, some passing. Descoping until octree branch merge.
     * FREEZE: Replace the copyright in HemeLB (all?)
         - RN suggests to replace with reference to AUTHORS.txt and LICENSE.txt
     * FREEZE: Add LGPL
 
 # Days Out
-* 26/10-30/10 (GA) 
 
 # Cooler
 * PAUSED: Reconfigure diffTest to remove numerical instability at iolets. (MB)
