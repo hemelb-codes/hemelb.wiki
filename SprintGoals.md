@@ -2,6 +2,7 @@
 <!-- Version: 75 -->
 <!-- Author: garymacindoe -->
 ## Sprint Goals
+* [1.1.25](Goals 1.1.25/)
 * [1.1.24](Goals 1.1.24/)
 * [1.1.23](Goals 1.1.23/)
 * [1.1.22](Goals 1.1.22/)
