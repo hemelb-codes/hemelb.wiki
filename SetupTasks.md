@@ -53,6 +53,26 @@ If you are going to develop HemeLB or follow the tip of development, we suggest 
     python setup.py build_ext --inplace
 
 ## SetupTool
+
+### Ubuntu 14.04 set up.
+
+You can get all dependencies through apt-get, at least at time of writing.
+
+These include:
+tcl-vtk
+vmtk
+libvtk5-dev
+python-vtk
+
+What you should *NOT* install is:
+vtk6
+libvtk6-dev
+
+Once you've done that, add <HEMELB DIRECTORY>/Tools and <HEMELB DIRECTORY>/Tools/setuptool to your Pythonpath.
+You should then run "python setup.py build_ext --inplace" in both these directories, first in "Tools" and then in "Tools/setuptool".
+
+
+### Manual installation
 If you are using Canopy, I recommend that you create a separate virtual environment for the setup tool
 1. Set up a new virtual environment and activate it
 
