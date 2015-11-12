@@ -12,8 +12,11 @@
 # Goals
 1. GIG
     * Write tests for partitioning analysis tool (DG)
+      * Not met (I'm having a few too many first-author manuscripts on my plate at the moment...)
     * Write code to read in HGA slices and populate MoveData structure. (DG)
+      * Not met.
     * Test new decomposition code with 4cube geometry and watch it crash/not work. Formulate new goals based on outcome. (DG)
+      * Not met.
     * Finish CGAL port (RN)
        - not met
     * BLOCKED on port. Try Numba to convert python to compiled code. (RN)
@@ -50,11 +53,11 @@
 
 1. NHNN
     * Install HemeLB setup tool at Brunel (DG)
-        - partially met
+        - Met and exceeded, as I also documented the installation on the wiki. :)
     * Analyse production simulation (DG)
         - not met
     * Address file velocity iolet stretching/compressing bug (DG)
-        - partially met, compressing has been solved
+        - Met and exceeded, as I also fixed a unit test that was broken but not detected as such.
 
 1. MDT
     * Debug colloid simulations crashing for long runs / many particles (caching?) (SMS)
