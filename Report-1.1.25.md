@@ -33,10 +33,12 @@
 1. RBC
     * Review code to date (MB,GM)
     * Find out why valgrind reports invalid mem access / Circle in HDF bug (?!?)
-    * NEW GOAL: Check cell-cell cell-wall interactions in vascular network
+        - not met
+    * NEW GOAL: Check cell-cell cell-wall interactions in vascular network (MB)
     * DESCOPED: Validate two-point stencil (MB)
         - Add ticket for Test against Colloid code
     * MPI Velocity interpolation and force spreading (MA)
+        - ongoing
     * Talk to ARCHER people re end date (MB)
         - not met
     * FREEZE: Implement signalling between virtual inlet and the cell controller (MA) [#544](../issues/544)
@@ -50,6 +52,7 @@
     * FROZEN: Continue writing NM manuscript (MB)
     * FROZEN: Write a Heme install guide for NM manuscript (MB)
     * Automate setup-tool installation and link setuptools and CMake (MB)
+        - ongoing
 
 1. NHNN
     * Install HemeLB setup tool at Brunel (DG)
@@ -69,6 +72,7 @@
     * Write up progress (SMS)
         - met
     * NEW GOAL: CREATE NEW GOALS AND PROFIT
+        - not met (!)
 
 1. FSG
     * Fix barded ends in GTPase solver (MB)
@@ -82,6 +86,7 @@
     * LB3D release paper draft (SMS)
         - met
     * NEW GOAL: create new goal
+        - not met
     * Workflow test case (SMS/RR)
         - ongoing, notes on it...
     * Update Fabric infrastructure to use git (RR with help from others)
