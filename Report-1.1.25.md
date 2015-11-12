@@ -101,6 +101,7 @@
     * FREEZE: Add LGPL
 
 # Days Out
+    * 3 unplanned days out due to illness. (DG)
 
 # Cooler
 * PAUSED: Reconfigure diffTest to remove numerical instability at iolets. (MB)
