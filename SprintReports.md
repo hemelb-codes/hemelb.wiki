@@ -2,6 +2,7 @@
 <!-- Version: 75 -->
 <!-- Author: garymacindoe -->
 ## Sprint Reports
+* [Report 1.1.26](Report-1.1.26/)
 * [Report 1.1.25](Report-1.1.25/)
 * [Report 1.1.24](Report-1.1.24/)
 * [Report 1.1.23](Report-1.1.23/)
