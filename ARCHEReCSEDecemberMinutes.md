@@ -1,4 +1,4 @@
-# Final report notes
+# End of project meeting notes
 
 ## WPs review:
 
@@ -59,12 +59,6 @@ Missing (but required for report):
 
 **WP12:** code documentation and tests done. High level description will be written as part of the report. Draft of the paper later on. 
 
-## Things to check
-
-WP7: 
-* cell-cell interaction range. For two-point stencil there’s a chance that a process doesn’t know about cells in neighbouring subdomains that should be taken into account for cell-cell interaction. This is not a problem with three-point stencil as long as cell-cell interaction is 1 LB.
-* cell-wall interaction: cell-wall interaction distance must be smaller than stencil size.
-
 ## Things to do before project report
 
 ### Create graph communicator:
@@ -80,3 +74,10 @@ Look at GatherSpecialPositions (parallel/Fixtures.h) for example of how to get t
 ### Integrate everything into cell army.
 
 Design solution with Mayeul once the previous is done.
+
+## Things to check in the final implementation or worth discussing in a paper
+
+WP7: 
+* cell-cell interaction range. For two-point stencil there’s a chance that a process doesn’t know about cells in neighbouring subdomains that should be taken into account for cell-cell interaction. This is not a problem with three-point stencil as long as cell-cell interaction is 1 LB.
+* cell-wall interaction: cell-wall interaction distance must be smaller than stencil size.
+
