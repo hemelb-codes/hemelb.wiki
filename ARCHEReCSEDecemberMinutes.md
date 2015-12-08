@@ -1,6 +1,6 @@
 # End of project meeting notes
 
-## WPs review:
+## WPs review (to be expanded and included in final report):
 
 **WP1**, done
 
@@ -81,3 +81,7 @@ WP7:
 * cell-cell interaction range. For two-point stencil there’s a chance that a process doesn’t know about cells in neighbouring subdomains that should be taken into account for cell-cell interaction. This is not a problem with three-point stencil as long as cell-cell interaction is 1 LB.
 * cell-wall interaction: cell-wall interaction distance must be smaller than stencil size.
 
+## Follow-up grant applications
+
+Suitable calls:
+ * BBSRC: the 2016 round of http://www.bbsrc.ac.uk/funding/opportunities/2015/tools-and-resources-2015-call2/
