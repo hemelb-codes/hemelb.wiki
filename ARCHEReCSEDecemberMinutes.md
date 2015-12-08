@@ -1,4 +1,4 @@
-# End of project meeting notes
+# December meeting notes
 
 ## WPs review (to be expanded and included in final report):
 
