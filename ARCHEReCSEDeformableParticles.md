@@ -10,6 +10,7 @@ Meetings:
  * [June meeting agenda (11/06/2015)](ARCHEReCSEJune/)
  * [June meeting minutes (11/06/2015)](ARCHEReCSEJuneMinutes/)
  * [August meeting minutes (05/08/2015)](ARCHEReCSEAugustMinutes/)
+ * [November meeting minutes (05/08/2015)](ARCHEReCSENovemberMinutes/)
 
 Other items:
  * [Project milestones](ARCHEReCSEMilestones/)
