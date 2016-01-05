@@ -73,7 +73,9 @@ Look at GatherSpecialPositions (parallel/Fixtures.h) for example of how to get t
 
 ### Integrate everything into cell army.
 
-Design solution with Mayeul once the previous is done.
+Design solution with Mayeul once the previous is done. Some notes:
+>In practice, you want to replace spreading and integration in CellArmy (two for loops over cells) with calls to redblood::parallel::SpreadForce and redblood::parallel::IntegrateVelocities (see the unit-tests). Then you want to make sure that cells owned by other processes are taken into account when doing cell-cell cell-wall interactions (by letting CellArmy::cell2cell and CellArmy::cell2wall know about lent cells). And finally, there is managing cells introduces and removed from the simulation.
+
 
 ## Things to check in the final implementation or worth discussing in a paper
 
