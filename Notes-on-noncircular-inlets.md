@@ -67,6 +67,7 @@ I have a decent testing set at /home/derek/hemelb-shared/bifurcation-50um/
 ### Complications for huge problem sizes
 
 The fipy/hemelb code needs to be changed to behave well for huge inlets. The following should be changed in fipy for example:
+
 ----
 class LinearLUSolver(TrilinosSolver):
 
