@@ -63,3 +63,19 @@ vX vY vZ vX vY vZ vX vY vZ
 
 I have a decent testing set at /home/derek/hemelb-shared/bifurcation-50um/
 
+
+### Complications for huge problem sizes
+
+The fipy/hemelb code needs to be changed to behave well for huge inlets. The following should be changed in fipy for example:
+----
+class LinearLUSolver(TrilinosSolver):
+
+    """
+    The `LinearLUSolver` is an interface to the Amesos KLU solver in Trilinos.
+
+    """
+
+    def __init__(self, tolerance=1e-10, iterations=10, precon=None, maxIterations=10):
+----
+
+Here, both iterations and maxIterations should be set to 50.
