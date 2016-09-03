@@ -60,6 +60,7 @@ or:
              * `<radius value="float" units="lattice"/>`
            * `subtype="file"` - all subelements required
              * `<path value="relative/path/to/velocity/data/file" />`
+             * `<radius value="float" units="lattice"/>` or `<radius value="float" units="m"/>`
   * `<outlets>`
      As for "inlets" but with `s/inlet/outlet/`
   * Required: `<visualisation>` - set up the vis
