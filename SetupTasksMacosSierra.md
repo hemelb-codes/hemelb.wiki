@@ -19,6 +19,6 @@ Install main code dependencies:
 	brew install parmetis
 	brew install fabric
 
-Install setup tool dependencies
+(WIP) Install setup tool dependencies
 
 	brew install cgal --c++11
