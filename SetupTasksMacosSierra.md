@@ -7,6 +7,7 @@ Install Homebrew http://brew.sh
 Install Conda https://www.continuum.io/downloads
 
 Install main code dependencies:
+
 	brew tap homebrew/science
 	brew install wget
 	brew install cmake
@@ -19,4 +20,5 @@ Install main code dependencies:
 	brew install fabric
 
 Install setup tool dependencies
+
 	brew install cgal --c++11
