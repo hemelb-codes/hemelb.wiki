@@ -73,8 +73,8 @@ or:
       * Required: `<maxstress value="0.1" units="Pa" />`
       * Required: `<maxvelocity value="0.1" units="m/s" />`
   * `<initialconditions>` - describe initial conditions
-   * `<pressure>` - for the pressure
-    * `<uniform value="float" units="mmHg">` - the only option at the moment, value must be in mmHg
+    * `<pressure>` - for the pressure
+      * `<uniform value="float" units="mmHg">` - the only option at the moment, value must be in mmHg
   * `<properties>` - describe what data to extract
     * `<propertyoutput file="path.xtr" period="int">` - specify the file (under the `results/Extraction` directory) and the output period (in time steps)
       * `<geometry type="type">` - the type string must be one of the following:
