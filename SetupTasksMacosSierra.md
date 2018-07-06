@@ -22,3 +22,24 @@ Install main code dependencies:
 (WIP) Install setup tool dependencies
 
 	brew install cgal --c++11
+
+VMTK can now be installed via Anaconda!
+```
+conda create -n $foo -c vmtk itk vtk vmtk cython swig pyyaml wxpython
+. activate $foo
+```
+
+You can then install hemeTools and setuptool into this environment either for production or development
+
+For dev:
+```
+cd $HEMELB/Tools
+pip install -e .
+cd $HEMELB/Tools/setuptool
+cmake .
+pip install -e .
+```
+
+Note the cmake is needed to configure setup.cfg
+
+For production omit the `-e` flags
