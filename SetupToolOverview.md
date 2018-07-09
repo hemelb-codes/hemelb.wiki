@@ -11,7 +11,7 @@ The GUI and control code is written in Python and the actual generation and IO i
 ### GUI
 Since there was no python MVC framework that supported having a `vtkRenderWindowInteractor` available when this project started, I rolled my own simple MVC-sh code. This make heavy use of the Observer pattern.
 
-The GUI can save a "Profile" file (.pro) which records all the state of the model objects.
+The GUI can save a "Profile" file (.pr2) which records all the state of the model objects.
 
 #### Observers
 Lives in source:Tools/setuptool/HemeLbSetupTool/Util/Observer.py
@@ -166,5 +166,4 @@ This uses CGAL for the geometrical operations as VTK is unreliable. (It only fai
 ## Things to fix
 
 * Accept input in VTP format as well as STL
-* Make the profile a simple human readable format instead of pickle (e.g. YAML or XML)
 * For the core algorithm, iterate over triangles rather than sites and use some sort of octree like data structure to improve scaling.
