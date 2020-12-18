@@ -3,8 +3,9 @@
 <!-- Author: miguel -->
 # HemeLB
 
-This is the Trac for HemeLB. Trac is a *minimalistic* approach to *web-based* management of
-*software projects*. Its goal is to simplify effective tracking and handling of software issues, enhancements and overall progress.
+This wiki is out of date in parts and should not be trusted!
+
+We are beginning to migrate documentation from here into the main repository.
 
 A summary of the HemeLB software and dependencies is [here](Summary/).
 ## Quick links
