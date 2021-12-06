@@ -28,7 +28,6 @@ A summary of the HemeLB software and dependencies is [here](Summary/).
  * [Setup tasks](SetupTasks/)
  * [Using CMake to build and install HemeLB](CMake/)
  * [Using Fabric to build and run HemeLB on remote systems](Fabric/)
- * [Using the analysis tool to inspect HemeLB run results](Analysis/)
  * [Debugging Tips](DebuggingTips/)
  * [How to install and run the steering client](InstallSteeringClient/)
  * [Guide for treating and converting lattice Data](LatticeDataConversionGuide/)
